@@ -24,6 +24,17 @@ python3 tools/serve.py
 
 Open <http://localhost:8000>. This server only accepts connections from this computer. Press Ctrl+C to stop it.
 
+To open the development app on a phone or tablet on the same Wi-Fi, run:
+
+```sh
+python3 tools/serve.py --lan
+```
+
+Open the printed **Phone** URL on the device. This allows other devices on your local network to connect; use a
+trusted Wi-Fi network, don't forward the port through your router, and stop the server with Ctrl+C when finished.
+If macOS firewall blocks the connection, allow Python on your private network; this server doesn't change firewall
+settings automatically.
+
 To preview the standalone build locally:
 
 ```sh
