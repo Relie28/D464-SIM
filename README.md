@@ -1,4 +1,4 @@
-# OPS SIM
+# D464-OPS SIM
 
 A study app for the WGU Managing Operations assessment.
 
