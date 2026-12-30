@@ -1,0 +1,74 @@
+[
+    {
+        "number": 66,
+        "competency": "C5",
+        "topic": "Strategic Sourcing",
+        "termId": "multis",
+        "clue": "\"flexibility\" + \"high supply risk\"",
+        "answer": "Multisourcing",
+        "why": "Don't put all your eggs in one basket. If one supplier fails, another delivers.",
+        "trap": "On the pre-assessment you picked big investment, then intellectual property. Both point to one trusted supplier, the exact opposite."
+    },
+    {
+        "number": 67,
+        "competency": "C5",
+        "topic": "Continuous Improvement Tools",
+        "termId": "sixs",
+        "clue": "\"Six Sigma\" + number of defects",
+        "answer": "Defects ÷ 3.4 = millions of units",
+        "why": "Six Sigma allows 3.4 defects per million. 51 ÷ 3.4 = 15, so 15 million units.",
+        "trap": "Don't estimate. Memorize 3.4."
+    },
+    {
+        "number": 68,
+        "competency": "C5",
+        "topic": "Continuous Improvement Tools",
+        "termId": "specl",
+        "clue": "\"specification limit\" + a number",
+        "answer": "Do the arithmetic on the sign shown",
+        "why": "The sign tells you the direction. Plus only: 30 up to 32.",
+        "trap": "With a ± sign the answer would be 28 to 32. Read the sign first.",
+        "note": "WGU prints \"30 + 2\" and keys it 30 to 32. In real life most tolerances are ±, which would give 28 to 32."
+    },
+    {
+        "number": 69,
+        "competency": "C5",
+        "topic": "Quality Control",
+        "termId": "xbar",
+        "clue": "\"x-bar chart\" + improvement worked",
+        "answer": "Moving toward the mean and stable",
+        "why": "A steady process hugs the middle line. Close and calm is good.",
+        "trap": "Moving toward any limit, upper or lower, means trouble."
+    },
+    {
+        "number": 70,
+        "competency": "C5",
+        "topic": "Lean Operating Systems",
+        "termId": "wmot",
+        "clue": "parts stored where workers must reach",
+        "answer": "Motion waste",
+        "why": "The worker is moving more than needed. People moving = motion.",
+        "trap": "Waiting is standing still. Here the person is walking and reaching. You had this right on attempt 1.",
+        "note": "WGU says the waste raises takt time. Strictly, takt time is set by customer demand (available time ÷ demand) and the waste raises cycle time."
+    },
+    {
+        "number": 71,
+        "competency": "C5",
+        "topic": "Lean Operating Systems",
+        "termId": "pull",
+        "clue": "making far more than demand + stock piling up",
+        "answer": "Pull system",
+        "why": "Demand is 1,000 and you make 5,000. Let the customer pull the work instead of pushing it out.",
+        "trap": "On the pre-assessment you picked Six Sigma, then EOQ. Six Sigma fixes defects and EOQ sizes purchase orders. The problem here is making too much."
+    },
+    {
+        "number": 72,
+        "competency": "C5",
+        "topic": "Innovation and Product Development",
+        "termId": "disrupt",
+        "clue": "\"first-in-kind\"",
+        "answer": "Disruptive innovation",
+        "why": "To disrupt is to break the pattern. It has to be something nobody has done.",
+        "trap": "On the pre-assessment you picked \"a new variant\" both times. A new version of an old thing isn't disruptive. Watch for new variant, new flavor, upgrade."
+    }
+]

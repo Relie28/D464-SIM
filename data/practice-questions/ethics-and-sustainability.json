@@ -1,0 +1,1298 @@
+[
+    {
+        "id": "q48-3-1",
+        "codeWord": 48,
+        "level": 3,
+        "question": "A court is asked to treat a river as having its own right to keep flowing. Which idea is behind the case?",
+        "correct": "Earth justice",
+        "wrong": [
+            { "text": "Cap and trade" },
+            { "text": "Sustainable development" },
+            { "text": "Tragedy of the commons" }
+        ],
+        "explanation": "Nature itself holds the right."
+    },
+    {
+        "id": "q48-4-1",
+        "codeWord": 48,
+        "level": 4,
+        "question": "Speaker 1: \"We must save the forest so our grandchildren can use it.\" Speaker 2: \"The forest has a right to be there, whether or not anyone uses it.\" Which ideas are these?",
+        "correct": "Sustainable development, then earth justice",
+        "wrong": [
+            {
+                "text": "Earth justice, then sustainable development",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            { "text": "Cap and trade, then earth justice", "why": "No permits are mentioned." },
+            { "text": "Both are sustainable development", "why": "Speaker 2 doesn't mention people's needs." }
+        ],
+        "explanation": "One is about future people, the other about nature's own rights."
+    },
+    {
+        "id": "q48-5-1",
+        "codeWord": 48,
+        "level": 5,
+        "question": "Match the ideas: \"permits to pollute can be sold,\" \"everyone overfished the lake,\" \"meet today's needs without robbing tomorrow,\" \"wolves have a right to a home.\"",
+        "correct": "Cap and trade, commons, sustainable development, earth justice",
+        "wrong": [
+            {
+                "text": "Commons, cap and trade, earth justice, sustainable development",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "Cap and trade, sustainable development, commons, earth justice",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "Earth justice, commons, cap and trade, sustainable development",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            }
+        ],
+        "explanation": "Permits, overuse, future people, nature's rights."
+    },
+    {
+        "id": "q48-4-2",
+        "codeWord": 48,
+        "level": 4,
+        "question": "Which argument for protecting a wetland does NOT depend on any benefit to people?",
+        "correct": "It is entitled to exist",
+        "wrong": [
+            { "text": "It protects homes from floods", "why": "That's a benefit to people." },
+            { "text": "It will feed the next generation", "why": "That's a benefit to future people." },
+            { "text": "It supports local tourism", "why": "That's a benefit to local people." }
+        ],
+        "explanation": "Rights that belong to nature itself are earth justice."
+    },
+    {
+        "id": "q48-3-2",
+        "codeWord": 48,
+        "level": 3,
+        "question": "Which word in a question should push you away from sustainable development and toward earth justice?",
+        "correct": "Rights",
+        "wrong": [
+            { "text": "Future", "why": "Future points to sustainable development." },
+            { "text": "Needs", "why": "Needs points to sustainable development." },
+            { "text": "Growth", "why": "Growth points to development." }
+        ],
+        "explanation": "Rights → justice. Future needs → sustainable development."
+    },
+    {
+        "id": "q49-3-1",
+        "codeWord": 49,
+        "level": 3,
+        "question": "A factory wants an internationally recognized system for managing its waste, water and emissions. Which family of standards fits?",
+        "correct": "ISO 14000",
+        "wrong": [{ "text": "ISO 9001" }, { "text": "ISO 27001" }, { "text": "ISO 17025" }],
+        "explanation": "Environmental management is 14000."
+    },
+    {
+        "id": "q49-4-1",
+        "codeWord": 49,
+        "level": 4,
+        "question": "A supplier proudly shows its ISO 9001 certificate when you ask about pollution control. What is the problem?",
+        "correct": "It covers quality, not the environment",
+        "wrong": [
+            { "text": "It covers data security, not the environment", "why": "That's ISO 27001." },
+            { "text": "It covers laboratories, not factories", "why": "That's ISO 17025." },
+            {
+                "text": "It has nothing to do with management",
+                "why": "It is a management standard, just for quality."
+            }
+        ],
+        "explanation": "9001 is quality. You need 14000."
+    },
+    {
+        "id": "q49-5-1",
+        "codeWord": 49,
+        "level": 5,
+        "question": "A company wants certificates for four things, in this order: product quality, environment, information security, lab testing. Which set is right?",
+        "correct": "9001, 14001, 27001, 17025",
+        "wrong": [
+            {
+                "text": "14001, 9001, 17025, 27001",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "9001, 26000, 27001, 14001",
+                "why": "26000 is social responsibility, not environment."
+            },
+            {
+                "text": "9001, 14001, 17025, 27001",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            }
+        ],
+        "explanation": "Learn the pairings: 9 quality, 14 environment, 27 information, 17 labs."
+    },
+    {
+        "id": "q50-3-1",
+        "codeWord": 50,
+        "level": 3,
+        "question": "A firm writes down who may approve big spending, who checks the chief executive and how owners can object. What is it setting up?",
+        "correct": "Corporate governance",
+        "wrong": [
+            { "text": "Corporate social responsibility" },
+            { "text": "A triple bottom line" },
+            { "text": "A code of dress and behavior", "why": "Dress and manners aren't spending control." }
+        ],
+        "explanation": "Owners controlling managers and dividing duties."
+    },
+    {
+        "id": "q50-4-1",
+        "codeWord": 50,
+        "level": 4,
+        "question": "Two ideas are easy to confuse. One is a manager acting for an owner. The other is the whole system of checks over that manager. Which is the second?",
+        "correct": "Corporate governance",
+        "wrong": [
+            { "text": "Agency relationship" },
+            { "text": "Social contract" },
+            { "text": "Core competency" }
+        ],
+        "explanation": "Agency is the relationship. Governance is the system."
+    },
+    {
+        "id": "q50-5-1",
+        "codeWord": 50,
+        "level": 5,
+        "question": "A chief executive also chairs the board, picks its members and sets her own pay. Which framework is weak, and what is the first fix?",
+        "correct": "Governance; bring in independent directors",
+        "wrong": [
+            {
+                "text": "Social responsibility; donate to charity",
+                "why": "Donations don't put a check on her."
+            },
+            { "text": "Triple bottom line; publish emissions", "why": "Emissions aren't the problem here." },
+            {
+                "text": "Agency; remove all managers",
+                "why": "The firm still needs managers. It needs oversight."
+            }
+        ],
+        "explanation": "Nobody is checking management, and that is governance's job."
+    },
+    {
+        "id": "q51-3-1",
+        "codeWord": 51,
+        "level": 3,
+        "question": "The founder retires and hires someone to run the company and make the daily decisions for her. In the usual theory, what is the person she hired?",
+        "correct": "The agent",
+        "wrong": [
+            { "text": "The principal" },
+            { "text": "A stakeholder with no duties", "why": "A hired manager has clear duties." },
+            { "text": "A supplier of labor", "why": "She hired a decision maker, not a labor supplier." }
+        ],
+        "explanation": "The one who acts for the owner is the agent."
+    },
+    {
+        "id": "q51-4-1",
+        "codeWord": 51,
+        "level": 4,
+        "question": "A chief executive buys a company jet that mostly suits himself. Why does agency theory predict problems like this?",
+        "correct": "The person deciding isn't the person paying",
+        "wrong": [
+            { "text": "Owners always make poor decisions", "why": "Not always, and it isn't the theory." },
+            { "text": "Suppliers control what managers buy", "why": "Suppliers don't decide this." },
+            { "text": "Governments require such spending", "why": "No government requires a jet." }
+        ],
+        "explanation": "The agent's interests can differ from the owner's."
+    },
+    {
+        "id": "q51-5-1",
+        "codeWord": 51,
+        "level": 5,
+        "question": "Which arrangement best lines up a hired manager's interests with the owner's?",
+        "correct": "Pay that rises when long-term value rises",
+        "wrong": [
+            { "text": "A fixed salary with no review", "why": "Nothing links pay to results." },
+            { "text": "A bonus for the size of the office", "why": "Rewards the wrong thing." },
+            {
+                "text": "Letting the manager set the targets alone",
+                "why": "The agent would pick easy targets."
+            }
+        ],
+        "explanation": "Tie the agent's reward to the principal's goal."
+    },
+    {
+        "id": "q52-3-1",
+        "codeWord": 52,
+        "level": 3,
+        "question": "A country is moving from state control to open markets, and everything feels uncertain. In your course's terms, what would give outside investors the most confidence?",
+        "correct": "An assured payback on their money",
+        "wrong": [
+            { "text": "Rules that change every few months", "why": "Constant change scares investors." },
+            {
+                "text": "A long list of firms with shares",
+                "why": "Having shares promises the investor nothing."
+            },
+            {
+                "text": "General support from local banks",
+                "why": "Helpful, but it isn't a promise of payback."
+            }
+        ],
+        "explanation": "In a transitional economy, WGU's answer is a guaranteed return on investment."
+    },
+    {
+        "id": "q52-4-1",
+        "codeWord": 52,
+        "level": 4,
+        "question": "Two countries are both changing systems. One offers investors friendly banks. The other offers a fixed payback, whatever happens. By your course's logic, which draws more confidence?",
+        "correct": "The one with the fixed payback",
+        "wrong": [
+            { "text": "The one with friendly banks", "why": "Support isn't a promise." },
+            { "text": "Neither, since both are changing", "why": "One of them takes away the main risk." },
+            { "text": "Both equally", "why": "A guarantee is stronger than support." }
+        ],
+        "explanation": "Support is helpful. A guarantee removes the investor's main fear."
+    },
+    {
+        "id": "q52-5-1",
+        "codeWord": 52,
+        "level": 5,
+        "question": "Read this as your exam would: \"high confidence,\" \"investors,\" \"transitional economy.\" Which choice should you pick, and what should you remember in real life?",
+        "correct": "Guaranteed return; real guarantees are rare",
+        "wrong": [
+            { "text": "Changing legislation; laws always help", "why": "Changing laws add risk." },
+            { "text": "Share capital; shares never lose value", "why": "Shares can lose value." },
+            {
+                "text": "Bank support; banks never fail",
+                "why": "Support isn't a guarantee, and banks can fail."
+            }
+        ],
+        "explanation": "The course keys it as a guaranteed return. Outside the exam, treat such promises with care."
+    },
+    {
+        "id": "q53-3-1",
+        "codeWord": 53,
+        "level": 3,
+        "question": "An agency scores how well companies are overseen. Which facts would it weigh most?",
+        "correct": "Who sits on the board and how varied they are",
+        "wrong": [
+            { "text": "How many suppliers the firm uses", "why": "That's operations." },
+            { "text": "How consistent the products are", "why": "That's product quality." },
+            { "text": "How quickly orders arrive", "why": "That's logistics." }
+        ],
+        "explanation": "Governance ratings look at the directors."
+    },
+    {
+        "id": "q53-4-1",
+        "codeWord": 53,
+        "level": 4,
+        "question": "A firm has superb products, varied suppliers and fast delivery. All seven directors are cousins of the chief executive. What happens to its governance score?",
+        "correct": "It suffers, because of who the directors are",
+        "wrong": [
+            { "text": "It rises, because of the products", "why": "Products aren't governance." },
+            { "text": "It rises, because of the suppliers", "why": "Suppliers aren't governance." },
+            { "text": "It isn't affected by any of this", "why": "A family board weakens oversight." }
+        ],
+        "explanation": "Only the board fact is about governance."
+    },
+    {
+        "id": "q53-5-1",
+        "codeWord": 53,
+        "level": 5,
+        "question": "Which single change would most improve a company's governance rating?",
+        "correct": "Add skilled outside directors with varied backgrounds",
+        "wrong": [
+            { "text": "Win an award for product quality", "why": "That's product quality." },
+            { "text": "Add a second delivery partner", "why": "That's logistics." },
+            { "text": "Double the marketing budget", "why": "That's marketing." }
+        ],
+        "explanation": "Quality + diversity of directors."
+    },
+    {
+        "id": "q53-4-2",
+        "codeWord": 53,
+        "level": 4,
+        "question": "\"Quality and diversity\" could describe suppliers, products or directors. In a question about who controls the company, which one is meant?",
+        "correct": "Directors",
+        "wrong": [
+            { "text": "Suppliers", "why": "They supply. They don't control." },
+            { "text": "Products", "why": "Products don't control a company." },
+            { "text": "Distributors", "why": "They distribute. They don't control." }
+        ],
+        "explanation": "Control means governance, and governance means directors."
+    },
+    {
+        "id": "q54-3-1",
+        "codeWord": 54,
+        "level": 3,
+        "question": "A customer films a company dumping waste, and by lunch four million people have seen it. What has changed how companies handle their duties to society?",
+        "correct": "Public platforms that spread news instantly",
+        "wrong": [
+            { "text": "Machines that weld without people", "why": "Robots change production." },
+            { "text": "Virtual copies of factories", "why": "Digital twins change planning." },
+            { "text": "Flying delivery vehicles", "why": "Drones change delivery." }
+        ],
+        "explanation": "Social media brings instant accountability."
+    },
+    {
+        "id": "q54-4-1",
+        "codeWord": 54,
+        "level": 4,
+        "question": "A firm invests in robots, a digital twin and delivery drones, then says, \"Technology has made us answer to the public.\" Which technology actually does that?",
+        "correct": "None of those; social media does",
+        "wrong": [
+            { "text": "Robots", "why": "Robots change production." },
+            { "text": "The digital twin" },
+            { "text": "Delivery drones", "why": "Drones change delivery." }
+        ],
+        "explanation": "Those three change production and delivery."
+    },
+    {
+        "id": "q54-5-1",
+        "codeWord": 54,
+        "level": 5,
+        "question": "Besides exposing bad behavior, how can the same channel help a responsible company?",
+        "correct": "It can report progress and answer critics directly",
+        "wrong": [
+            { "text": "It can remove the need for audits", "why": "Audits are still required." },
+            {
+                "text": "It can lower the cost of raw materials",
+                "why": "Posting doesn't change material prices."
+            },
+            { "text": "It can replace the board of directors", "why": "A board has legal duties." }
+        ],
+        "explanation": "It works both ways: exposure and conversation."
+    },
+    {
+        "id": "q55-3-1",
+        "codeWord": 55,
+        "level": 3,
+        "question": "A company reports its profit, its effect on workers and its carbon output side by side. What is it using?",
+        "correct": "Triple bottom line",
+        "wrong": [
+            { "text": "Balance sheet", "why": "That shows money only." },
+            { "text": "Audit report" },
+            { "text": "Code of conduct" }
+        ],
+        "explanation": "People, planet, profit."
+    },
+    {
+        "id": "q55-4-1",
+        "codeWord": 55,
+        "level": 4,
+        "question": "A firm says, \"We know we're responsible, because every employee signed the rules of behavior.\" Why doesn't that show success?",
+        "correct": "Rules guide behavior; they don't measure results",
+        "wrong": [
+            { "text": "Rules only apply to managers", "why": "Rules cover everyone." },
+            { "text": "Signing makes it an audit", "why": "Signing isn't checking." },
+            { "text": "It proves profit but not fairness", "why": "A code doesn't show profit." }
+        ],
+        "explanation": "A code tells. The triple bottom line measures."
+    },
+    {
+        "id": "q55-5-1",
+        "codeWord": 55,
+        "level": 5,
+        "question": "Firm A: profit up, injuries up, emissions up. Firm B: profit level, injuries down, emissions down. By people, planet and profit, which did better?",
+        "correct": "B, ahead on two and holding the third",
+        "wrong": [
+            { "text": "A, because profit counts most", "why": "Profit is only one of three lines." },
+            { "text": "A, ahead on all three", "why": "Injuries and emissions got worse." },
+            { "text": "They tie", "why": "B is clearly ahead on two." }
+        ],
+        "explanation": "All three lines count."
+    },
+    {
+        "id": "q55-4-2",
+        "codeWord": 55,
+        "level": 4,
+        "question": "Which document would tell you whether the accounts are fair but nothing about the community?",
+        "correct": "Audit report",
+        "wrong": [
+            { "text": "Triple bottom line report", "why": "That covers people and planet too." },
+            { "text": "Sustainability report", "why": "That covers the environment." },
+            { "text": "Social impact report", "why": "That covers the community." }
+        ],
+        "explanation": "An audit report is about financial statements."
+    },
+    {
+        "id": "q56-3-1",
+        "codeWord": 56,
+        "level": 3,
+        "question": "Which question is an investor asking when using the ESG lens?",
+        "correct": "\"Could this firm's water use harm the local river?\"",
+        "wrong": [
+            { "text": "\"How many units per hour does the machine make?\"", "why": "That's productivity." },
+            { "text": "\"Is the part within tolerance?\"", "why": "That's quality." },
+            { "text": "\"How accurate was last month's forecast?\"", "why": "That's forecasting." }
+        ],
+        "explanation": "Ecosystem risk = E."
+    },
+    {
+        "id": "q56-4-1",
+        "codeWord": 56,
+        "level": 4,
+        "question": "Three issues: child labor at a site, a board that never meets, a leaking waste pond. In order, which letters do they fall under?",
+        "correct": "S, G, E",
+        "wrong": [
+            {
+                "text": "E, S, G",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "G, E, S",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "S, E, G",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            }
+        ],
+        "explanation": "People, control, nature."
+    },
+    {
+        "id": "q56-5-1",
+        "codeWord": 56,
+        "level": 5,
+        "question": "A lender can check only one item before making a 20-year loan to a bottler in a dry region, and it wants the biggest ESG threat. What should it check?",
+        "correct": "Whether the aquifer can sustain the plant",
+        "wrong": [
+            { "text": "Whether bottles meet the size specification", "why": "That's quality control." },
+            { "text": "Whether the filling line is fast enough", "why": "That's productivity." },
+            { "text": "Whether the labels are attractive", "why": "That's marketing." }
+        ],
+        "explanation": "No water, no plant. It's an environmental risk with financial weight."
+    },
+    {
+        "id": "q57-3-1",
+        "codeWord": 57,
+        "level": 3,
+        "question": "A contractor on your site refuses to hire older applicants. Which part of long-term sustainability is harmed?",
+        "correct": "Social",
+        "wrong": [{ "text": "Environmental" }, { "text": "Economic" }, { "text": "Governance" }],
+        "explanation": "It happens to people, so it's social."
+    },
+    {
+        "id": "q57-4-1",
+        "codeWord": 57,
+        "level": 4,
+        "question": "\"Broke a hiring rule\" sounds like a control problem. Why is it filed under a different pillar?",
+        "correct": "The harm falls on people's fair treatment",
+        "wrong": [
+            { "text": "The harm falls on the natural world", "why": "Nature isn't harmed here." },
+            { "text": "The harm falls on shareholders' votes", "why": "Voting rights aren't touched." },
+            { "text": "The harm falls on product quality", "why": "The product isn't affected." }
+        ],
+        "explanation": "Follow the victim. Governance is boards and controls."
+    },
+    {
+        "id": "q57-5-1",
+        "codeWord": 57,
+        "level": 5,
+        "question": "Sort these by pillar: unsafe factory floor, hidden executive pay, untreated wastewater.",
+        "correct": "Social, governance, environmental",
+        "wrong": [
+            {
+                "text": "Governance, social, environmental",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "Social, environmental, governance",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "Environmental, governance, social",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            }
+        ],
+        "explanation": "People, control, nature."
+    },
+    {
+        "id": "q58-3-1",
+        "codeWord": 58,
+        "level": 3,
+        "question": "A clothing brand owns no factories. Most of its climate impact comes from the mills that make its fabric. How should it cut that impact?",
+        "correct": "Set targets with the mills",
+        "wrong": [
+            { "text": "Switch its office to LED lights", "why": "That's scope 2, and tiny here." },
+            { "text": "Tune the company vans", "why": "That's scope 1." },
+            { "text": "Buy renewable power for its stores", "why": "That's scope 2." }
+        ],
+        "explanation": "The mills are in its value chain but not its own: scope 3."
+    },
+    {
+        "id": "q58-4-1",
+        "codeWord": 58,
+        "level": 4,
+        "question": "A plant manager installs cleaner boilers and reports \"a big cut in our scope 3.\" What should he have said?",
+        "correct": "Scope 1, because the boilers are his",
+        "wrong": [
+            { "text": "Scope 2, because boilers use power", "why": "Scope 2 is purchased energy." },
+            {
+                "text": "Scope 3, because boilers have a supplier",
+                "why": "Buying the boiler isn't the point. Burning fuel in it is."
+            },
+            { "text": "None, because boilers don't count", "why": "Boilers burn fuel, so they count." }
+        ],
+        "explanation": "Your own source is scope 1."
+    },
+    {
+        "id": "q58-5-1",
+        "codeWord": 58,
+        "level": 5,
+        "question": "Classify these for a bakery: gas burned in its own ovens, electricity bought for lighting, wheat grown by its supplier.",
+        "correct": "1, 2, 3",
+        "wrong": [
+            {
+                "text": "2, 1, 3",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "3, 2, 1",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "1, 3, 2",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            }
+        ],
+        "explanation": "I burn it, I buy the power, someone else in my chain."
+    },
+    {
+        "id": "q58-4-2",
+        "codeWord": 58,
+        "level": 4,
+        "question": "Which step cuts emissions that a company does not own and does not buy as energy?",
+        "correct": "Choosing suppliers with lower emissions",
+        "wrong": [
+            { "text": "Repairing its own furnace", "why": "Own furnace is scope 1." },
+            { "text": "Changing its electricity provider", "why": "Purchased power is scope 2." },
+            { "text": "Electrifying its own trucks", "why": "Own trucks are scope 1." }
+        ],
+        "explanation": "Not mine and not my power, so it's scope 3."
+    },
+    {
+        "id": "q58-3-2",
+        "codeWord": 58,
+        "level": 3,
+        "question": "Emissions: 100 tons from own vehicles, 300 from purchased electricity, 1,600 from suppliers. What share is scope 3?",
+        "correct": "80%",
+        "wrong": [
+            { "text": "5%", "why": "That's your own vehicles, scope 1." },
+            { "text": "15%", "why": "That's purchased electricity, scope 2." },
+            { "text": "20%", "why": "That's scopes 1 and 2 together." }
+        ],
+        "explanation": "1,600 ÷ 2,000 = 80%."
+    },
+    {
+        "id": "q59-3-1",
+        "codeWord": 59,
+        "level": 3,
+        "question": "A board wants international guidance on acting responsibly toward workers, communities and nature. Which document should it open?",
+        "correct": "ISO 26000",
+        "wrong": [{ "text": "ISO 9001" }, { "text": "ISO 27001" }, { "text": "ISO 17025" }],
+        "explanation": "Social responsibility guidance is 26000."
+    },
+    {
+        "id": "q59-4-1",
+        "codeWord": 59,
+        "level": 4,
+        "question": "One standard covers environmental management. Another covers the wider duty to society. Which should guide a full ESG program?",
+        "correct": "ISO 26000, the wider one",
+        "wrong": [
+            { "text": "ISO 14000, the environmental one", "why": "It covers only the E." },
+            { "text": "ISO 9001, the best known", "why": "It covers quality." },
+            { "text": "ISO 27001, the newest", "why": "It covers information security." }
+        ],
+        "explanation": "14000 covers the E. 26000 covers social responsibility as a whole."
+    },
+    {
+        "id": "q59-5-1",
+        "codeWord": 59,
+        "level": 5,
+        "question": "A supplier says it is \"certified to ISO 26000.\" Why should that make you suspicious?",
+        "correct": "It's guidance and isn't meant for certification",
+        "wrong": [
+            { "text": "It only covers laboratories", "why": "That's ISO 17025." },
+            { "text": "It was replaced by ISO 9001", "why": "9001 is a separate quality standard." },
+            { "text": "It only applies to governments", "why": "Any organization can use it." }
+        ],
+        "explanation": "ISO describes 26000 as guidance, not certifiable requirements."
+    },
+    {
+        "id": "q60-3-1",
+        "codeWord": 60,
+        "level": 3,
+        "question": "Two rivals have equal products. One is still trusted after forty years. What most likely explains it?",
+        "correct": "It treated people honestly throughout",
+        "wrong": [
+            { "text": "It ran the loudest campaigns", "why": "Loud ads fade." },
+            { "text": "It always charged the most", "why": "High price doesn't earn trust." },
+            { "text": "It took the most market share", "why": "Size isn't trust." }
+        ],
+        "explanation": "Long-term image comes from fair, honest conduct."
+    },
+    {
+        "id": "q60-4-1",
+        "codeWord": 60,
+        "level": 4,
+        "question": "A company launches an award-winning ad about caring while underpaying its staff. In ten years, what will have shaped its reputation most?",
+        "correct": "How it treated people",
+        "wrong": [
+            { "text": "How creative the ad was", "why": "Ads are forgotten." },
+            { "text": "How many channels ran the ad", "why": "Reach isn't reputation." },
+            { "text": "How quickly it launched", "why": "Speed isn't reputation." }
+        ],
+        "explanation": "Marketing fades. Conduct lasts."
+    },
+    {
+        "id": "q60-5-1",
+        "codeWord": 60,
+        "level": 5,
+        "question": "A product flaw is found that few customers would ever notice. Which response builds the strongest image over the long run?",
+        "correct": "Tell customers and fix it",
+        "wrong": [
+            {
+                "text": "Say nothing and improve the next model",
+                "why": "Hiding it risks trust if it comes out."
+            },
+            { "text": "Offer a discount without saying why", "why": "A secret discount hides the problem." },
+            {
+                "text": "Advertise the product's other strengths",
+                "why": "That distracts instead of being honest."
+            }
+        ],
+        "explanation": "Honesty costs now and pays later."
+    },
+    {
+        "id": "q61-3-1",
+        "codeWord": 61,
+        "level": 3,
+        "question": "Staff in six countries make similar choices without checking with headquarters, because they all hold the same view of what matters. What is at work?",
+        "correct": "Shared belief",
+        "wrong": [{ "text": "Goodwill" }, { "text": "Core competency" }, { "text": "Social contract" }],
+        "explanation": "Common beliefs create alignment."
+    },
+    {
+        "id": "q61-4-1",
+        "codeWord": 61,
+        "level": 4,
+        "question": "A company is admired by the public, but its departments constantly work against each other. What does it have, and what does it lack?",
+        "correct": "Goodwill, but not shared belief",
+        "wrong": [
+            {
+                "text": "Shared belief, but not goodwill",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "Core competency, but not goodwill",
+                "why": "The public admires it, so it has goodwill."
+            },
+            { "text": "Social contract, but not a brand", "why": "A brand isn't what's missing." }
+        ],
+        "explanation": "Outside reputation versus inside agreement."
+    },
+    {
+        "id": "q61-5-1",
+        "codeWord": 61,
+        "level": 5,
+        "question": "After a merger, both teams are highly skilled but clash over what \"good work\" means. Which should leaders build first?",
+        "correct": "Common values",
+        "wrong": [
+            { "text": "A longer list of skills", "why": "Both teams are already skilled." },
+            { "text": "A better public image", "why": "The clash is inside, not outside." },
+            { "text": "A formal deal with the city", "why": "The city isn't involved." }
+        ],
+        "explanation": "The skills are there. What's missing is alignment."
+    },
+    {
+        "id": "q62-3-1",
+        "codeWord": 62,
+        "level": 3,
+        "question": "A fitness app sells its users' sleep records to advertisers without asking. Which area of business ethics is most directly violated?",
+        "correct": "Duties to customers",
+        "wrong": [
+            { "text": "Duties to shareholders", "why": "Owners weren't harmed first. Users were." },
+            { "text": "Duties to nature", "why": "Nature isn't involved." },
+            { "text": "Duties to employees", "why": "Staff aren't the victims." }
+        ],
+        "explanation": "The users were harmed, so it's consumer ethics."
+    },
+    {
+        "id": "q62-4-1",
+        "codeWord": 62,
+        "level": 4,
+        "question": "Three breaches: false labels on food, faked profit figures, dumped chemicals. Which areas are they?",
+        "correct": "Consumer, financial, sustainability",
+        "wrong": [
+            {
+                "text": "Legal, legal, legal",
+                "why": "Being illegal isn't the ethical area. Ask who was harmed."
+            },
+            {
+                "text": "Consumer, sustainability, financial",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "Financial, consumer, sustainability",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            }
+        ],
+        "explanation": "All might also be illegal. The ethical area is named by who or what is harmed."
+    },
+    {
+        "id": "q62-5-1",
+        "codeWord": 62,
+        "level": 5,
+        "question": "A bank's app shares customers' spending with a marketing firm. An intern labels it \"financial\" because it's a bank, and a clerk labels it \"legal\" because rules were broken. How should it be classed?",
+        "correct": "Consumer, because customers' data was exposed",
+        "wrong": [
+            { "text": "Financial, because it happened at a bank", "why": "The industry isn't the clue." },
+            { "text": "Legal, because a rule was broken", "why": "Rule-breaking doesn't name the area." },
+            { "text": "Sustainability, because trust is long term", "why": "No environmental harm here." }
+        ],
+        "explanation": "Ignore the industry and the word \"broken.\" Ask who was harmed."
+    },
+    {
+        "id": "q62-4-2",
+        "codeWord": 62,
+        "level": 4,
+        "question": "In a question about which ethical area was breached, which clue matters most?",
+        "correct": "Who was harmed",
+        "wrong": [
+            { "text": "What industry it was", "why": "A bank can commit any kind of breach." },
+            { "text": "How big the fine is", "why": "Fines don't show the area." },
+            { "text": "Whether police were called", "why": "Police don't show the area." }
+        ],
+        "explanation": "The victim names the category."
+    },
+    {
+        "id": "q62-3-2",
+        "codeWord": 62,
+        "level": 3,
+        "question": "Which of these is a consumer issue?",
+        "correct": "Hiding a known product danger from buyers",
+        "wrong": [
+            { "text": "Paying women less for equal work", "why": "That harms employees." },
+            { "text": "Overstating yearly profit", "why": "That harms investors." },
+            { "text": "Leaking oil into a bay", "why": "That harms nature." }
+        ],
+        "explanation": "Buyers are the ones at risk."
+    },
+    {
+        "id": "q63-3-1",
+        "codeWord": 63,
+        "level": 3,
+        "question": "Children work 14-hour shifts, smoke fills the town and owners are praised for record returns. Which period does this describe?",
+        "correct": "Industrial and post-industrial",
+        "wrong": [
+            { "text": "Information", "why": "Then the public would be watching and reacting." },
+            { "text": "Mercantilism" },
+            { "text": "Colonial" }
+        ],
+        "explanation": "Factories and shareholder profit above all."
+    },
+    {
+        "id": "q63-4-1",
+        "codeWord": 63,
+        "level": 4,
+        "question": "In one period, a nation measured success by the gold it stored. In another, a firm measured success only by owners' returns. Which is the second?",
+        "correct": "Industrial and post-industrial",
+        "wrong": [
+            { "text": "Mercantilism" },
+            { "text": "Colonial" },
+            { "text": "Information", "why": "That era pushed firms toward openness." }
+        ],
+        "explanation": "Gold and exports = mercantilism. Shareholder profit = industrial."
+    },
+    {
+        "id": "q63-5-1",
+        "codeWord": 63,
+        "level": 5,
+        "question": "Why did the period that followed the factory age push firms to care about more than their owners?",
+        "correct": "The public could see and share what firms did",
+        "wrong": [
+            { "text": "Nations began storing gold", "why": "That's mercantilism, much earlier." },
+            { "text": "Empires opened new colonies", "why": "That's the colonial era." },
+            { "text": "Factories stopped making profits", "why": "They stayed profitable." }
+        ],
+        "explanation": "The information era brought transparency."
+    },
+    {
+        "id": "q63-4-2",
+        "codeWord": 63,
+        "level": 4,
+        "question": "A reader sees \"exploiting overseas lands for materials\" and answers \"industrial era.\" Which period fits better?",
+        "correct": "Colonial",
+        "wrong": [
+            { "text": "Information", "why": "That's about data, not lands." },
+            { "text": "Post-industrial", "why": "That's factories and shareholder profit." },
+            { "text": "Mercantilism" }
+        ],
+        "explanation": "Taking resources from controlled lands is the colonial era."
+    },
+    {
+        "id": "q64-3-1",
+        "codeWord": 64,
+        "level": 3,
+        "question": "A firm must shrink its payroll and wants to hurt as few people as possible. What should it try first?",
+        "correct": "Leave jobs open when people move on",
+        "wrong": [
+            {
+                "text": "Dismiss whoever is least likely to complain",
+                "why": "That punishes the quiet. It's unfair."
+            },
+            { "text": "Report higher profit to delay the decision", "why": "That's false reporting." },
+            { "text": "Ask the union to defend every job", "why": "That doesn't reduce payroll." }
+        ],
+        "explanation": "Attrition reduces staff without firing anyone."
+    },
+    {
+        "id": "q64-4-1",
+        "codeWord": 64,
+        "level": 4,
+        "question": "Three plans: hide the losses, choose the quietest workers to go, stop replacing leavers. Two of them have the same kind of problem. Which plan doesn't?",
+        "correct": "Stop replacing leavers",
+        "wrong": [
+            { "text": "Hide the losses", "why": "That's dishonest." },
+            { "text": "Choose the quietest workers", "why": "That's unfair." },
+            { "text": "None of them has a problem", "why": "Two of them clearly do." }
+        ],
+        "explanation": "The first two are dishonest or unfair."
+    },
+    {
+        "id": "q64-5-1",
+        "codeWord": 64,
+        "level": 5,
+        "question": "A company of 400 must drop to 380 within a year. About 7% of staff leave each year on their own. Is a hiring freeze enough?",
+        "correct": "Yes, about 28 will leave",
+        "wrong": [
+            { "text": "No, about 14 will leave", "why": "7% of 400 is 28, not 14." },
+            { "text": "No, only 7 will leave", "why": "7 is the percent, not the people." },
+            { "text": "Yes, but only with layoffs too", "why": "28 is already more than the 20 needed." }
+        ],
+        "explanation": "400 × 0.07 = 28, more than the 20 needed."
+    },
+    {
+        "id": "q65-3-1",
+        "codeWord": 65,
+        "level": 3,
+        "question": "A town is promised 900 jobs if it allows a new quarry beside its lake. Which two values collide?",
+        "correct": "Economic growth and protecting nature",
+        "wrong": [
+            { "text": "Fair pay and equal hiring", "why": "Those two support each other." },
+            { "text": "Honesty and long-term thinking", "why": "Those two support each other." },
+            { "text": "Data privacy and safety", "why": "Neither is at stake in a quarry." }
+        ],
+        "explanation": "Jobs versus the lake."
+    },
+    {
+        "id": "q65-4-1",
+        "codeWord": 65,
+        "level": 4,
+        "question": "Which pair truly pulls in opposite directions, rather than supporting each other?",
+        "correct": "A new smelter's income and clean air",
+        "wrong": [
+            { "text": "Fairness and equal opportunity", "why": "They support each other." },
+            { "text": "Ethics and long-term survival", "why": "They support each other." },
+            { "text": "Training and safety", "why": "They support each other." }
+        ],
+        "explanation": "Competing values must trade off."
+    },
+    {
+        "id": "q65-5-1",
+        "codeWord": 65,
+        "level": 5,
+        "question": "A copper firm enters a poor region with rare wildlife. Which proposal best addresses the values in conflict?",
+        "correct": "Mine a smaller area and fund restoration",
+        "wrong": [
+            { "text": "Maximize output in the first five years", "why": "That ignores nature." },
+            { "text": "Promote more women to manager", "why": "Good, but not the conflict here." },
+            { "text": "Move the head office to the region", "why": "That solves neither problem." }
+        ],
+        "explanation": "It gives something to both development and nature."
+    },
+    {
+        "id": "x48-4-1",
+        "codeWord": 48,
+        "level": 4,
+        "question": "Every farm draws freely from the same well, each acting sensibly for itself. The well runs dry. Which idea explains it, and which policy idea could help?",
+        "correct": "Tragedy of the commons; tradable limits",
+        "wrong": [
+            { "text": "Earth justice; more farms", "why": "Nobody claimed that nature has rights." },
+            {
+                "text": "Sustainable development; lower prices",
+                "why": "Nothing is about future generations."
+            },
+            { "text": "Cap and trade; no limits at all", "why": "The missing limit is the problem." }
+        ],
+        "explanation": "Shared resource, individual interest. A capped, tradable right limits total use.",
+        "termIds": ["commons", "capt"]
+    },
+    {
+        "id": "x49-5-1",
+        "codeWord": 49,
+        "level": 5,
+        "question": "A firm wants to compare a paper cup and a ceramic mug from raw material to disposal. Which tool, and which result might surprise it?",
+        "correct": "Life-cycle assessment; the mug needs many uses to win",
+        "wrong": [
+            { "text": "ISO 9001; the mug has fewer defects", "why": "9001 is quality, not environment." },
+            { "text": "Carbon offset; the cup becomes free", "why": "Offsets pay for cuts elsewhere." },
+            { "text": "Greenwashing; both look the same", "why": "Nobody is making a false claim." }
+        ],
+        "explanation": "Cradle to grave, counting energy to make and wash the mug.",
+        "termIds": ["lca"]
+    },
+    {
+        "id": "x48-5-1",
+        "codeWord": 48,
+        "level": 5,
+        "question": "A sneaker brand takes back old shoes, grinds them and makes soles for new ones. A rival plants trees to balance its emissions. Which ideas are these?",
+        "correct": "Circular economy, then carbon offset",
+        "wrong": [
+            {
+                "text": "Carbon offset, then circular economy",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            { "text": "Cap and trade, then earth justice", "why": "No permits or rights of nature here." },
+            { "text": "Life-cycle assessment, then scope 2", "why": "Nobody is measuring. They're acting." }
+        ],
+        "explanation": "Keeping materials in use versus paying for a reduction elsewhere.",
+        "termIds": ["circ", "offset"]
+    },
+    {
+        "id": "x53-4-1",
+        "codeWord": 53,
+        "level": 4,
+        "question": "A director is the chief executive's former business partner and owns a supplier to the firm. Why does a ratings agency object?",
+        "correct": "The director isn't independent",
+        "wrong": [
+            { "text": "The director isn't experienced", "why": "Experience isn't the objection." },
+            { "text": "The director isn't a shareholder", "why": "Directors don't have to own shares." },
+            { "text": "The director isn't an employee", "why": "Many good directors aren't employees." }
+        ],
+        "explanation": "Ties to management weaken oversight. There's also a conflict of interest.",
+        "termIds": ["indd", "conflint"]
+    },
+    {
+        "id": "x51-5-1",
+        "codeWord": 51,
+        "level": 5,
+        "question": "Owners spend $2 million on audits and incentive plans to keep managers honest, and managers still waste $1 million. What is the $3 million called?",
+        "correct": "Agency cost",
+        "wrong": [{ "text": "Fiduciary duty" }, { "text": "Fixed cost" }, { "text": "Goodwill" }],
+        "explanation": "Monitoring plus the loss from self-interest.",
+        "termIds": ["agcost"]
+    },
+    {
+        "id": "x50-5-1",
+        "codeWord": 50,
+        "level": 5,
+        "question": "After major accounting scandals, U.S. law made top executives personally certify the financial reports. Which law, and which problem does it target?",
+        "correct": "Sarbanes-Oxley; managers misleading owners",
+        "wrong": [
+            {
+                "text": "Foreign Corrupt Practices Act; bribery abroad",
+                "why": "That's about bribery abroad."
+            },
+            { "text": "GDPR; misuse of personal data", "why": "That's EU privacy law." },
+            { "text": "Clean Air Act; pollution", "why": "That's air pollution." }
+        ],
+        "explanation": "A governance fix for an agency problem.",
+        "termIds": ["sox", "agency"]
+    },
+    {
+        "id": "x52-4-1",
+        "codeWord": 52,
+        "level": 4,
+        "question": "A director learns of a deal that would enrich her but hurt shareholders. What does she owe them?",
+        "correct": "To put their interest ahead of her own",
+        "wrong": [
+            {
+                "text": "To follow the chief executive's wishes",
+                "why": "Her duty is to shareholders, not to the boss."
+            },
+            {
+                "text": "To treat every offer equally",
+                "why": "Equal treatment isn't the duty. Their interest is."
+            },
+            { "text": "To resign without comment", "why": "Silence doesn't protect them." }
+        ],
+        "explanation": "Fiduciary duty: loyalty and care.",
+        "termIds": ["fidu"]
+    },
+    {
+        "id": "x55-5-1",
+        "codeWord": 55,
+        "level": 5,
+        "question": "A company boasts of a \"green\" bottle. Its report shows total plastic use has doubled. Which term fits, and what would have exposed it sooner?",
+        "correct": "Greenwashing; measured results on the planet line",
+        "wrong": [
+            { "text": "Philanthropy; a larger donation", "why": "Giving money isn't the claim here." },
+            { "text": "Materiality; a new slogan", "why": "A slogan wouldn't expose anything." },
+            {
+                "text": "Circular economy; a bigger label",
+                "why": "Plastic use doubled, so nothing is circular."
+            }
+        ],
+        "explanation": "Claims without performance. Triple bottom line numbers show the truth.",
+        "termIds": ["greenw", "tbl"]
+    },
+    {
+        "id": "x54-4-1",
+        "codeWord": 54,
+        "level": 4,
+        "question": "\"Our only job is to make money for owners.\" \"We answer to everyone we affect.\" Which views are these?",
+        "correct": "Shareholder primacy, then stakeholder theory",
+        "wrong": [
+            {
+                "text": "Stakeholder theory, then shareholder primacy",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            { "text": "Philanthropy, then greenwashing", "why": "Nobody is donating or pretending." },
+            { "text": "Agency theory, then utilitarianism", "why": "Nobody is hired to act for another." }
+        ],
+        "explanation": "Owners only versus everyone affected.",
+        "termIds": ["shprim", "stkth"]
+    },
+    {
+        "id": "x55-4-1",
+        "codeWord": 55,
+        "level": 4,
+        "question": "A company can track 90 social and environmental issues but has money for six. What should it do first?",
+        "correct": "Find which matter most to it and its stakeholders",
+        "wrong": [
+            { "text": "Track all 90 lightly", "why": "Lightly tracking 90 helps nobody." },
+            { "text": "Copy a rival's six", "why": "A rival's issues may not be yours." },
+            { "text": "Pick the six that look best in ads", "why": "That's close to greenwashing." }
+        ],
+        "explanation": "Materiality assessment.",
+        "termIds": ["materi"]
+    },
+    {
+        "id": "x59-5-1",
+        "codeWord": 59,
+        "level": 5,
+        "question": "An investor wants industry-specific sustainability numbers that affect a firm's finances. A city wants to rate a green building. Which should each use?",
+        "correct": "SASB, then LEED",
+        "wrong": [
+            {
+                "text": "LEED, then SASB",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            { "text": "ISO 9001, then ISO 14001", "why": "Those cover quality and environment systems." },
+            { "text": "SA8000, then GRI", "why": "Those cover labor and general reporting." }
+        ],
+        "explanation": "Investor-focused disclosure by industry versus green buildings.",
+        "termIds": ["sasb", "leed"]
+    },
+    {
+        "id": "x58-5-1",
+        "codeWord": 58,
+        "level": 5,
+        "question": "A firm sells its delivery fleet and hires a contractor to do the same trips. Its scope 1 number falls. What really happened?",
+        "correct": "The emissions moved to scope 3",
+        "wrong": [
+            { "text": "The emissions disappeared", "why": "The trucks still burn fuel." },
+            { "text": "The emissions moved to scope 2", "why": "Scope 2 is purchased energy." },
+            { "text": "The emissions were offset", "why": "Nobody paid for an offset." }
+        ],
+        "explanation": "Same trips, same gases, now someone else's vehicles in its chain.",
+        "termIds": ["sc1", "sc3"]
+    },
+    {
+        "id": "x56-4-1",
+        "codeWord": 56,
+        "level": 4,
+        "question": "A fund rejects a firm with clean factories and happy workers, citing only the \"G.\" Which finding could explain it?",
+        "correct": "The founder controls the board and hides his pay",
+        "wrong": [
+            { "text": "The river near the plant is polluted", "why": "That's the E." },
+            { "text": "Workers lack safety gear", "why": "That's the S." },
+            { "text": "The product fails too often", "why": "That's product quality." }
+        ],
+        "explanation": "Governance is oversight, pay and transparency.",
+        "termIds": ["pgov"]
+    },
+    {
+        "id": "x57-5-1",
+        "codeWord": 57,
+        "level": 5,
+        "question": "A supplier wants proof that its working conditions are decent, certified by an outsider. ISO 26000 can't provide that. What can?",
+        "correct": "SA8000",
+        "wrong": [{ "text": "ISO 14001" }, { "text": "GRI Standards" }, { "text": "The UN Global Compact" }],
+        "explanation": "SA8000 is certifiable. ISO 26000 is guidance, and the Compact is a pledge.",
+        "termIds": ["sa8000", "iso26"]
+    },
+    {
+        "id": "x62-5-1",
+        "codeWord": 62,
+        "level": 5,
+        "question": "A U.S. firm's agent abroad pays a customs official to speed up a permit worth millions. \"It's normal there,\" he says. Which U.S. law is most at issue?",
+        "correct": "Foreign Corrupt Practices Act",
+        "wrong": [
+            { "text": "Sarbanes-Oxley certification rules", "why": "That's about financial reports." },
+            { "text": "Occupational Safety and Health Act" },
+            { "text": "Clean Air Act" }
+        ],
+        "explanation": "Bribing a foreign official to win or keep business.",
+        "termIds": ["fcpa"]
+    },
+    {
+        "id": "x65-5-1",
+        "codeWord": 65,
+        "level": 5,
+        "question": "A plant closing hurts 300 workers but saves 3,000 jobs elsewhere. One director counts the total good. Another says the 300 had a promise that can't be traded away. Which approaches are these?",
+        "correct": "Utilitarian, then rights",
+        "wrong": [
+            {
+                "text": "Rights, then utilitarian",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            { "text": "Virtue, then justice", "why": "Character and equal shares aren't what they argued." },
+            { "text": "Justice, then virtue", "why": "Character and equal shares aren't what they argued." }
+        ],
+        "explanation": "Greatest good versus entitlements that can't be traded.",
+        "termIds": ["util2", "rightsa"]
+    },
+    {
+        "id": "x61-4-1",
+        "codeWord": 61,
+        "level": 4,
+        "question": "A buyer who picks suppliers owns shares in one bidder. She chooses the best bid honestly, and it happens to be that firm. Is there still a problem?",
+        "correct": "Yes, her interests conflicted and weren't disclosed",
+        "wrong": [
+            { "text": "No, the best bid won", "why": "The conflict exists even when the outcome is fair." },
+            {
+                "text": "No, share ownership is legal",
+                "why": "Owning shares is legal. Hiding it is the problem."
+            },
+            { "text": "Yes, but only if the price was high", "why": "Price doesn't matter. Disclosure does." }
+        ],
+        "explanation": "The conflict exists whatever the outcome. Disclosure comes first.",
+        "termIds": ["conflint"]
+    },
+    {
+        "id": "x64-5-1",
+        "codeWord": 64,
+        "level": 5,
+        "question": "A firm in crisis can cut everyone's hours, fire the 20 oldest workers, or cut 20 jobs by lottery without telling anyone why. Which is easiest to defend as ethical?",
+        "correct": "Cut everyone's hours",
+        "wrong": [
+            { "text": "Fire the 20 oldest", "why": "That's age discrimination." },
+            { "text": "The unexplained lottery", "why": "No explanation means no transparency." },
+            { "text": "All are equally ethical", "why": "Two of them are unfair or secretive." }
+        ],
+        "explanation": "It shares the burden. The others are discriminatory or not transparent.",
+        "termIds": ["justa", "attrit"]
+    },
+    {
+        "id": "x62-4-1",
+        "codeWord": 62,
+        "level": 4,
+        "question": "A European shopper asks a store to delete all her personal data. The U.S. parent company refuses. Which rule is most likely to matter?",
+        "correct": "GDPR",
+        "wrong": [{ "text": "ISO 9001" }, { "text": "Sarbanes-Oxley" }, { "text": "LEED" }],
+        "explanation": "EU law protecting personal data, which can reach firms outside the EU.",
+        "termIds": ["gdpr"]
+    },
+    {
+        "id": "i59-3-1",
+        "codeWord": 59,
+        "level": 3,
+        "question": "A colleague says, \"Get the ISO 24000 certificate for social responsibility.\" What is wrong?",
+        "correct": "The number is 26000, and it isn't certifiable",
+        "wrong": [
+            {
+                "text": "The number is 14000, and it is certifiable",
+                "why": "14000 is the environment family."
+            },
+            {
+                "text": "The number is 9001, and it isn't certifiable",
+                "why": "9001 is quality, and you can be certified to it."
+            },
+            { "text": "Nothing is wrong", "why": "24000 isn't the social responsibility standard." }
+        ],
+        "explanation": "Social responsibility is ISO 26000. It's guidance, so nobody gets certified to it.",
+        "termIds": ["iso26"]
+    },
+    {
+        "id": "i49-4-1",
+        "codeWord": 49,
+        "level": 4,
+        "question": "A supplier is \"certified to the ISO 14000 family.\" Which standard's name should be on the certificate?",
+        "correct": "ISO 14001",
+        "wrong": [
+            { "text": "ISO 14000", "why": "That's the name of the family, not of the certificate." },
+            { "text": "ISO 9001", "why": "That's quality." },
+            { "text": "ISO 26000", "why": "That's guidance on social responsibility." }
+        ],
+        "explanation": "14000 is the family. 14001 is the one with requirements you're certified to.",
+        "termIds": ["iso14"]
+    },
+    {
+        "id": "i59-5-1",
+        "codeWord": 59,
+        "level": 5,
+        "question": "Match each business to the standard its buyers will ask for: car parts, aircraft parts, medical devices, food.",
+        "correct": "IATF 16949, AS9100, ISO 13485, ISO 22000",
+        "wrong": [
+            {
+                "text": "AS9100, IATF 16949, ISO 22000, ISO 13485",
+                "why": "Cars and aircraft are swapped, and so are food and medical."
+            },
+            { "text": "ISO 9001, ISO 14001, ISO 45001, ISO 27001", "why": "Those apply to any industry." },
+            { "text": "ISO 13485, AS9100, IATF 16949, ISO 22000", "why": "Cars and medical are swapped." }
+        ],
+        "explanation": "Each industry has its own quality or safety standard.",
+        "termIds": ["iatf", "as91", "iso13", "iso22"]
+    },
+    {
+        "id": "i49-4-2",
+        "codeWord": 49,
+        "level": 4,
+        "question": "A warehouse wants to cut injuries. A bank wants to survive a flood. A factory wants to cut its energy use. Which standards fit, in order?",
+        "correct": "ISO 45001, ISO 22301, ISO 50001",
+        "wrong": [
+            { "text": "ISO 22301, ISO 45001, ISO 50001", "why": "Safety and continuity are swapped." },
+            {
+                "text": "ISO 9001, ISO 14001, ISO 26000",
+                "why": "Those are quality, environment and social responsibility."
+            },
+            { "text": "ISO 50001, ISO 45001, ISO 22301", "why": "Match them one at a time." }
+        ],
+        "explanation": "45001 = safety, 22301 = continuity, 50001 = energy.",
+        "termIds": ["iso45", "iso223", "iso50"]
+    },
+    {
+        "id": "i57-4-1",
+        "codeWord": 57,
+        "level": 4,
+        "question": "A worker reaches into a jammed conveyor while a coworker turns the power back on. Which practice would have prevented the injury?",
+        "correct": "Lockout/tagout",
+        "wrong": [
+            { "text": "A packing list", "why": "That lists what's in a box." },
+            { "text": "Cycle counting", "why": "That counts stock." },
+            { "text": "Slotting", "why": "That decides where items go." }
+        ],
+        "explanation": "Lock the power off before anyone works on a machine.",
+        "termIds": ["loto"]
+    },
+    {
+        "id": "i57-3-1",
+        "codeWord": 57,
+        "level": 3,
+        "question": "A cleaning chemical splashes on someone's arm. Which document says what to do?",
+        "correct": "The safety data sheet",
+        "wrong": [
+            { "text": "The bill of lading", "why": "That's for the carrier." },
+            { "text": "The master schedule", "why": "That's the build plan." },
+            { "text": "The purchase order", "why": "That's for buying." }
+        ],
+        "explanation": "An SDS lists a chemical's dangers and first aid.",
+        "termIds": ["sds"]
+    },
+    {
+        "id": "i58-4-1",
+        "codeWord": 58,
+        "level": 4,
+        "question": "A company cuts its emissions by 90% and permanently removes the last 10% from the air. What can it claim?",
+        "correct": "Net zero",
+        "wrong": [
+            { "text": "Scope 3", "why": "That's a category of emissions." },
+            { "text": "Cap and trade", "why": "That's a permit market." },
+            { "text": "Greenwashing", "why": "It really did the work." }
+        ],
+        "explanation": "Cut nearly everything, then remove what's left.",
+        "termIds": ["netz"]
+    }
+]

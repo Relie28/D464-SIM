@@ -1,0 +1,58 @@
+[
+    {
+        "id": "po",
+        "name": "Perfect order percentage",
+        "group": "Delivery and money",
+        "codeWord": 40,
+        "countsForCodeWord": true,
+        "meaning": "The share of orders where nothing at all went wrong.",
+        "whenToUse": "“perfect delivery,” “could not ship,” “late,” “damaged”",
+        "formula": "Perfect % = (Total − Every failed order) ÷ Total",
+        "steps": [
+            "Subtract each kind of failure.",
+            "If some orders had two problems, count them once.",
+            "Divide what’s left by the total."
+        ],
+        "example": {
+            "question": "1,000 orders, 100 not shipped, 200 late.",
+            "steps": ["1,000 − 100 − 200 = 700", "700 ÷ 1,000"],
+            "answer": "70%"
+        },
+        "commonMistake": "Subtracting only one of the problems."
+    },
+    {
+        "id": "fr",
+        "name": "Fill rate",
+        "group": "Delivery and money",
+        "codeWord": 40,
+        "meaning": "The share of demand you met right away from stock.",
+        "whenToUse": "“filled from stock,” “demand of 500, had 460”",
+        "formula": "Fill rate = Units shipped at once ÷ Units ordered",
+        "steps": ["Find how many were shipped immediately.", "Divide by how many were wanted."],
+        "example": {
+            "question": "500 ordered, 460 shipped from stock.",
+            "steps": ["460 ÷ 500"],
+            "answer": "92%"
+        },
+        "commonMistake": "Dividing by what shipped rather than by what was ordered."
+    },
+    {
+        "id": "cc",
+        "name": "Cash-to-cash cycle",
+        "group": "Delivery and money",
+        "codeWord": 40,
+        "meaning": "How many days your money is tied up before it comes back.",
+        "whenToUse": "“days of inventory,” “receivables,” “payables”",
+        "formula": "Cash-to-cash = Inventory days + Receivable days − Payable days",
+        "steps": [
+            "Add the days stock sits and the days customers take to pay.",
+            "Subtract the days you take to pay suppliers."
+        ],
+        "example": {
+            "question": "45 inventory, 30 receivable, 50 payable.",
+            "steps": ["45 + 30 = 75", "75 − 50"],
+            "answer": "25 days"
+        },
+        "commonMistake": "Adding payables. Paying later helps you, so subtract."
+    }
+]

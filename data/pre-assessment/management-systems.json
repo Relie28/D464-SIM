@@ -1,0 +1,293 @@
+[
+    {
+        "number": 12,
+        "question": "Company X is working on developing a working model of their specialized earth-moving equipment and is testing it at a construction site. What is this test known as?",
+        "options": [
+            { "text": "Prototype" },
+            { "text": "Market", "whyWrong": "A market test checks whether people will buy it." },
+            { "text": "Quality", "whyWrong": "A quality check looks for defects in finished units." },
+            { "text": "Volume", "whyWrong": "Volume is how many you make." }
+        ],
+        "correctIndex": 0,
+        "attempt1": 0,
+        "attempt2": 0
+    },
+    {
+        "number": 13,
+        "question": "Which part of the house of quality is used to differentiate a product from similar products in the marketplace?",
+        "options": [
+            { "text": "Voice of the customer", "whyWrong": "That's what buyers want, not how you compare." },
+            { "text": "Competitive evaluation" },
+            { "text": "Relationship matrix", "whyWrong": "That links wants to technical features." },
+            { "text": "Technical features", "whyWrong": "Those are the engineering traits." }
+        ],
+        "correctIndex": 1,
+        "attempt1": 1,
+        "attempt2": 1
+    },
+    {
+        "number": 14,
+        "question": "What is the concept that helps design products for efficient production at the highest levels of quality?",
+        "options": [
+            { "text": "Design for manufacturability" },
+            { "text": "Design for assembly", "whyWrong": "Assembly only covers putting it together." },
+            { "text": "Design for environment", "whyWrong": "Environment covers recycling and pollution." },
+            { "text": "Design for reliability", "whyWrong": "Reliability covers working without failing." }
+        ],
+        "correctIndex": 0,
+        "attempt1": 0,
+        "attempt2": 0
+    },
+    {
+        "number": 15,
+        "question": "What is the probability that a piece of equipment will perform its intended function for a stated period of time under specified operating conditions known as?",
+        "options": [
+            { "text": "Serviceability", "whyWrong": "That's how easy it is to fix." },
+            { "text": "Reliability" },
+            { "text": "Functionality", "whyWrong": "That's what it can do." },
+            {
+                "text": "Durability",
+                "whyWrong": "That's how long it lasts before wearing out. It isn't a probability."
+            }
+        ],
+        "correctIndex": 1,
+        "attempt1": 3,
+        "attempt2": 3
+    },
+    {
+        "number": 16,
+        "question": "Which major input is used during quality function deployment to identify a product’s requirements?",
+        "options": [
+            { "text": "Equipment reliability", "whyWrong": "That's about machines, not customer needs." },
+            {
+                "text": "Technical specifications",
+                "whyWrong": "Specifications come out of the process. They aren't the input."
+            },
+            { "text": "Voice of the customer" },
+            { "text": "House of quality", "whyWrong": "That's the tool you put the input into." }
+        ],
+        "correctIndex": 2,
+        "attempt1": 1,
+        "attempt2": 2
+    },
+    {
+        "number": 17,
+        "question": "A candy maker proposes to ship its candies in big containers from its manufacturing plant to regional warehouses. The company will then pack different package sizes in its regional warehouses that are close to its customer demand. What is this strategy called?",
+        "options": [
+            {
+                "text": "Vertical integration",
+                "whyWrong": "That means owning more than one stage. Nothing was bought."
+            },
+            { "text": "Postponement" },
+            {
+                "text": "Pull system",
+                "whyWrong": "Pull means making only when someone asks. The key here is delaying the packing."
+            },
+            {
+                "text": "Forward integration",
+                "whyWrong": "That means buying a stage closer to the customer. Nothing was bought."
+            }
+        ],
+        "correctIndex": 1,
+        "attempt1": 3,
+        "attempt2": 3
+    },
+    {
+        "number": 18,
+        "question": "A component has a $4,000 fixed cost for in-house manufacturing and a variable cost of $5 per unit. What would be the total in-house manufacturing cost for 1,000 units?",
+        "options": [
+            { "text": "$4,005", "whyWrong": "Adds $5 once. You need $5 for each of 1,000 units." },
+            { "text": "$9,000" },
+            { "text": "$4,000,000", "whyWrong": "Multiplies the fixed cost by 1,000. It's paid once." },
+            { "text": "$4,005,000", "whyWrong": "Pays the fixed cost again for every unit." }
+        ],
+        "correctIndex": 1,
+        "attempt1": 0,
+        "attempt2": 2
+    },
+    {
+        "number": 19,
+        "question": "A medical-device company is providing custom-made replacement hips for patients. Which fulfillment strategy are they using in this case?",
+        "options": [
+            { "text": "Make-to-stock", "whyWrong": "Nobody stocks a hip made for one person." },
+            {
+                "text": "Assemble-to-order",
+                "whyWrong": "The hip itself is made to fit, not put together from stocked parts."
+            },
+            { "text": "Make-to-order" },
+            { "text": "Vertical integration", "whyWrong": "That's about owning supply chain stages." }
+        ],
+        "correctIndex": 2,
+        "attempt1": 2,
+        "attempt2": 2
+    },
+    {
+        "number": 20,
+        "question": "What is the key difference between make-to-stock and make-to-order fulfillment strategies?",
+        "options": [
+            {
+                "text": "The need to manufacture the finished good",
+                "whyWrong": "Both of them make the product."
+            },
+            { "text": "The need to hold finished goods inventory" },
+            {
+                "text": "The need to plan for raw materials and components",
+                "whyWrong": "Both of them need materials."
+            },
+            { "text": "The need to plan for the workforce", "whyWrong": "Both of them need workers." }
+        ],
+        "correctIndex": 1,
+        "attempt1": 2,
+        "attempt2": 0
+    },
+    {
+        "number": 21,
+        "question": "Which type of process is used in automobile manufacturing to assemble different vehicle models?",
+        "options": [
+            {
+                "text": "Continuous flow",
+                "whyWrong": "That's for things that pour, such as fuel or paint. You can count cars."
+            },
+            { "text": "Project", "whyWrong": "A project is one unique item, such as a bridge." },
+            {
+                "text": "Job shop",
+                "whyWrong": "In a job shop every item takes its own route. Cars all follow one line."
+            },
+            { "text": "Flow shop" }
+        ],
+        "correctIndex": 3,
+        "attempt1": 0,
+        "attempt2": 0
+    },
+    {
+        "number": 22,
+        "question": "Which technique is suited for performing forecasting with more than one independent variable?",
+        "options": [
+            {
+                "text": "Single exponential smoothing",
+                "whyWrong": "Smoothing uses only past demand, with no outside variables."
+            },
+            { "text": "Simple moving average", "whyWrong": "An average uses only past demand." },
+            { "text": "Multiple linear regression model" },
+            { "text": "Delphi method", "whyWrong": "Delphi uses expert opinions, not variables." }
+        ],
+        "correctIndex": 2,
+        "attempt1": 2,
+        "attempt2": 2
+    },
+    {
+        "number": 23,
+        "question": "For the last three months, sales of a product have been X units per month. What is next month's forecast using the three-month simple moving average method?",
+        "options": [
+            { "text": "X/3 units", "whyWrong": "Divides without adding first. X + X + X = 3X, then ÷ 3." },
+            { "text": "X units" },
+            { "text": "2X units", "whyWrong": "Nothing doubles here." },
+            { "text": "3X units", "whyWrong": "That's the sum. Divide by 3." }
+        ],
+        "correctIndex": 1,
+        "attempt1": 1,
+        "attempt2": 1
+    },
+    {
+        "number": 24,
+        "question": "What is characteristic of a product using a smoothing constant of 0.2 in simple exponential smoothing forecasting?",
+        "options": [
+            {
+                "text": "The product has a high weightage on the forecast for the current period.",
+                "whyWrong": "High weight means a constant near 1. This one is 0.2."
+            },
+            {
+                "text": "The product has a high responsiveness to the latest changes in the demand.",
+                "whyWrong": "High reaction needs a high constant, such as 0.8."
+            },
+            {
+                "text": "The product has a high reliability on the data other than historical sales and forecasting.",
+                "whyWrong": "Smoothing uses only past sales and forecasts."
+            },
+            { "text": "The product has a low responsiveness to the latest changes in the demand." }
+        ],
+        "correctIndex": 3,
+        "attempt1": 3,
+        "attempt2": 2
+    },
+    {
+        "number": 25,
+        "question": "Which parameter is required to calculate a forecast using the regression technique?",
+        "options": [
+            { "text": "Gradient", "whyWrong": "Everyday word for steepness. Regression calls it slope." },
+            { "text": "Slope" },
+            { "text": "Slant", "whyWrong": "Everyday word for a tilt. Regression calls it slope." },
+            { "text": "Decent", "whyWrong": "A descent is a fall. It isn't a regression term." }
+        ],
+        "correctIndex": 1,
+        "attempt1": 2,
+        "attempt2": 2
+    },
+    {
+        "number": 26,
+        "question": "How can a paper mill improve the economy of scale of a paper-cutting machine?",
+        "options": [
+            {
+                "text": "By increasing the operation’s cycle time",
+                "whyWrong": "A longer cycle means fewer units, so each costs more."
+            },
+            {
+                "text": "By reducing the capacity of the cutter",
+                "whyWrong": "Smaller capacity means less output to share the cost."
+            },
+            { "text": "By reducing the throughput volume", "whyWrong": "Fewer units each carry more cost." },
+            { "text": "By increasing the throughput volume" }
+        ],
+        "correctIndex": 3,
+        "attempt1": 3,
+        "attempt2": 2
+    },
+    {
+        "number": 27,
+        "question": "A cellular production unit requires 160 minutes of setup time, and each unit needs a processing time of five minutes. How much capacity of the production unit is required to process a lot of 100 units?",
+        "options": [
+            { "text": "2.5 hours", "whyWrong": "2.7 hours is setup alone. You still have to run 100 units." },
+            { "text": "10 hours", "whyWrong": "Too short. 160 + 500 = 660 minutes." },
+            { "text": "11 hours" },
+            { "text": "15 hours", "whyWrong": "15 hours is 900 minutes. The job needs 660." }
+        ],
+        "correctIndex": 2,
+        "attempt1": 3,
+        "attempt2": 3
+    },
+    {
+        "number": 28,
+        "question": "What is the makespan of a polishing process that started at 14:00 hours and completed at 16:00 hours?",
+        "options": [
+            { "text": "2 hours" },
+            { "text": "14 hours", "whyWrong": "14:00 is when it started, not how long it took." },
+            { "text": "16 hours", "whyWrong": "16:00 is when it ended, not how long it took." },
+            { "text": "24 hours", "whyWrong": "24 hours is a full day." }
+        ],
+        "correctIndex": 0,
+        "attempt1": 0,
+        "attempt2": 0
+    },
+    {
+        "number": 29,
+        "question": "Which statement describes a component with a very low makespan of operation?",
+        "options": [
+            { "text": "The component will have a high equipment utilization." },
+            {
+                "text": "The component will have a high customer service level.",
+                "whyWrong": "Makespan is a factory clock. It doesn't measure service."
+            },
+            {
+                "text": "The component will have a high manufacturing quality.",
+                "whyWrong": "Finishing fast says nothing about quality."
+            },
+            {
+                "text": "The component will have a long shelf life.",
+                "whyWrong": "Shelf life depends on the product."
+            }
+        ],
+        "correctIndex": 0,
+        "attempt1": 1,
+        "attempt2": 1
+    }
+]

@@ -1,0 +1,48 @@
+/* Search boxes, typed answers and switches. */
+
+.backup-text {
+    height: 130px;
+    font: 13px/1.4 monospace;
+    margin-top: 12px;
+}
+
+.search-box,
+.typed-answer {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    padding: 10px 14px;
+    min-width: 0;
+}
+
+.search-box {
+    flex: 1 1 160px;
+}
+
+.typed-answer {
+    width: 100%;
+    font-size: 20px;
+    padding: 15px;
+}
+
+.typed-answer.good {
+    border-color: var(--good);
+}
+
+.typed-answer.bad {
+    border-color: var(--bad);
+}
+
+.switch {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.switch input {
+    width: 20px;
+    height: 20px;
+    accent-color: var(--accent);
+}

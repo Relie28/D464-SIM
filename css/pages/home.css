@@ -1,0 +1,147 @@
+/* The Home page. */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 36px;
+    align-items: center;
+}
+
+.ready-score {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.big-number {
+    font:
+        900 68px/1 'Barlow Condensed',
+        sans-serif;
+    color: var(--accent);
+}
+
+.is-ready .big-number,
+.is-ready .ready-score b {
+    color: var(--good);
+}
+
+.ready-score b {
+    font:
+        700 24px/1.1 'Barlow Condensed',
+        sans-serif;
+}
+
+.ready-checks {
+    list-style: none;
+    padding: 0;
+    margin-top: 16px;
+    border-top: 1px solid var(--border);
+}
+
+.ready-checks li {
+    display: flex;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.ready-checks li:last-child {
+    border: 0;
+    padding-bottom: 0;
+}
+
+.ready-checks .passed span,
+.ready-checks .passed small {
+    color: var(--good);
+}
+
+.ready-checks b {
+    font-weight: 500;
+}
+
+.mode-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 32px;
+}
+
+.mode-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    transition:
+        border-color 0.15s,
+        background 0.15s;
+}
+
+.mode-card:hover {
+    border-color: var(--accent);
+    background: var(--surface-raised);
+}
+
+.mode-card b {
+    font:
+        700 25px/1.05 'Barlow Condensed',
+        sans-serif;
+}
+
+.mode-card span {
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.45;
+}
+
+.mode-card.main {
+    background: var(--accent);
+    border-color: var(--accent);
+}
+
+.mode-card.main:hover {
+    background: #7ff1ff;
+}
+
+.mode-card.main b,
+.mode-card.main span {
+    color: #06272c;
+}
+
+.resume-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-top: 24px;
+    border-color: var(--warning);
+}
+
+.resume-card .row {
+    margin: 0;
+}
+
+@media (max-width: 860px) {
+    .mode-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 700px) {
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        gap: 24px;
+    }
+}
+
+@media (max-width: 460px) {
+    .mode-grid {
+        grid-template-columns: 1fr;
+    }
+}

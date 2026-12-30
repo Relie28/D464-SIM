@@ -1,0 +1,175 @@
+{
+    "id": "proc",
+    "name": "What kind of process is it?",
+    "codeWord": 21,
+    "question": "Which type of process is typically used for this?",
+    "categories": [
+        { "id": "project", "name": "Project" },
+        { "id": "jobshop", "name": "Job shop" },
+        { "id": "batch", "name": "Batch" },
+        { "id": "flowshop", "name": "Flow shop (assembly line)" },
+        { "id": "contflow", "name": "Continuous flow" }
+    ],
+    "examples": [
+        {
+            "text": "Building a highway bridge",
+            "category": "project",
+            "why": "It's one of a kind, huge and stays in place."
+        },
+        {
+            "text": "Constructing a cruise ship",
+            "category": "project",
+            "why": "One enormous unit with its own schedule."
+        },
+        {
+            "text": "Organizing the Olympic Games",
+            "category": "project",
+            "why": "A one-time event with a start and an end."
+        },
+        {
+            "text": "Developing a new software system for one client",
+            "category": "project",
+            "why": "Unique, with its own team and deadline."
+        },
+        {
+            "text": "Remodeling a kitchen",
+            "category": "project",
+            "why": "A single, one-time job at a fixed site."
+        },
+        {
+            "text": "A repair garage fixing whatever car comes in",
+            "category": "jobshop",
+            "why": "Every car needs different work and takes its own route."
+        },
+        {
+            "text": "A hospital emergency room",
+            "category": "jobshop",
+            "why": "Each patient follows a different path."
+        },
+        {
+            "text": "A shop engraving custom trophies",
+            "category": "jobshop",
+            "why": "Small quantities, high variety, each order is different."
+        },
+        {
+            "text": "A machine shop making replacement parts to order",
+            "category": "jobshop",
+            "why": "Low volume, and each part has its own route."
+        },
+        {
+            "text": "A tailor's workshop",
+            "category": "jobshop",
+            "why": "Each garment is different and skilled work varies."
+        },
+        {
+            "text": "A print shop handling unrelated orders",
+            "category": "jobshop",
+            "why": "Every order needs its own steps and settings."
+        },
+        {
+            "text": "A bakery making 500 oatmeal cookies, then 500 ginger",
+            "category": "batch",
+            "why": "It runs one kind, changes over, then runs the next."
+        },
+        {
+            "text": "A paint maker mixing 1,000 cans of blue, then green",
+            "category": "batch",
+            "why": "Moderate runs with a cleanup between colors."
+        },
+        {
+            "text": "A clothing plant sewing a run of size M, then size L",
+            "category": "batch",
+            "why": "Groups of the same item, then a switch."
+        },
+        {
+            "text": "A drug maker producing one lot of tablets at a time",
+            "category": "batch",
+            "why": "Made and tested lot by lot."
+        },
+        {
+            "text": "A craft brewery with rotating beers",
+            "category": "batch",
+            "why": "One tank of one beer, then the next."
+        },
+        {
+            "text": "A university teaching one class section at a time",
+            "category": "batch",
+            "why": "A group moves through together."
+        },
+        {
+            "text": "Assembling several car models on one line",
+            "category": "flowshop",
+            "why": "Countable units, same order of steps, a few models."
+        },
+        {
+            "text": "Assembling dishwashers",
+            "category": "flowshop",
+            "why": "Every unit passes the same stations in the same order."
+        },
+        {
+            "text": "Assembling smartphones",
+            "category": "flowshop",
+            "why": "High volume, fixed sequence, several versions."
+        },
+        {
+            "text": "A fast-food kitchen making burgers in rush hour",
+            "category": "flowshop",
+            "why": "Same steps in the same order for every burger."
+        },
+        {
+            "text": "Assembling laptops with a few standard options",
+            "category": "flowshop",
+            "why": "One route, countable units."
+        },
+        {
+            "text": "A drive-through car wash",
+            "category": "flowshop",
+            "why": "Every car goes soap, rinse, wax, dry."
+        },
+        {
+            "text": "Putting together office chairs in volume",
+            "category": "flowshop",
+            "why": "Countable items along one line."
+        },
+        {
+            "text": "Refining crude oil into gasoline",
+            "category": "contflow",
+            "why": "It pours and runs nonstop."
+        },
+        {
+            "text": "Generating electricity",
+            "category": "contflow",
+            "why": "Output never stops and can't be counted in pieces."
+        },
+        {
+            "text": "Making paper in a giant rolling mill",
+            "category": "contflow",
+            "why": "One endless sheet, 24 hours a day."
+        },
+        {
+            "text": "Refining sugar",
+            "category": "contflow",
+            "why": "One undifferentiated output in huge volume."
+        },
+        {
+            "text": "Treating a city's drinking water",
+            "category": "contflow",
+            "why": "It flows all day without separate units."
+        },
+        {
+            "text": "Making sheets of flat glass",
+            "category": "contflow",
+            "why": "A furnace runs for years without stopping."
+        },
+        {
+            "text": "Producing industrial chemicals around the clock",
+            "category": "contflow",
+            "why": "Liquid output, automated, never stops."
+        },
+        {
+            "text": "Smelting steel in a blast furnace",
+            "category": "contflow",
+            "why": "Stopping it would be extremely costly, so it runs nonstop."
+        }
+    ]
+}

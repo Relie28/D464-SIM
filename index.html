@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="robots" content="noindex" />
+        <title>D464 SIM: Managing Operations Prep</title>
+
+        <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;900&family=IBM+Plex+Mono:wght@500&family=Barlow:wght@400;500&display=swap"
+        />
+        <link rel="stylesheet" href="css/index.css" />
+        <script type="module" src="js/main.js"></script>
+    </head>
+    <body>
+        <!-- Each data-go is the name of a page. The names are listed in js/pages/index.js. -->
+        <header>
+            <div>
+                <button class="logo" data-go="home">
+                    Managing OPS
+                    <span>
+                        SIM
+                    </span>
+                </button>
+                <nav aria-label="Main">
+                    <button data-go="home">Home</button>
+                    <button data-go="setup">Quiz</button>
+                    <button data-go="codes">Code words</button>
+                    <button data-go="must">Word bank</button>
+                    <button data-go="math">Math lab</button>
+                    <button data-go="sort">Sort it</button>
+                    <button data-go="progress">Progress</button>
+                </nav>
+            </div>
+        </header>
+
+        <div id="resume-session" aria-live="polite"></div>
+
+        <!-- The current page goes here. This message stays only if the app can't start. -->
+        <main id="app">
+            <p class="lead">
+                Loading. If this message stays, open dist/index.html instead, or start the app with
+                tools/serve.py. README.md explains both.
+            </p>
+        </main>
+    </body>
+</html>

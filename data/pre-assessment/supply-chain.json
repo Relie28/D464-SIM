@@ -1,0 +1,254 @@
+[
+    {
+        "number": 30,
+        "question": "Two quality control inspectors are conducting the final inspection of printed circuit boards (PCBs). Each inspector carries out quality checks on 50 PCBs per hour. The process assembles 60 PCBs per hour. What is the utilization of the inspection station?",
+        "options": [
+            { "text": "60 percent" },
+            {
+                "text": "83 percent",
+                "whyWrong": "That's 50 ÷ 60, which is upside down and counts one inspector."
+            },
+            { "text": "120 percent", "whyWrong": "That's 60 ÷ 50, which counts only one inspector." },
+            { "text": "240 percent", "whyWrong": "Nothing can be used 240% of the time." }
+        ],
+        "correctIndex": 0,
+        "attempt1": 2,
+        "attempt2": 2
+    },
+    {
+        "number": 31,
+        "question": "The process of producing printed circuit boards (PCBs) involves four serial activities. Activity A has an output of 280 units per hour, activity B has an output of 60 units per hour, activity C has an output of 45 units per hour, and activity D has an output of 85 per hour. What is the throughput of the process?",
+        "options": [
+            { "text": "45 units per hour" },
+            { "text": "85 units per hour", "whyWrong": "D can do 85, but C only feeds it 45." },
+            { "text": "60 units per hour", "whyWrong": "B can do 60, but C only passes 45." },
+            { "text": "280 units per hour", "whyWrong": "A can do 280, but C is the limit." }
+        ],
+        "correctIndex": 0,
+        "attempt1": 0,
+        "attempt2": 0
+    },
+    {
+        "number": 32,
+        "question": "Which statement accurately describes the application of the Theory of Constraints (TOC)?",
+        "options": [
+            {
+                "text": "TOC can only be applied to manufacturing processes.",
+                "whyWrong": "It also works for services, such as hospitals."
+            },
+            { "text": "TOC can be applied to manufacturing and service processes." },
+            {
+                "text": "TOC can only be applied to service processes.",
+                "whyWrong": "It also works in factories."
+            },
+            {
+                "text": "TOC can only be applied to financial processes.",
+                "whyWrong": "It isn't a finance method."
+            }
+        ],
+        "correctIndex": 1,
+        "attempt1": 1,
+        "attempt2": 1
+    },
+    {
+        "number": 33,
+        "question": "What happens to the economic order quantity (EOQ) if the annual demand for a product is doubled?",
+        "options": [
+            {
+                "text": "EOQ increases by 200%.",
+                "whyWrong": "200% is far too much. The square root slows the growth."
+            },
+            { "text": "EOQ decreases by 200%.", "whyWrong": "More demand never makes orders smaller." },
+            { "text": "EOQ increases by 40%." },
+            { "text": "EOQ decreases by 40%.", "whyWrong": "Right size, wrong direction. Demand went up." }
+        ],
+        "correctIndex": 2,
+        "attempt1": 2,
+        "attempt2": 3
+    },
+    {
+        "number": 34,
+        "question": "Which purpose does Work-in-Process (WIP) inventory serve?",
+        "options": [
+            { "text": "Used as an input to a process", "whyWrong": "That's raw material." },
+            { "text": "Meets expected customer demand", "whyWrong": "That's finished goods." },
+            { "text": "Acts as a buffer between process activities" },
+            { "text": "Used to repair broken equipment", "whyWrong": "That's MRO supplies." }
+        ],
+        "correctIndex": 2,
+        "attempt1": 2,
+        "attempt2": 2
+    },
+    {
+        "number": 35,
+        "question": "Which function in an organization prefers to minimize inventory investments?",
+        "options": [
+            { "text": "Sales", "whyWrong": "Sales wants plenty of stock so it never loses a sale." },
+            { "text": "Customer service", "whyWrong": "Service wants stock ready for customers." },
+            { "text": "Finance" },
+            { "text": "Information technology", "whyWrong": "IT runs systems. It doesn't decide on stock." }
+        ],
+        "correctIndex": 2,
+        "attempt1": 2,
+        "attempt2": 2
+    },
+    {
+        "number": 36,
+        "question": "Which example describes a dependent demand stock keeping unit (SKU)?",
+        "options": [
+            { "text": "Airplanes", "whyWrong": "Airlines buy airplanes, so demand comes from customers." },
+            { "text": "Printers", "whyWrong": "Shoppers buy printers directly." },
+            { "text": "Car gear sub-assembly" },
+            { "text": "Toothpaste", "whyWrong": "Shoppers buy toothpaste directly." }
+        ],
+        "correctIndex": 2,
+        "attempt1": 2,
+        "attempt2": 3
+    },
+    {
+        "number": 37,
+        "question": "What is affected when an order for toilet paper placed by a supermarket is delayed because of a labor strike at the toilet paper factory?",
+        "options": [
+            { "text": "Lead time" },
+            { "text": "Forecast accuracy", "whyWrong": "The forecast didn't change. The delivery did." },
+            { "text": "Ordering cost", "whyWrong": "Placing an order costs the same." },
+            { "text": "Demand quantity", "whyWrong": "Shoppers still want the same amount." }
+        ],
+        "correctIndex": 0,
+        "attempt1": 0,
+        "attempt2": 0
+    },
+    {
+        "number": 38,
+        "question": "A retailer sells loaves of bread for $5 each and has an estimated daily demand of 250 loaves. The lot size for ordering is 500 units. What is the average cycle inventory of the bread?",
+        "options": [
+            { "text": "2", "whyWrong": "That's 500 ÷ 250, the days one lot lasts." },
+            { "text": "8", "whyWrong": "Doesn't come from these numbers." },
+            { "text": "125", "whyWrong": "That halves daily demand. Halve the lot size instead." },
+            { "text": "250" }
+        ],
+        "correctIndex": 3,
+        "attempt1": 2,
+        "attempt2": 2
+    },
+    {
+        "number": 39,
+        "question": "Which function of the supply chain operations reference (SCOR) model develops strategies for the supply chain?",
+        "options": [
+            { "text": "Plan" },
+            { "text": "Source", "whyWrong": "Source is buying." },
+            { "text": "Make", "whyWrong": "Make is producing." },
+            { "text": "Deliver", "whyWrong": "Deliver is getting it to the customer." }
+        ],
+        "correctIndex": 0,
+        "attempt1": 1,
+        "attempt2": 0
+    },
+    {
+        "number": 40,
+        "question": "A manufacturer received 1,000 orders in a week and could not ship 100 of those orders due to stockout. They were unable to deliver 200 units on time due to transportation unavailability. What is the perfect delivery-fulfillment percentage in this scenario?",
+        "options": [
+            { "text": "30%", "whyWrong": "30% is the share that went wrong." },
+            { "text": "70%" },
+            { "text": "80%", "whyWrong": "Forgets the 100 orders that couldn't ship." },
+            { "text": "90%", "whyWrong": "Forgets the 200 late ones." }
+        ],
+        "correctIndex": 1,
+        "attempt1": 1,
+        "attempt2": 1
+    },
+    {
+        "number": 41,
+        "question": "A shipment of car steering wheels was delayed at a border crossing between two countries following a change in the tax regime. Which type of supply-chain risk does this represent?",
+        "options": [
+            { "text": "Capacity", "whyWrong": "The supplier could still make enough." },
+            { "text": "Logistics", "whyWrong": "Delay is the symptom. Ask what caused it." },
+            { "text": "Infrastructure", "whyWrong": "The roads and systems worked." },
+            { "text": "Economic" }
+        ],
+        "correctIndex": 3,
+        "attempt1": 3,
+        "attempt2": 3
+    },
+    {
+        "number": 42,
+        "question": "Which metric is used as a performance measure of supply chain sustainability of an oil refinery unit?",
+        "options": [
+            { "text": "Energy reduction" },
+            { "text": "Total supply chain costs", "whyWrong": "That's a cost measure." },
+            { "text": "Return on investment", "whyWrong": "That's a money measure." },
+            { "text": "Order fulfillment lead time", "whyWrong": "That's a speed measure." }
+        ],
+        "correctIndex": 0,
+        "attempt1": 0,
+        "attempt2": 0
+    },
+    {
+        "number": 43,
+        "question": "The recall of toys sold at a store was tracked to the use of lead-tainted paint by the toy manufacturer. Which supply chain capability helped track the source of the recall?",
+        "options": [
+            { "text": "Agility", "whyWrong": "Agility is reacting quickly to change." },
+            { "text": "Responsiveness", "whyWrong": "Responsiveness is filling orders fast." },
+            { "text": "Visibility" },
+            { "text": "Resilience", "whyWrong": "Resilience is recovering after trouble." }
+        ],
+        "correctIndex": 2,
+        "attempt1": 2,
+        "attempt2": 2
+    },
+    {
+        "number": 44,
+        "question": "Which supply-chain activity does logistics manage?",
+        "options": [
+            { "text": "Suppliers", "whyWrong": "Purchasing manages suppliers." },
+            { "text": "Advertising", "whyWrong": "Marketing manages advertising." },
+            { "text": "Demand", "whyWrong": "Demand planning manages demand." },
+            { "text": "Material flow" }
+        ],
+        "correctIndex": 3,
+        "attempt1": 3,
+        "attempt2": 3
+    },
+    {
+        "number": 45,
+        "question": "Which supply chain phenomenon occurs when each member of a supply chain orders up to buffer its own inventory?",
+        "options": [
+            { "text": "Order quantity vacillation", "whyWrong": "Not a real supply chain term." },
+            { "text": "Demand variance", "whyWrong": "That's a symptom, not the name of the effect." },
+            {
+                "text": "Visibility amplification",
+                "whyWrong": "Not a real term. Visibility would reduce the problem."
+            },
+            { "text": "Bullwhip effect" }
+        ],
+        "correctIndex": 3,
+        "attempt1": 3,
+        "attempt2": 3
+    },
+    {
+        "number": 46,
+        "question": "What is the best mode of transportation for natural gas?",
+        "options": [
+            { "text": "Air", "whyWrong": "Far too expensive for gas." },
+            { "text": "Pipeline" },
+            { "text": "Rail", "whyWrong": "Rail suits solids and heavy bulk." },
+            { "text": "Truck", "whyWrong": "Trucks carry too little for constant flow." }
+        ],
+        "correctIndex": 1,
+        "attempt1": 1,
+        "attempt2": 1
+    },
+    {
+        "number": 47,
+        "question": "A truck owned by a logistics company delivers a shipment of cookies from the factory located in city A to a warehouse in city B. The same truck carries a smartphone shipment back from city B to city A. What is the name of this logistics process?",
+        "options": [
+            { "text": "Consolidation", "whyWrong": "That's combining small loads into one." },
+            { "text": "Backorder", "whyWrong": "That's an order waiting for stock." },
+            { "text": "Bullwhip", "whyWrong": "That's order swings growing upstream." },
+            { "text": "Backhaul" }
+        ],
+        "correctIndex": 3,
+        "attempt1": 3,
+        "attempt2": 3
+    }
+]

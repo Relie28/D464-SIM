@@ -1,0 +1,88 @@
+/* Rows that open to show a question again. */
+
+.review-row {
+    border-bottom: 1px solid var(--border);
+    padding: 13px 0;
+}
+
+.review-row summary {
+    cursor: pointer;
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    list-style: none;
+}
+
+.review-row summary::-webkit-details-marker {
+    display: none;
+}
+
+.review-row summary > span:first-child {
+    flex: 1;
+}
+
+.review-row summary:hover {
+    color: var(--accent);
+}
+
+.review-row summary b {
+    font-weight: 500;
+    display: block;
+}
+
+.review-row[open] {
+    padding-bottom: 22px;
+}
+
+.answer-line {
+    margin-top: 10px;
+}
+
+.answer-line.bad {
+    color: var(--bad);
+}
+
+.answer-line b {
+    font-weight: 500;
+}
+
+.review-row > p {
+    margin-top: 10px;
+}
+
+.history-marks {
+    display: flex;
+    gap: 4px;
+    flex: none;
+}
+
+.history-marks i {
+    font-style: normal;
+    font-size: 13px;
+    width: 20px;
+    text-align: center;
+}
+
+.history-marks .right {
+    color: var(--good);
+}
+
+.history-marks .wrong {
+    color: var(--bad);
+}
+
+.pick-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 8px;
+}
+
+@media (max-width: 700px) {
+    .review-row.comparison-row summary {
+        flex-wrap: wrap;
+    }
+
+    .review-row.comparison-row summary > span:first-child {
+        flex: 1 1 100%;
+    }
+}

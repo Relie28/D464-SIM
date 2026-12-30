@@ -1,0 +1,56 @@
+[
+    {
+        "id": "pt",
+        "name": "PERT time estimate",
+        "group": "Projects and environment",
+        "codeWord": 10,
+        "meaning": "A fair guess at a task’s length from a best, likely and worst case.",
+        "whenToUse": "“optimistic, most likely, pessimistic”",
+        "formula": "Time = (Optimistic + 4 × Most likely + Pessimistic) ÷ 6",
+        "steps": ["Multiply the most likely time by 4.", "Add the best and worst.", "Divide by 6."],
+        "example": {
+            "question": "4, 6 and 14 days.",
+            "steps": ["4 × 6 = 24", "4 + 24 + 14 = 42", "42 ÷ 6"],
+            "answer": "7 days"
+        },
+        "commonMistake": "Averaging the three numbers."
+    },
+    {
+        "id": "sl",
+        "name": "Slack and the critical path",
+        "group": "Projects and environment",
+        "codeWord": 10,
+        "countsForCodeWord": true,
+        "meaning": "Slack is how late a task can start without delaying the project. Zero slack means critical.",
+        "whenToUse": "“earliest start,” “latest start,” “critical path”",
+        "formula": "Slack = Latest start − Earliest start",
+        "steps": [
+            "Subtract the earliest start from the latest start.",
+            "Zero means the task is on the critical path.",
+            "The critical path is the longest route through the project."
+        ],
+        "example": {
+            "question": "Earliest start day 8, latest start day 14.",
+            "steps": ["14 − 8"],
+            "answer": "6 days of slack"
+        },
+        "commonMistake": "Thinking big slack means important. It’s the opposite."
+    },
+    {
+        "id": "sh",
+        "name": "Emissions share by scope",
+        "group": "Projects and environment",
+        "codeWord": 58,
+        "countsForCodeWord": true,
+        "meaning": "How much of a footprint comes from each scope.",
+        "whenToUse": "“scope 1, 2, 3,” “what share”",
+        "formula": "Share = Scope amount ÷ Total emissions",
+        "steps": ["Add all three scopes.", "Divide the one you want by the total."],
+        "example": {
+            "question": "100, 300 and 1,600 tons.",
+            "steps": ["100 + 300 + 1,600 = 2,000", "Scope 3: 1,600 ÷ 2,000"],
+            "answer": "80%"
+        },
+        "commonMistake": "Dividing by the other scopes only."
+    }
+]

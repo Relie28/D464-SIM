@@ -1,0 +1,147 @@
+[
+    {
+        "id": "ci",
+        "name": "Average cycle inventory",
+        "group": "Inventory",
+        "codeWord": 38,
+        "countsForCodeWord": true,
+        "meaning": "The average amount you’re holding between deliveries. You start full and run down to empty, so on average you have half.",
+        "whenToUse": "“average cycle inventory,” “lot size,” “order quantity”",
+        "formula": "Average cycle inventory = Order quantity ÷ 2",
+        "steps": [
+            "Find the lot size (how many you order at once).",
+            "Divide by 2.",
+            "Ignore price and daily demand. They’re extra.",
+            "If safety stock is given and it asks for total average stock, add all of it."
+        ],
+        "example": {
+            "question": "Bread sells for $5, daily demand 250, lot size 500.",
+            "steps": ["Lot size: 500", "500 ÷ 2"],
+            "answer": "250 loaves"
+        },
+        "commonMistake": "Halving daily demand, which gives 125. That’s the answer you picked twice."
+    },
+    {
+        "id": "eoq",
+        "name": "Economic order quantity (EOQ)",
+        "group": "Inventory",
+        "codeWord": 33,
+        "countsForCodeWord": true,
+        "meaning": "The order size that costs least overall. Order too often and you pay for ordering. Order too much and you pay for storage.",
+        "whenToUse": "“cost to place an order,” “holding cost,” “order size”",
+        "formula": "EOQ = √(2 × D × S ÷ H)",
+        "steps": [
+            "D is yearly demand, S is cost per order, H is yearly holding cost per unit.",
+            "Multiply 2 × D × S.",
+            "Divide by H.",
+            "Take the square root."
+        ],
+        "example": {
+            "question": "D = 1,000, S = $20, H = $4.",
+            "steps": ["2 × 1,000 × 20 = 40,000", "40,000 ÷ 4 = 10,000", "√10,000"],
+            "answer": "100 units"
+        },
+        "commonMistake": "Forgetting the 2, or forgetting the square root."
+    },
+    {
+        "id": "eoc",
+        "name": "EOQ when demand changes",
+        "group": "Inventory",
+        "codeWord": 33,
+        "countsForCodeWord": true,
+        "meaning": "Because of the square root, order size grows more slowly than demand.",
+        "whenToUse": "“demand is doubled,” “what happens to the EOQ”",
+        "formula": "New EOQ = Old EOQ × √(change in demand)",
+        "steps": [
+            "Write demand as a multiple, such as 2 for doubled.",
+            "Take the square root.",
+            "Subtract 1 and turn it into a percent."
+        ],
+        "example": {
+            "question": "Demand doubles.",
+            "steps": ["√2 = 1.41", "1.41 − 1 = 0.41"],
+            "answer": "up about 40%"
+        },
+        "commonMistake": "Saying it doubles too. Demand is under the root."
+    },
+    {
+        "id": "rop",
+        "name": "Reorder point",
+        "group": "Inventory",
+        "codeWord": 37,
+        "meaning": "The stock level that tells you to order again.",
+        "whenToUse": "“lead time,” “daily demand,” “when to reorder”",
+        "formula": "ROP = Daily demand × Lead time + Safety stock",
+        "steps": ["Multiply daily demand by the days you wait.", "Add safety stock if there is any."],
+        "example": {
+            "question": "50 a day, 6-day wait, 80 safety stock.",
+            "steps": ["50 × 6 = 300", "300 + 80"],
+            "answer": "380 units"
+        },
+        "commonMistake": "Leaving out the safety stock."
+    },
+    {
+        "id": "it",
+        "name": "Inventory turnover",
+        "group": "Inventory",
+        "codeWord": 35,
+        "meaning": "How many times a year you sell through your stock.",
+        "whenToUse": "“turns,” “cost of goods sold,” “average inventory”",
+        "formula": "Turnover = Cost of goods sold ÷ Average inventory",
+        "steps": ["Use cost of goods sold, not sales revenue.", "Divide by average inventory value."],
+        "example": {
+            "question": "COGS $1.2 million, average stock $200,000.",
+            "steps": ["1,200,000 ÷ 200,000"],
+            "answer": "6 turns a year"
+        },
+        "commonMistake": "Using sales revenue instead of cost of goods sold."
+    },
+    {
+        "id": "ds",
+        "name": "Days of supply",
+        "group": "Inventory",
+        "codeWord": 37,
+        "meaning": "How long your stock will last.",
+        "whenToUse": "“how long will it last,” “daily usage”",
+        "formula": "Days = Inventory ÷ Daily usage",
+        "steps": ["Divide what you have by what you use each day."],
+        "example": { "question": "300 units, 20 used a day.", "steps": ["300 ÷ 20"], "answer": "15 days" },
+        "commonMistake": "Multiplying instead of dividing."
+    },
+    {
+        "id": "mrp",
+        "name": "Net requirements (MRP)",
+        "group": "Inventory",
+        "codeWord": 36,
+        "meaning": "How many parts you still need after counting what you have.",
+        "whenToUse": "“on hand,” “on order,” “parts per unit”",
+        "formula": "Net = (Units to build × Parts each) − On hand − On order",
+        "steps": [
+            "Multiply units to build by parts in each.",
+            "Subtract what’s on the shelf.",
+            "Subtract what’s already coming."
+        ],
+        "example": {
+            "question": "120 tables, 4 legs each, 100 on hand, 60 coming.",
+            "steps": ["120 × 4 = 480", "480 − 100 − 60"],
+            "answer": "320 legs"
+        },
+        "commonMistake": "Forgetting the parts already on order."
+    },
+    {
+        "id": "atp",
+        "name": "Available-to-promise (ATP)",
+        "group": "Inventory",
+        "codeWord": 40,
+        "meaning": "How many units you can still promise to a new customer.",
+        "whenToUse": "“on hand,” “scheduled,” “already committed”",
+        "formula": "ATP = On hand + Scheduled production − Committed orders",
+        "steps": ["Add stock and scheduled production.", "Subtract what’s already promised."],
+        "example": {
+            "question": "40 on hand, 60 being built, 75 promised.",
+            "steps": ["40 + 60 = 100", "100 − 75"],
+            "answer": "25 units"
+        },
+        "commonMistake": "Forgetting that some stock is already promised."
+    }
+]

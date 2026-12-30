@@ -1,0 +1,65 @@
+/* The bar chart of full tests. */
+
+.test-chart {
+    position: relative;
+    display: flex;
+    gap: 12px;
+    align-items: flex-end;
+    height: 180px;
+    overflow-x: auto;
+    padding-right: 44px;
+}
+
+.chart-bar {
+    width: 76px;
+    flex: none;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.chart-bar span {
+    background: var(--background);
+    position: relative;
+    z-index: 1;
+    padding: 0 5px;
+}
+
+.chart-bar i {
+    width: 44px;
+    border-radius: 3px 3px 0 0;
+    background: var(--accent);
+}
+
+.chart-bar i.wgu {
+    background: #5b6579;
+}
+
+.chart-bar i.retake {
+    background: #a78bfa;
+}
+
+.chart-bar small {
+    font-size: 12.5px;
+    height: 34px;
+    line-height: 1.2;
+}
+
+.test-chart u {
+    position: absolute;
+    left: 0;
+    right: 0;
+    border-top: 1px dashed var(--good);
+    pointer-events: none;
+}
+
+.test-chart u em {
+    position: absolute;
+    right: 0;
+    top: -22px;
+    color: var(--good);
+    font-style: normal;
+    font-size: 14px;
+}

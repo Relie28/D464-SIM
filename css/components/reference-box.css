@@ -1,0 +1,86 @@
+/* Clue, why and trap boxes, and term definitions. */
+
+.reference-box {
+    display: grid;
+    grid-template-columns: 92px 1fr;
+    gap: 8px 12px;
+    margin-top: 14px;
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+}
+
+.reference-box dt {
+    color: var(--text-muted);
+}
+
+.reference-box dd {
+    margin: 0;
+}
+
+.reference-box b {
+    color: var(--accent);
+    font-weight: 500;
+}
+
+.term-list {
+    grid-template-columns: minmax(120px, 190px) 1fr;
+}
+
+.term-list dt {
+    color: var(--accent);
+}
+
+.term-name {
+    color: var(--text) !important;
+}
+
+.glossary {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+}
+
+.glossary summary {
+    cursor: pointer;
+    color: var(--accent);
+}
+
+.glossary p {
+    margin-top: 9px;
+    font-size: 16px;
+}
+
+.glossary b {
+    font-weight: 500;
+}
+
+.glossary span {
+    color: var(--text-muted);
+}
+
+.other-options {
+    padding-left: 20px;
+    margin: 12px 0;
+    color: var(--text-muted);
+}
+
+.other-options li {
+    margin: 6px 0;
+}
+
+.other-options b {
+    color: var(--text);
+    font-weight: 500;
+    margin-right: 4px;
+}
+
+@media (max-width: 700px) {
+    .reference-box {
+        grid-template-columns: 1fr;
+        gap: 2px;
+    }
+
+    .reference-box dd {
+        margin-bottom: 8px;
+    }
+}

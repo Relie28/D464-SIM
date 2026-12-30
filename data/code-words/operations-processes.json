@@ -1,0 +1,112 @@
+[
+    {
+        "number": 1,
+        "competency": "C1",
+        "topic": "Foundational Concepts",
+        "termId": "perish",
+        "clue": "consulting, advice, \"service delivery\"",
+        "answer": "Can't be stored",
+        "why": "You can't put an hour of advice on a shelf. If nobody buys it today, it's gone. That is the core difference between a service and a product.",
+        "trap": "\"Patents\" and \"easy to forecast\" sound businesslike, but they describe products or steady demand. Ask: could I stack it in a warehouse?"
+    },
+    {
+        "number": 2,
+        "competency": "C1",
+        "topic": "Foundational Concepts",
+        "termId": "mfgp",
+        "clue": "\"raw material\" + \"after the supplier\"",
+        "answer": "Manufacturing plant",
+        "why": "Follow the item, not the money: supplier → plant → distribution → store → customer. Raw material isn't a product yet, so something has to make it into one.",
+        "trap": "On the pre-assessment you jumped to the retail store both times. A store can't sell raw cotton. If it's still raw, the next stop is the factory."
+    },
+    {
+        "number": 3,
+        "competency": "C1",
+        "topic": "Performance Metrics",
+        "termId": "csat",
+        "clue": "\"customer ratings\"",
+        "answer": "Future purchases",
+        "why": "Happy people come back. Ratings measure how a customer feels, so they predict what that customer does next.",
+        "trap": "Productivity, forecast accuracy and inventory are inside-the-company numbers. Ratings come from outside."
+    },
+    {
+        "number": 4,
+        "competency": "C1",
+        "topic": "Performance Metrics",
+        "termId": "flex",
+        "clue": "\"adapt quickly\" + \"changing requirements\"",
+        "answer": "Flexibility",
+        "why": "Flexible means you bend. The key words are change and adapt, not happy or fast.",
+        "trap": "Customer satisfaction shares the word \"customer.\" That is bait: the question asks what lets you change, not how the customer feels."
+    },
+    {
+        "number": 5,
+        "competency": "C1",
+        "topic": "Competitive Priorities and Strategies",
+        "termId": "masscust",
+        "clue": "\"customer specifications\" + something built in volume",
+        "answer": "Mass customization",
+        "why": "You choose the parts, but it still rolls off an efficient line. Both halves are needed: personal and high volume.",
+        "trap": "A ship or a building is custom but one of a kind, so it's a project. Lotion in big batches is volume without choice."
+    },
+    {
+        "number": 6,
+        "competency": "C1",
+        "topic": "Competitive Priorities and Strategies",
+        "termId": "periph",
+        "clue": "\"peripheral goods\"",
+        "answer": "An add-on you can touch",
+        "why": "Peripheral means around the edge. Goods means physical. So look for a physical extra, like a charger.",
+        "trap": "Support, financing and leasing are peripheral services. Software isn't a physical good. Watch the word \"goods.\""
+    },
+    {
+        "number": 7,
+        "competency": "C1",
+        "topic": "Technology in Business",
+        "termId": "ai",
+        "clue": "AI + \"complexity\" + \"amount of data\"",
+        "answer": "It recommends",
+        "why": "A dashboard shows you things. AI's value is weighing many constraints at once and telling you what to do.",
+        "trap": "\"Display\" and \"monitor\" are ordinary software. On the pre-assessment you picked display both times. Look for a decision verb: recommend, predict, optimize."
+    },
+    {
+        "number": 8,
+        "competency": "C1",
+        "topic": "Technology in Business",
+        "termId": "threed",
+        "clue": "\"3D printing\" + business use",
+        "answer": "Prototypes before scaling",
+        "why": "It's slow per piece but needs no tooling, so it's perfect for making one and bad for making a million.",
+        "trap": "\"Improve productivity\" is what mass production does. 3D printing wins on the first copy."
+    },
+    {
+        "number": 9,
+        "competency": "C1",
+        "topic": "Project Management",
+        "termId": "iron",
+        "clue": "\"effective project management\"",
+        "answer": "On time, within budget, to scope",
+        "why": "A project manager guards three things: scope, time and cost. The answer will be one of them.",
+        "trap": "Cutting-edge technology and compliance are nice outcomes, but they come from engineers and lawyers."
+    },
+    {
+        "number": 10,
+        "competency": "C1",
+        "topic": "Project Management",
+        "termId": "cpath",
+        "clue": "\"critical path\"",
+        "answer": "Slack of 0",
+        "why": "Slack is wiggle room. Critical means no wiggle room: if this slips a day, everything slips a day.",
+        "trap": "On the pre-assessment you picked slack of 3 both times. A bigger slack means less critical. Look for zero."
+    },
+    {
+        "number": 11,
+        "competency": "C1",
+        "topic": "Supply Chains in a Global Disaster",
+        "termId": "capadj",
+        "clue": "\"after a disruption\" + capacity",
+        "answer": "Use the sites that still work",
+        "why": "When one plant is down, the fastest capacity is what you already own that's still standing.",
+        "trap": "New buildings and automation take months. After a disruption, choose what works now."
+    }
+]

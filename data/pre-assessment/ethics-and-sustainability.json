@@ -1,0 +1,317 @@
+[
+    {
+        "number": 48,
+        "question": "Which concept states that Earth and all living things that constitute it have fundamental rights, including the right to exist and the right to have a habitat or a place to be?",
+        "options": [
+            { "text": "Tragedy of the commons", "whyWrong": "That's a shared resource ruined by overuse." },
+            {
+                "text": "Sustainable development",
+                "whyWrong": "That's meeting needs without harming future people. It isn't about nature's rights."
+            },
+            { "text": "Earth justice" },
+            { "text": "Cap and trade", "whyWrong": "That's trading pollution permits." }
+        ],
+        "correctIndex": 2,
+        "attempt1": 1,
+        "attempt2": 1
+    },
+    {
+        "number": 49,
+        "question": "Which standard promotes effective environmental management systems in business organizations by providing cost-effective tools?",
+        "options": [
+            { "text": "ISO 9001", "whyWrong": "9001 is quality management." },
+            { "text": "ISO 17025", "whyWrong": "17025 is for testing labs." },
+            { "text": "ISO 14000" },
+            { "text": "ISO 27001", "whyWrong": "27001 is information security." }
+        ],
+        "correctIndex": 2,
+        "attempt1": 0,
+        "attempt2": 2
+    },
+    {
+        "number": 50,
+        "question": "Which framework identifies how investors control management’s actions and how the responsibilities are divided between owners and managers?",
+        "options": [
+            {
+                "text": "Corporate social responsibility",
+                "whyWrong": "That's what a company does for society."
+            },
+            { "text": "Corporate governance" },
+            { "text": "Triple bottom line", "whyWrong": "That measures people, planet and profit." },
+            {
+                "text": "Agency relationship",
+                "whyWrong": "That's one manager acting for an owner. It isn't the whole system."
+            }
+        ],
+        "correctIndex": 1,
+        "attempt1": 1,
+        "attempt2": 1
+    },
+    {
+        "number": 51,
+        "question": "According to the agency theory, which role is expected to perform and make decisions on behalf of the owner of an enterprise?",
+        "options": [
+            { "text": "A manager" },
+            { "text": "A supplier", "whyWrong": "A supplier sells to the company." },
+            { "text": "A distributor", "whyWrong": "A distributor sells the company's goods." },
+            { "text": "A government official", "whyWrong": "An official works for the public." }
+        ],
+        "correctIndex": 0,
+        "attempt1": 0,
+        "attempt2": 0
+    },
+    {
+        "number": 52,
+        "question": "Which factor provides high confidence for the investors in a transitional economy?",
+        "options": [
+            {
+                "text": "Corporations with share capital",
+                "whyWrong": "Having shares doesn’t promise investors anything."
+            },
+            {
+                "text": "Financial institution support",
+                "whyWrong": "Helpful, but it’s support, not a promise of payback."
+            },
+            { "text": "Changing legislation", "whyWrong": "Changing laws make investors nervous." },
+            { "text": "Guaranteed return on investment" }
+        ],
+        "correctIndex": 3,
+        "attempt1": 3,
+        "attempt2": 3
+    },
+    {
+        "number": 53,
+        "question": "Which combination of key factors is used by the ratings systems to measure corporate governance effectiveness?",
+        "options": [
+            {
+                "text": "The quality and diversity of suppliers",
+                "whyWrong": "Suppliers are an operations matter."
+            },
+            {
+                "text": "The quality and consistency of products and services",
+                "whyWrong": "Products are an operations matter."
+            },
+            { "text": "The quality and diversity of directors" },
+            {
+                "text": "The quality and reliability of distribution",
+                "whyWrong": "Distribution is a logistics matter."
+            }
+        ],
+        "correctIndex": 2,
+        "attempt1": 2,
+        "attempt2": 1
+    },
+    {
+        "number": 54,
+        "question": "Which technology trend is changing the way organizations are managing corporate social responsibility (CSR)?",
+        "options": [
+            { "text": "Robotics", "whyWrong": "Robots change how things are made." },
+            { "text": "Drone service", "whyWrong": "Drones change delivery." },
+            { "text": "Digital twins", "whyWrong": "Digital twins change planning." },
+            { "text": "Social media" }
+        ],
+        "correctIndex": 3,
+        "attempt1": 3,
+        "attempt2": 3
+    },
+    {
+        "number": 55,
+        "question": "How can the success of a corporation’s social responsibility be measured?",
+        "options": [
+            { "text": "Triple bottom line" },
+            { "text": "Balance sheet", "whyWrong": "A balance sheet shows money only." },
+            {
+                "text": "Code of conduct",
+                "whyWrong": "A code tells people how to act. It doesn't measure anything."
+            },
+            { "text": "Audit report", "whyWrong": "An audit checks financial statements." }
+        ],
+        "correctIndex": 0,
+        "attempt1": 0,
+        "attempt2": 2
+    },
+    {
+        "number": 56,
+        "question": "Which task can be accomplished using the environmental, social, and governance (ESG) framework?",
+        "options": [
+            {
+                "text": "A manufacturing unit that wants to measure its adherence to quality specifications",
+                "whyWrong": "That's quality control."
+            },
+            { "text": "A bottling plant that wants to measure the ecosystem risk of its water consumption" },
+            {
+                "text": "A call center that wants to measure its employee retention and satisfaction",
+                "whyWrong": "That's an HR measure. It touches the S, but the ecosystem risk is the clearest ESG task."
+            },
+            {
+                "text": "A power plant that wants to measure the productivity of certain equipment",
+                "whyWrong": "That's productivity."
+            }
+        ],
+        "correctIndex": 1,
+        "attempt1": 1,
+        "attempt2": 1
+    },
+    {
+        "number": 57,
+        "question": "A manufacturing contractor committed an equal opportunity violation at the corporation’s facility. Which pillar of long-term corporate sustainability was violated in this case?",
+        "options": [
+            { "text": "Environmental", "whyWrong": "Nature wasn't harmed." },
+            { "text": "Social" },
+            {
+                "text": "Governance",
+                "whyWrong": "Governance is boards and controls. Here a person was treated unfairly."
+            },
+            { "text": "Community empowerment", "whyWrong": "Not one of the three pillars." }
+        ],
+        "correctIndex": 1,
+        "attempt1": 1,
+        "attempt2": 1
+    },
+    {
+        "number": 58,
+        "question": "How can a corporation reduce its scope 3 emissions?",
+        "options": [
+            {
+                "text": "By targeting and reducing the emissions of trucks used for transportation",
+                "whyWrong": "WGU means your own trucks, which are scope 1."
+            },
+            {
+                "text": "By analyzing and reducing emission levels for utility providers",
+                "whyWrong": "Utility emissions are scope 2."
+            },
+            {
+                "text": "By controlling and reducing its manufacturing plant’s emission levels",
+                "whyWrong": "Your own plant is scope 1."
+            },
+            { "text": "By monitoring and setting targets for emission levels of key suppliers" }
+        ],
+        "correctIndex": 3,
+        "attempt1": 2,
+        "attempt2": 2
+    },
+    {
+        "number": 59,
+        "question": "Which international standard is used to provide guidance for the ESG framework?",
+        "options": [
+            { "text": "ISO 26000" },
+            { "text": "ISO 17025", "whyWrong": "17025 is for testing labs." },
+            { "text": "ISO 14000", "whyWrong": "14000 covers only the environment." },
+            { "text": "ISO 27001", "whyWrong": "27001 is information security." }
+        ],
+        "correctIndex": 0,
+        "attempt1": 0,
+        "attempt2": 0
+    },
+    {
+        "number": 60,
+        "question": "What is a major contributor to building a positive image of a corporation over the long term?",
+        "options": [
+            {
+                "text": "Aggressively competing with other players in the marketplace to gain value share",
+                "whyWrong": "Beating rivals wins share, not trust."
+            },
+            { "text": "Treating customers and employees fairly and engaging in honest business practices" },
+            {
+                "text": "Ensuring product availability across channels and markets at a premium price",
+                "whyWrong": "High prices don't build a good image."
+            },
+            {
+                "text": "Launching industry-leading marketing campaigns about products and services",
+                "whyWrong": "Ads work for a while, then fade."
+            }
+        ],
+        "correctIndex": 1,
+        "attempt1": 1,
+        "attempt2": 1
+    },
+    {
+        "number": 61,
+        "question": "Which component of the corporate culture represents greater alignment among people within the organization?",
+        "options": [
+            { "text": "Shared belief" },
+            { "text": "Goodwill", "whyWrong": "Goodwill is outside reputation." },
+            { "text": "Social contract", "whyWrong": "That's between a business and society." },
+            { "text": "Core competency", "whyWrong": "That's what the company does best." }
+        ],
+        "correctIndex": 0,
+        "attempt1": 1,
+        "attempt2": 0
+    },
+    {
+        "number": 62,
+        "question": "A leading insurance company is involved in sharing user location information with a third-party agency, violating data privacy. Which ethical compliance is breached in this case?",
+        "options": [
+            { "text": "Financial", "whyWrong": "No money was misreported." },
+            { "text": "Sustainability", "whyWrong": "Nature wasn't harmed." },
+            {
+                "text": "Legal",
+                "whyWrong": "It may also be illegal, but the question asks which ethical area. The customer was harmed."
+            },
+            { "text": "Consumer" }
+        ],
+        "correctIndex": 3,
+        "attempt1": 2,
+        "attempt2": 2
+    },
+    {
+        "number": 63,
+        "question": "Which era(s) was focused on earning the highest profit possible for shareholders, with little concern for outside stakeholders?",
+        "options": [
+            {
+                "text": "Colonial era",
+                "whyWrong": "That era was about taking resources from controlled lands."
+            },
+            { "text": "Mercantilism era", "whyWrong": "That era was about a nation's gold and exports." },
+            {
+                "text": "Information era",
+                "whyWrong": "In this era the public can see everything, so firms must care."
+            },
+            { "text": "Industrial revolution and post-industrial era" }
+        ],
+        "correctIndex": 3,
+        "attempt1": 3,
+        "attempt2": 2
+    },
+    {
+        "number": 64,
+        "question": "What is an ethical way for a business to manage a necessary workforce reduction as a cost-cutting measure during challenging times?",
+        "options": [
+            {
+                "text": "Inflate reported profit to continue to provide employment",
+                "whyWrong": "That's lying about the accounts."
+            },
+            { "text": "Address it by not filling empty positions" },
+            {
+                "text": "Eliminate the employees who will not protest",
+                "whyWrong": "That's unfair to people who stay quiet."
+            },
+            {
+                "text": "Seek union support for workers",
+                "whyWrong": "That protects jobs but doesn't reduce the workforce."
+            }
+        ],
+        "correctIndex": 1,
+        "attempt1": 3,
+        "attempt2": 1
+    },
+    {
+        "number": 65,
+        "question": "A mining company is planning to set up a new unit in a new country. Which competing values typically need to be addressed in this scenario?",
+        "options": [
+            {
+                "text": "Empowering women and fairness for all employees",
+                "whyWrong": "These go together. They don't compete."
+            },
+            {
+                "text": "Ethical decision-making and long-term sustainability",
+                "whyWrong": "These go together."
+            },
+            { "text": "Racial impartiality and improved compliance", "whyWrong": "These go together." },
+            { "text": "Economic development and environmental protection" }
+        ],
+        "correctIndex": 3,
+        "attempt1": 3,
+        "attempt2": 3
+    }
+]

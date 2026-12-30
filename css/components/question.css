@@ -1,0 +1,134 @@
+/* A question, its options and the confidence buttons. */
+
+.question-details {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    font-size: 15px;
+}
+
+.question-level {
+    color: var(--text-muted);
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.question-label {
+    font:
+        700 18px 'Barlow Condensed',
+        sans-serif;
+    letter-spacing: 0.5px;
+    color: var(--text-muted);
+    margin-top: 16px;
+}
+
+.question-label.highlight {
+    color: var(--warning);
+}
+
+.question-text {
+    font-size: 21px;
+    line-height: 1.5;
+    margin: 12px 0 24px;
+    text-wrap: pretty;
+}
+
+.options {
+    display: grid;
+    gap: 10px;
+}
+
+.option {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 14px 16px;
+    min-height: 54px;
+    width: 100%;
+}
+
+.option:hover:not(:disabled) {
+    border-color: var(--accent);
+}
+
+.option i {
+    font:
+        500 14px 'IBM Plex Mono',
+        monospace;
+    color: var(--text-muted);
+    flex: none;
+}
+
+.option.selected {
+    border-color: var(--accent);
+    background: #00e5ff17;
+}
+
+.option.good {
+    border-color: var(--good);
+    background: #00c97a1c;
+}
+
+.option.bad {
+    border-color: var(--bad);
+    background: #ff5c741c;
+}
+
+.option:disabled {
+    cursor: default;
+}
+
+.confidence {
+    margin-top: 20px;
+}
+
+.confidence > span {
+    color: var(--text-muted);
+    font-size: 15px;
+}
+
+.confidence > div {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 8px;
+}
+
+.confidence-button {
+    padding: 13px 6px;
+    border-radius: 5px;
+    text-align: center;
+    box-shadow: inset 0 0 0 1px var(--border);
+}
+
+.confidence-button:not(:disabled) {
+    background: var(--surface-raised);
+}
+
+.confidence-button:hover:not(:disabled) {
+    box-shadow: inset 0 0 0 1px var(--accent);
+}
+
+.confidence-button:disabled {
+    opacity: 0.4;
+    cursor: default;
+}
+
+.why-wrong {
+    display: block;
+    font-style: normal;
+    color: var(--text-muted);
+    font-size: 15px;
+    margin-top: 4px;
+}
+
+@media (max-width: 700px) {
+    .question-text {
+        font-size: 19px;
+    }
+}

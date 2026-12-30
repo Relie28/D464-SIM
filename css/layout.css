@@ -1,0 +1,151 @@
+/* The header, the menu and how content is arranged on the page. */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background: #0a0c10f2;
+    border-bottom: 1px solid var(--border);
+}
+
+header > div {
+    max-width: 1000px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 10px 20px;
+}
+
+.logo {
+    font:
+        900 22px/1 'Barlow Condensed',
+        sans-serif;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--accent);
+}
+
+nav {
+    display: flex;
+    gap: 4px;
+    overflow-x: auto;
+    margin-left: auto;
+    scrollbar-width: none;
+}
+
+nav button {
+    padding: 9px 12px;
+    border-radius: 5px;
+    color: var(--text-muted);
+    white-space: nowrap;
+    font-size: 16px;
+}
+
+nav button:hover {
+    color: var(--text);
+}
+
+nav [aria-current='page'] {
+    color: var(--accent);
+    background: #00e5ff14;
+}
+
+#resume-session:empty {
+    display: none;
+}
+
+#resume-session {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+}
+
+#resume-session > div {
+    max-width: 1000px;
+    margin: auto;
+    padding: 8px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+#resume-session span {
+    color: var(--text-muted);
+}
+
+.in-session header {
+    display: none;
+}
+
+.in-session #resume-session {
+    display: none;
+}
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 32px 20px 90px;
+}
+
+.in-session main {
+    max-width: 740px;
+    padding-top: 0;
+}
+
+.two-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 36px;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    margin-top: 14px;
+}
+
+.row .button-large {
+    margin-top: 0;
+}
+
+.spread {
+    justify-content: space-between;
+    margin-top: 26px;
+}
+
+@media (max-width: 700px) {
+    .two-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .two-columns {
+        gap: 0;
+    }
+
+    main {
+        padding-top: 24px;
+    }
+
+    header > div {
+        flex-wrap: wrap;
+        gap: 4px;
+        padding: 10px 16px 6px;
+    }
+
+    nav {
+        margin: 0 -8px;
+        width: calc(100% + 16px);
+    }
+
+    nav button {
+        padding: 9px 5px;
+        font-size: 15px;
+    }
+}

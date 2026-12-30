@@ -1,0 +1,23 @@
+/* The Math lab lessons. */
+
+.formula-card small {
+    margin-top: 10px;
+}
+
+.formula-card small:first-child {
+    margin: 0;
+}
+
+.formula {
+    font:
+        500 19px/1.5 'IBM Plex Mono',
+        monospace;
+    color: var(--accent);
+}
+
+.worked-answer {
+    font:
+        700 26px 'Barlow Condensed',
+        sans-serif;
+    color: var(--good);
+}

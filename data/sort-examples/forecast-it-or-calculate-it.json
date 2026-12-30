@@ -1,0 +1,32 @@
+{
+    "id": "dd",
+    "name": "Forecast it or calculate it?",
+    "codeWord": 36,
+    "question": "Is this independent demand or dependent demand?",
+    "categories": [
+        { "id": "indep", "name": "Independent (forecast it)" },
+        { "id": "dep", "name": "Dependent (calculate it)" }
+    ],
+    "examples": [
+        { "text": "Bicycles sold to shoppers", "category": "indep", "why": "The market decides." },
+        {
+            "text": "Bicycle pedals for next month's build",
+            "category": "dep",
+            "why": "Two for every bicycle."
+        },
+        { "text": "Toothpaste", "category": "indep", "why": "Customers buy it directly." },
+        { "text": "Caps for the toothpaste tubes", "category": "dep", "why": "One for every tube." },
+        { "text": "Printers", "category": "indep", "why": "An end product." },
+        {
+            "text": "Engines for tractors on the schedule",
+            "category": "dep",
+            "why": "They go inside the tractor."
+        },
+        {
+            "text": "Airplanes ordered by airlines",
+            "category": "indep",
+            "why": "Demand comes from the customer."
+        },
+        { "text": "Seats for those airplanes", "category": "dep", "why": "Count the planes, then the seats." }
+    ]
+}

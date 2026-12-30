@@ -1,0 +1,182 @@
+[
+    {
+        "number": 30,
+        "competency": "C3",
+        "topic": "Process Analysis",
+        "termId": "util",
+        "clue": "\"utilization\" + several workers or stations",
+        "answer": "Demand ÷ (rate × number of servers)",
+        "why": "Two inspectors × 50 = 100 per hour possible. Only 60 arrive. 60 ÷ 100 = 60%.",
+        "trap": "On the pre-assessment you picked 120% both times, which is 60 ÷ 50 and forgets the second inspector. Count the servers first."
+    },
+    {
+        "number": 31,
+        "competency": "C3",
+        "topic": "Process Analysis",
+        "termId": "bneck",
+        "clue": "\"serial\" steps with different rates",
+        "answer": "The smallest number",
+        "why": "A chain moves as fast as its slowest link. Serial steps can't outrun the slowest one.",
+        "trap": "Never average or add rates for steps in a row."
+    },
+    {
+        "number": 32,
+        "competency": "C3",
+        "topic": "Process Analysis",
+        "termId": "toc",
+        "clue": "\"Theory of Constraints\" applies to",
+        "answer": "Manufacturing and services",
+        "why": "Every system has one slowest step, whether it's a factory or a hospital.",
+        "trap": "Answers with \"only\" are usually wrong. A general theory applies generally."
+    },
+    {
+        "number": 33,
+        "competency": "C3",
+        "topic": "Inventory Decisions",
+        "termId": "eoq",
+        "clue": "\"EOQ\" + demand doubles",
+        "answer": "Up about 40%",
+        "why": "Demand is under a square root. √2 = 1.41, so doubling demand raises the order size by 41%, not 100%.",
+        "trap": "You knew this on attempt 1 and flipped it on attempt 2. More demand can never mean smaller orders."
+    },
+    {
+        "number": 34,
+        "competency": "C3",
+        "topic": "Inventory Decisions",
+        "termId": "wip",
+        "clue": "\"Work-in-process\"",
+        "answer": "Buffer between activities",
+        "why": "It sits between steps so one slow step doesn't stop the next.",
+        "trap": "\"Input to a process\" is raw material. \"Meets customer demand\" is finished goods. \"Repairs\" is MRO."
+    },
+    {
+        "number": 35,
+        "competency": "C3",
+        "topic": "Inventory Decisions",
+        "termId": "finv",
+        "clue": "\"minimize inventory investments\"",
+        "answer": "Finance",
+        "why": "Inventory is cash sitting on a shelf. Finance watches the cash.",
+        "trap": "Sales and customer service want more stock, so they never have to say no."
+    },
+    {
+        "number": 36,
+        "competency": "C3",
+        "topic": "Inventory Decisions",
+        "termId": "dep",
+        "clue": "\"dependent demand\"",
+        "answer": "A part that goes into something else",
+        "why": "You don't guess how many gearboxes you need. You count the cars. It depends on the car.",
+        "trap": "Toothpaste, printers and airplanes are bought by customers, so their demand is independent."
+    },
+    {
+        "number": 37,
+        "competency": "C3",
+        "topic": "Inventory Decisions",
+        "termId": "leadt",
+        "clue": "order \"delayed\"",
+        "answer": "Lead time",
+        "why": "Lead time is the wait between ordering and receiving. A strike makes the wait longer.",
+        "trap": "The store still wants the same quantity at the same ordering cost. Only the wait changed."
+    },
+    {
+        "number": 38,
+        "competency": "C3",
+        "topic": "Inventory Decisions",
+        "termId": "cycinv",
+        "clue": "\"average cycle inventory\"",
+        "answer": "Lot size ÷ 2",
+        "why": "You start with 500 and sell down to 0. On average you have half: 250.",
+        "trap": "On the pre-assessment you picked 125 both times. Price and daily demand are extra numbers. Use only the lot size."
+    },
+    {
+        "number": 39,
+        "competency": "C3",
+        "topic": "Logistics and Sustainability",
+        "termId": "splan",
+        "clue": "SCOR + \"develops strategies\"",
+        "answer": "Plan",
+        "why": "Strategy comes before action. Plan is the thinking step. Source, make and deliver are the doing steps.",
+        "trap": "Source sounds strategic, but it means buying."
+    },
+    {
+        "number": 40,
+        "competency": "C3",
+        "topic": "Logistics and Sustainability",
+        "termId": "perfd",
+        "clue": "\"perfect delivery\" percentage",
+        "answer": "(Total − every failure) ÷ total",
+        "why": "Perfect means nothing went wrong. 1,000 − 100 − 200 = 700. 700 ÷ 1,000 = 70%.",
+        "trap": "80% and 90% each forget one of the failures. Subtract all of them."
+    },
+    {
+        "number": 41,
+        "competency": "C3",
+        "topic": "Logistics and Sustainability",
+        "termId": "reconom",
+        "clue": "\"tax,\" tariff, currency",
+        "answer": "Economic risk",
+        "why": "Look at the cause, not the symptom. The truck was late, but the reason was a tax change.",
+        "trap": "Logistics is bait, because the shipment was delayed. Ask why it was delayed."
+    },
+    {
+        "number": 42,
+        "competency": "C3",
+        "topic": "Logistics and Sustainability",
+        "termId": "susmet",
+        "clue": "\"sustainability\" + \"performance measure\"",
+        "answer": "Energy reduction",
+        "why": "Sustainability means using less of the planet. Only one choice measures that.",
+        "trap": "Cost, return and lead time are business metrics."
+    },
+    {
+        "number": 43,
+        "competency": "C3",
+        "topic": "Logistics and Sustainability",
+        "termId": "visib",
+        "clue": "\"track the source\"",
+        "answer": "Visibility",
+        "why": "You can only trace a problem back if you can see the whole chain.",
+        "trap": "Agility and responsiveness are speed. Resilience is recovery."
+    },
+    {
+        "number": 44,
+        "competency": "C3",
+        "topic": "Logistics and Sustainability",
+        "termId": "logis",
+        "clue": "\"what logistics manages\"",
+        "answer": "Material flow",
+        "why": "Logistics = move it and store it.",
+        "trap": "Suppliers belong to purchasing, demand to planning, advertising to marketing."
+    },
+    {
+        "number": 45,
+        "competency": "C3",
+        "topic": "Logistics and Sustainability",
+        "termId": "bullw",
+        "clue": "each member orders extra to buffer",
+        "answer": "Bullwhip effect",
+        "why": "A small flick of the wrist makes a big crack at the end. Small changes at the store become huge swings at the factory.",
+        "trap": "\"Demand variance\" describes a symptom. The named phenomenon is bullwhip."
+    },
+    {
+        "number": 46,
+        "competency": "C3",
+        "topic": "Logistics and Sustainability",
+        "termId": "pipel",
+        "clue": "\"natural gas\"",
+        "answer": "Pipeline",
+        "why": "If it flows, pipe it.",
+        "trap": "Truck and rail work for solid freight."
+    },
+    {
+        "number": 47,
+        "competency": "C3",
+        "topic": "Logistics and Sustainability",
+        "termId": "backh",
+        "clue": "\"same truck carries a load back\"",
+        "answer": "Backhaul",
+        "why": "Haul on the way back.",
+        "trap": "Consolidation is combining small loads. Backorder is about stock, not trucks."
+    }
+]

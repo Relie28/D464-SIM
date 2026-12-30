@@ -1,0 +1,53 @@
+{
+    "id": "cost",
+    "name": "Which cost of quality is it?",
+    "codeWord": 67,
+    "question": "Which cost of quality is this?",
+    "categories": [
+        { "id": "prevc", "name": "Prevention" },
+        { "id": "apprc", "name": "Appraisal" },
+        { "id": "intfc", "name": "Internal failure" },
+        { "id": "extfc", "name": "External failure" }
+    ],
+    "examples": [
+        {
+            "text": "Training staff before launch",
+            "category": "prevc",
+            "why": "Money spent to stop errors from happening."
+        },
+        {
+            "text": "Designing a part so it can't be fitted backward",
+            "category": "prevc",
+            "why": "Stops the error at the source."
+        },
+        {
+            "text": "Helping a supplier improve its process",
+            "category": "prevc",
+            "why": "Prevents bad parts from arriving."
+        },
+        {
+            "text": "Paying inspectors at the end of the line",
+            "category": "apprc",
+            "why": "Money spent looking for errors."
+        },
+        { "text": "Lab tests on incoming material", "category": "apprc", "why": "Checking, not fixing." },
+        {
+            "text": "Calibrating the gauges used for checking",
+            "category": "apprc",
+            "why": "Part of the cost of measuring."
+        },
+        {
+            "text": "Scrapping cracked mugs before they ship",
+            "category": "intfc",
+            "why": "Found before the customer saw it."
+        },
+        { "text": "Redoing a report your manager caught", "category": "intfc", "why": "Fixed inside." },
+        { "text": "Warranty repairs", "category": "extfc", "why": "The customer found it." },
+        { "text": "A product recall", "category": "extfc", "why": "It failed after delivery." },
+        {
+            "text": "Losing a client because of a bad order",
+            "category": "extfc",
+            "why": "The customer felt it."
+        }
+    ]
+}

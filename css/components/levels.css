@@ -1,0 +1,62 @@
+/* Level blocks and level changes. */
+
+.level-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.level-row b {
+    font-weight: 500;
+}
+
+.level-row .level-side {
+    text-align: right;
+}
+
+.level-pips {
+    display: inline-flex;
+    gap: 4px;
+    vertical-align: middle;
+}
+
+.level-pips i {
+    width: 16px;
+    height: 7px;
+    border-radius: 2px;
+    background: #2a3142;
+}
+
+.verdict {
+    font:
+        700 26px/1.1 'Barlow Condensed',
+        sans-serif;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.is-correct .verdict {
+    color: var(--good);
+}
+
+.is-wrong .verdict {
+    color: var(--bad);
+}
+
+.level-change {
+    font-size: 19px;
+}
+
+.level-change.up {
+    color: var(--good);
+}
+
+.level-change.down {
+    color: var(--warning);
+}

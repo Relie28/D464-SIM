@@ -1,0 +1,214 @@
+[
+    {
+        "number": 1,
+        "question": "A leading consulting firm provides business-transformation advisory services to its automobile manufacturing clients to assist them with decisions involving annual software updates. Which statement accurately describes this type of service delivery?",
+        "options": [
+            { "text": "Consulting services cannot be stored as physical inventory." },
+            {
+                "text": "Consulting services demand is easy to forecast.",
+                "whyWrong": "Demand for advice jumps around, so it's hard to forecast."
+            },
+            {
+                "text": "Consulting services are tangible in nature.",
+                "whyWrong": "Tangible means you can touch it. You can't touch advice."
+            },
+            {
+                "text": "Consulting services are protected by patents.",
+                "whyWrong": "Patents protect inventions, not advice."
+            }
+        ],
+        "correctIndex": 0,
+        "attempt1": 0,
+        "attempt2": 0
+    },
+    {
+        "number": 2,
+        "question": "Where does a raw material go after it leaves the supplier location in a typical supply chain?",
+        "options": [
+            { "text": "Manufacturing plant" },
+            { "text": "Repair center", "whyWrong": "Repair centers handle broken finished products." },
+            { "text": "Retail store", "whyWrong": "A store sells finished goods. This is still raw." },
+            { "text": "Customer", "whyWrong": "The customer comes last." }
+        ],
+        "correctIndex": 0,
+        "attempt1": 2,
+        "attempt2": 2
+    },
+    {
+        "number": 3,
+        "question": "Which factor has a high correlation with customer ratings?",
+        "options": [
+            { "text": "Future purchases" },
+            {
+                "text": "Workforce productivity",
+                "whyWrong": "Productivity is measured inside the company, not by customers."
+            },
+            {
+                "text": "Sales forecast accuracy",
+                "whyWrong": "Good ratings don't make your forecasts more accurate."
+            },
+            { "text": "Inventory level", "whyWrong": "How much stock you hold isn't a customer's opinion." }
+        ],
+        "correctIndex": 0,
+        "attempt1": 0,
+        "attempt2": 0
+    },
+    {
+        "number": 4,
+        "question": "Which performance measurement explains the ability to adapt quickly to changing customer requirements?",
+        "options": [
+            {
+                "text": "Service quality measure",
+                "whyWrong": "This says how good the service is, not how fast it can change."
+            },
+            {
+                "text": "Customer satisfaction",
+                "whyWrong": "This says how happy customers feel. It doesn't show an ability to change."
+            },
+            { "text": "Processing time", "whyWrong": "This says how long a task takes." },
+            { "text": "Flexibility" }
+        ],
+        "correctIndex": 3,
+        "attempt1": 1,
+        "attempt2": 3
+    },
+    {
+        "number": 5,
+        "question": "Which manufacturing scenario represents mass customization in operations?",
+        "options": [
+            {
+                "text": "Large-batch manufacturing of beauty lotions",
+                "whyWrong": "High volume but no choice, so it's batch production."
+            },
+            { "text": "Assembling computers based on customer specifications" },
+            {
+                "text": "Manufacturing and assembling a cruise ship",
+                "whyWrong": "One huge, unique item is a project."
+            },
+            { "text": "Designing and constructing a building", "whyWrong": "One unique item is a project." }
+        ],
+        "correctIndex": 1,
+        "attempt1": 1,
+        "attempt2": 1
+    },
+    {
+        "number": 6,
+        "question": "What is an example of offering peripheral goods with a laptop as part of a customer benefit package that can help the seller differentiate itself from its competitors?",
+        "options": [
+            { "text": "Financing and leasing option", "whyWrong": "Financing is a service, not a good." },
+            { "text": "Preloaded software", "whyWrong": "Software isn't a physical good." },
+            { "text": "Replacement battery and charger" },
+            { "text": "Online customer support", "whyWrong": "Support is a service, not a good." }
+        ],
+        "correctIndex": 2,
+        "attempt1": 2,
+        "attempt2": 2
+    },
+    {
+        "number": 7,
+        "question": "A planner wants to move a large volume of inventory from one warehouse to another based on inventory requirements and availability. They are concerned about logistics accuracy, given the complexity and the amount of data required. What could an artificial intelligence (AI) application do to help the planner?",
+        "options": [
+            {
+                "text": "Display the available inventory and requirements across various warehouses",
+                "whyWrong": "Ordinary software displays data. The planner still has to decide."
+            },
+            { "text": "Make recommendations for the inventory movements based on constraints" },
+            {
+                "text": "Ensure the on-time availability of vehicles for the inventory movement",
+                "whyWrong": "Software can't guarantee that trucks show up."
+            },
+            {
+                "text": "Monitor the status of the vehicles by tracking the location of the inventory",
+                "whyWrong": "That's GPS tracking, not decision help."
+            }
+        ],
+        "correctIndex": 1,
+        "attempt1": 0,
+        "attempt2": 0
+    },
+    {
+        "number": 8,
+        "question": "3D printing technology is a process in which a digital file or model is used to make a physical object. Which scenario portrays the effective use of this technology in a business setting?",
+        "options": [
+            {
+                "text": "A company exploring an opportunity to improve production-output quality",
+                "whyWrong": "Quality comes from process control, not from printing."
+            },
+            {
+                "text": "A company evaluating an option to increase manufacturing productivity",
+                "whyWrong": "Printing is slow per piece, so it doesn't raise output."
+            },
+            { "text": "A company attempting to develop prototypes before scaling production" },
+            {
+                "text": "A company wanting to minimize downtime and breakdown of machines",
+                "whyWrong": "That's maintenance."
+            }
+        ],
+        "correctIndex": 2,
+        "attempt1": 2,
+        "attempt2": 2
+    },
+    {
+        "number": 9,
+        "question": "A software company is building an enterprise resource planning (ERP) solution for its client; this is a large-scale project. What is a potential outcome of using effective project management in this multiyear project?",
+        "options": [
+            { "text": "Improving the compliance level", "whyWrong": "Compliance is a legal matter." },
+            { "text": "Delivering the project within the budget" },
+            {
+                "text": "Delivering cutting-edge technology",
+                "whyWrong": "New technology comes from engineers."
+            },
+            {
+                "text": "Understanding the client’s requirement better",
+                "whyWrong": "That's gathering requirements, not the outcome of managing the project."
+            }
+        ],
+        "correctIndex": 1,
+        "attempt1": 1,
+        "attempt2": 1
+    },
+    {
+        "number": 10,
+        "question": "Which activity is on a critical path in a factory capacity expansion project?",
+        "options": [
+            {
+                "text": "Equipment procurement activity with a slack of 3",
+                "whyWrong": "It can slip 3 days, so it isn't critical."
+            },
+            {
+                "text": "Construction activity with a slack of 1",
+                "whyWrong": "It can slip 1 day, so it isn't critical."
+            },
+            {
+                "text": "Inventory buildup activity with a slack of 100",
+                "whyWrong": "It can slip 100 days. It's the least critical."
+            },
+            { "text": "Machine installation activity with a slack of 0" }
+        ],
+        "correctIndex": 3,
+        "attempt1": 0,
+        "attempt2": 0
+    },
+    {
+        "number": 11,
+        "question": "Which factor should be considered while increasing the overall manufacturing capacity post-disruption?",
+        "options": [
+            {
+                "text": "Focus on products with lower demand and produce them across manufacturing facilities",
+                "whyWrong": "Customers are waiting for the high-demand products."
+            },
+            {
+                "text": "Enable the impacted manufacturing facility with industrial automation immediately",
+                "whyWrong": "Automation takes months and the plant is damaged."
+            },
+            {
+                "text": "Focus on the funding approvals to build a new facility to continue production",
+                "whyWrong": "A new building takes years."
+            },
+            { "text": "Maximize the utilization of available facilities not affected or partially affected" }
+        ],
+        "correctIndex": 3,
+        "attempt1": 3,
+        "attempt2": 3
+    }
+]

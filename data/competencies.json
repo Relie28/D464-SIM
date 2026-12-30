@@ -1,0 +1,47 @@
+[
+    {
+        "id": "C1",
+        "name": "Operations Management Processes",
+        "shortName": "OM Processes",
+        "weight": 15,
+        "color": "#00e5ff",
+        "wguResults": ["Approaching", "Competent"],
+        "startingLevel": 3
+    },
+    {
+        "id": "C2",
+        "name": "Management Systems and Processes",
+        "shortName": "Systems & Processes",
+        "weight": 25,
+        "color": "#ffd600",
+        "wguResults": ["Approaching", "Approaching"],
+        "startingLevel": 2
+    },
+    {
+        "id": "C3",
+        "name": "Supply Chain in Operations Management",
+        "shortName": "Supply Chain",
+        "weight": 25,
+        "color": "#34d399",
+        "wguResults": ["Competent", "Competent"],
+        "startingLevel": 3
+    },
+    {
+        "id": "C4",
+        "name": "Ethical and Sustainable Operations Models",
+        "shortName": "Ethics & Sustainability",
+        "weight": 25,
+        "color": "#a78bfa",
+        "wguResults": ["Approaching", "Approaching"],
+        "startingLevel": 2
+    },
+    {
+        "id": "C5",
+        "name": "Processes to Improve Efficiency",
+        "shortName": "Improving Efficiency",
+        "weight": 10,
+        "color": "#fb923c",
+        "wguResults": ["Unsatisfactory", "Unsatisfactory"],
+        "startingLevel": 1
+    }
+]

@@ -1,0 +1,847 @@
+[
+    {
+        "id": "q66-3-1",
+        "codeWord": 66,
+        "level": 3,
+        "question": "A maker needs a common chip. Demand swings, and one supplier's region floods every year. How should it buy?",
+        "correct": "From several suppliers in different places",
+        "wrong": [
+            { "text": "From one supplier with a long contract", "why": "One flood stops everything." },
+            { "text": "From one supplier with secret know-how", "why": "A common chip needs no secret." },
+            { "text": "By building its own chip plant", "why": "Far too costly for a common part." }
+        ],
+        "explanation": "High supply risk plus a need to flex means spread it out."
+    },
+    {
+        "id": "q66-4-1",
+        "codeWord": 66,
+        "level": 4,
+        "question": "A part is based on a secret design, and only a trusted partner knows how to make it. A manager wants five suppliers \"for safety.\" What is the strongest objection?",
+        "correct": "The secret would be shared five ways",
+        "wrong": [
+            {
+                "text": "Five suppliers would raise flexibility",
+                "why": "That's a benefit, not an objection."
+            },
+            {
+                "text": "Five suppliers would lower supply risk",
+                "why": "That's a benefit, not an objection."
+            },
+            {
+                "text": "The part would become a commodity overnight",
+                "why": "Sharing doesn't do that overnight."
+            }
+        ],
+        "explanation": "Intellectual property points to a single source."
+    },
+    {
+        "id": "q66-5-1",
+        "codeWord": 66,
+        "level": 5,
+        "question": "Sort each part into single or multiple sourcing: a patented sensor, standard screws from an unstable region, a casting that needs a $20 million shared tool.",
+        "correct": "Single, multiple, single",
+        "wrong": [
+            { "text": "Multiple, single, multiple", "why": "Backward for each part." },
+            {
+                "text": "Single, single, multiple",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            { "text": "Multiple, multiple, single", "why": "The shared tool favors one partner." }
+        ],
+        "explanation": "IP and big investment mean one partner. Risk plus standard items means several."
+    },
+    {
+        "id": "q66-4-2",
+        "codeWord": 66,
+        "level": 4,
+        "question": "What do \"large investment,\" \"special supplier knowledge\" and \"patented technology\" have in common in a sourcing question?",
+        "correct": "They favor one close partner",
+        "wrong": [
+            { "text": "They favor many suppliers", "why": "All three point the other way." },
+            { "text": "They favor buying at auction", "why": "Auctions suit simple, standard items." },
+            { "text": "They favor offshoring", "why": "Country isn't the point." }
+        ],
+        "explanation": "Three of the four choices on your pre-assessment were single-source clues."
+    },
+    {
+        "id": "q66-3-2",
+        "codeWord": 66,
+        "level": 3,
+        "question": "Which situation gains the most from having a backup supplier?",
+        "correct": "A standard item with unreliable deliveries",
+        "wrong": [
+            { "text": "A patented item with one inventor", "why": "The inventor is the only source." },
+            { "text": "An item needing a costly shared mold", "why": "Paying for two molds is wasteful." },
+            {
+                "text": "An item designed jointly with one partner",
+                "why": "Joint design ties you to one partner."
+            }
+        ],
+        "explanation": "Unreliable supply is what a second source fixes."
+    },
+    {
+        "id": "q69-3-1",
+        "codeWord": 69,
+        "level": 3,
+        "question": "After a fix, a line's sample averages sit close to the center line with small, even wobbles. What does this suggest?",
+        "correct": "The fix worked",
+        "wrong": [
+            { "text": "The fix made things worse", "why": "Worse would show points spreading or drifting." },
+            { "text": "The process is drifting", "why": "Drifting would show a steady climb or fall." },
+            { "text": "The limits are too wide to use", "why": "Nothing here questions the limits." }
+        ],
+        "explanation": "Centered and stable is the goal."
+    },
+    {
+        "id": "q69-4-1",
+        "codeWord": 69,
+        "level": 4,
+        "question": "A supervisor celebrates because the points keep climbing toward the top limit: \"Higher is better!\" What should you tell him?",
+        "correct": "Approaching either limit is a warning",
+        "wrong": [
+            {
+                "text": "He should wait until they pass the limit",
+                "why": "By then the process is already out of control."
+            },
+            { "text": "Only the bottom limit is a problem", "why": "Both limits matter." },
+            {
+                "text": "Rising points mean the mean is stable",
+                "why": "Rising points mean the average is moving."
+            }
+        ],
+        "explanation": "The best place to be is the middle."
+    },
+    {
+        "id": "q69-5-1",
+        "codeWord": 69,
+        "level": 5,
+        "question": "Sample averages: 50.1, 49.9, 50.0, 50.1. The target is 50, with limits of 48 and 52. Then come 50.6, 51.0, 51.4, 51.8. What happened?",
+        "correct": "It was stable, then it began to drift",
+        "wrong": [
+            {
+                "text": "It was drifting, then it became stable",
+                "why": "Backward: the steady part came first."
+            },
+            { "text": "It was stable the whole time", "why": "The last four climb steadily." },
+            { "text": "It broke the limits at 50.6", "why": "50.6 is well inside 52." }
+        ],
+        "explanation": "All eight points are inside the limits, but the steady climb is a trend to investigate."
+    },
+    {
+        "id": "q70-3-1",
+        "codeWord": 70,
+        "level": 3,
+        "question": "A nurse walks to a far closet for gloves thirty times a shift. Which kind of waste is this?",
+        "correct": "Motion",
+        "wrong": [{ "text": "Waiting" }, { "text": "Inventory" }, { "text": "Overprocessing" }],
+        "explanation": "A person moving more than needed."
+    },
+    {
+        "id": "q70-4-1",
+        "codeWord": 70,
+        "level": 4,
+        "question": "Boxes are trucked back and forth between two buildings. Meanwhile, a worker stretches overhead for each tool. In order, which wastes are these?",
+        "correct": "Transportation, then motion",
+        "wrong": [
+            {
+                "text": "Motion, then transportation",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            { "text": "Waiting, then motion", "why": "Nobody is idle." },
+            { "text": "Inventory, then overprocessing", "why": "No excess stock or extra work is described." }
+        ],
+        "explanation": "Things moved = transportation. People moving = motion."
+    },
+    {
+        "id": "q70-5-1",
+        "codeWord": 70,
+        "level": 5,
+        "question": "Reaching for a part takes 6 seconds, and it's done 800 times a day. Moving the bin cuts it to 1.5 seconds. How much time is saved each day, and which waste was cut?",
+        "correct": "60 minutes; motion",
+        "wrong": [
+            {
+                "text": "80 minutes; waiting",
+                "why": "80 minutes is the old total time, and she isn't waiting."
+            },
+            { "text": "60 minutes; inventory", "why": "Right number, wrong waste. The person is moving." },
+            { "text": "20 minutes; motion", "why": "20 minutes is the time still used." }
+        ],
+        "explanation": "4.5 × 800 = 3,600 seconds = 60 minutes."
+    },
+    {
+        "id": "q70-4-2",
+        "codeWord": 70,
+        "level": 4,
+        "question": "An operator stands still for two minutes while the oven heats. She then walks 40 steps to fetch a tray. Which waste comes first?",
+        "correct": "Waiting",
+        "wrong": [{ "text": "Motion" }, { "text": "Transportation" }, { "text": "Overproduction" }],
+        "explanation": "Standing idle is waiting. The walk is motion."
+    },
+    {
+        "id": "q71-3-1",
+        "codeWord": 71,
+        "level": 3,
+        "question": "A plant fills three warehouses with parts nobody has asked for. What should tell it when to make the next one?",
+        "correct": "A signal from the next user",
+        "wrong": [
+            { "text": "The maximum speed of the machines", "why": "Speed is what caused the pile." },
+            { "text": "Last year's forecast", "why": "A forecast is a guess, which is push." },
+            { "text": "The size of the warehouse", "why": "Space doesn't tell you what's wanted." }
+        ],
+        "explanation": "Let real demand pull production."
+    },
+    {
+        "id": "q71-4-1",
+        "codeWord": 71,
+        "level": 4,
+        "question": "A factory's parts are flawless and its order lots are well sized, but it makes three times what buyers use. Someone proposes a defect-reduction program. Why won't it help?",
+        "correct": "The problem is making too much, not making it badly",
+        "wrong": [
+            { "text": "The defects are hidden in the warehouse", "why": "The parts are flawless." },
+            { "text": "The program only works in services", "why": "It works in factories too." },
+            { "text": "The lots should be made larger first", "why": "Bigger lots add more stock." }
+        ],
+        "explanation": "Six Sigma attacks defects. Overproduction calls for pull."
+    },
+    {
+        "id": "q71-5-1",
+        "codeWord": 71,
+        "level": 5,
+        "question": "A line makes 900 a day and customers take 300. How much stock builds up in a 5-day week, and which approach stops it?",
+        "correct": "3,000; pull",
+        "wrong": [
+            { "text": "1,500; push", "why": "It's 600 extra a day for 5 days, and push causes it." },
+            { "text": "3,000; push", "why": "Right number, but push is the cause." },
+            { "text": "4,500; pull", "why": "That counts everything made, not the extra." }
+        ],
+        "explanation": "(900 − 300) × 5 = 3,000. Pull ties output to use."
+    },
+    {
+        "id": "q71-4-2",
+        "codeWord": 71,
+        "level": 4,
+        "question": "Shop 1 bakes to a schedule set last month. Shop 2 bakes a new tray when the counter tray is empty. Which one is more likely to throw bread away on a slow day, and why?",
+        "correct": "Shop 1, because it pushes to a plan",
+        "wrong": [
+            { "text": "Shop 2, because it pushes to a plan", "why": "Shop 2 waits for an empty tray." },
+            { "text": "Shop 1, because it waits for a signal", "why": "Shop 1 follows last month's plan." },
+            { "text": "Shop 2, because it waits for a signal", "why": "Waiting for a signal prevents waste." }
+        ],
+        "explanation": "Push ignores what customers are doing today."
+    },
+    {
+        "id": "q71-3-2",
+        "codeWord": 71,
+        "level": 3,
+        "question": "What do an empty bin, a card on a rack and a gap on a shelf have in common in a lean plant?",
+        "correct": "Each can signal \"make one more\"",
+        "wrong": [
+            { "text": "Each is a type of defect", "why": "None of these is a flaw." },
+            { "text": "Each measures machine speed", "why": "They show need, not speed." },
+            { "text": "Each sets the yearly forecast", "why": "They react to today, not to a yearly plan." }
+        ],
+        "explanation": "These are pull signals, like kanban."
+    },
+    {
+        "id": "q72-3-1",
+        "codeWord": 72,
+        "level": 3,
+        "question": "A startup lets neighbors rent out idle solar power to each other, something no market has offered before. Power companies are worried. What kind of innovation is this?",
+        "correct": "Disruptive",
+        "wrong": [{ "text": "Incremental" }, { "text": "A product variant" }, { "text": "An imitation" }],
+        "explanation": "First of its kind, and it threatens how the industry works."
+    },
+    {
+        "id": "q72-4-1",
+        "codeWord": 72,
+        "level": 4,
+        "question": "A respected brand spends $50 million launching its \"most exciting ever\" running shoe, in three new colors with better foam. Why isn't this disruptive?",
+        "correct": "It improves something that already exists",
+        "wrong": [
+            { "text": "It cost too much money", "why": "Price doesn't decide it." },
+            { "text": "It comes from a respected brand", "why": "Big brands can disrupt too." },
+            { "text": "It is sold in too many colors", "why": "Color count doesn't decide it." }
+        ],
+        "explanation": "Big budgets and hype don't matter. New in kind does."
+    },
+    {
+        "id": "q72-5-1",
+        "codeWord": 72,
+        "level": 5,
+        "question": "Sort these: a phone update that fixes bugs, a store copying a rival's best sandwich, the first service that replaces a doctor's visit with a home scan.",
+        "correct": "Incremental, imitation, disruptive",
+        "wrong": [
+            {
+                "text": "Disruptive, imitation, incremental",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "Incremental, disruptive, imitation",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "Imitation, incremental, disruptive",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            }
+        ],
+        "explanation": "Better version, copy, never done before."
+    },
+    {
+        "id": "q72-4-2",
+        "codeWord": 72,
+        "level": 4,
+        "question": "In a question like this, which phrase is a warning that the choice is NOT disruptive?",
+        "correct": "\"A new version of our popular model\"",
+        "wrong": [
+            { "text": "\"No one has offered this before\"", "why": "That points to disruptive." },
+            { "text": "\"It could make today's leaders obsolete\"", "why": "That points to disruptive." },
+            { "text": "\"First of its kind\"", "why": "That points to disruptive." }
+        ],
+        "explanation": "New version = variant."
+    },
+    {
+        "id": "q72-3-2",
+        "codeWord": 72,
+        "level": 3,
+        "question": "Which one is most likely to change the rules of an industry?",
+        "correct": "A never-before-seen way to deliver the service",
+        "wrong": [
+            { "text": "A bigger bottle of the same drink", "why": "A bigger size is a variant." },
+            { "text": "A cheaper copy of a rival's app", "why": "A copy is an imitation." },
+            { "text": "A yearly software upgrade", "why": "An upgrade is incremental." }
+        ],
+        "explanation": "Only one is new in kind."
+    },
+    {
+        "id": "x66-5-1",
+        "codeWord": 66,
+        "level": 5,
+        "question": "Supplier A charges $10 with 5% late deliveries, each costing you $60. Supplier B charges $11 with none late. Per unit, which is cheaper?",
+        "correct": "B, $11 versus $13",
+        "wrong": [
+            { "text": "A, $10 versus $11", "why": "Forgets the cost of late deliveries." },
+            { "text": "A, $10.05 versus $11", "why": "5% of $60 is $3, not 5 cents." },
+            { "text": "They are equal", "why": "Recheck: 10 + 0.05 × 60." }
+        ],
+        "explanation": "A = 10 + 0.05 × 60 = 13.",
+        "termIds": ["tco", "suppc"]
+    },
+    {
+        "id": "x66-4-1",
+        "codeWord": 66,
+        "level": 4,
+        "question": "A vendor's parts have been perfect for three years. The buyer still inspects every box. What would let it stop?",
+        "correct": "Certifying the vendor's process",
+        "wrong": [
+            { "text": "Adding two more vendors", "why": "More vendors means more inspecting." },
+            { "text": "Buying larger lots", "why": "Bigger lots don't build trust." },
+            { "text": "Moving inspection to the shipping dock", "why": "That only moves the work." }
+        ],
+        "explanation": "Supplier certification.",
+        "termIds": ["suppc"]
+    },
+    {
+        "id": "x66-5-2",
+        "codeWord": 66,
+        "level": 5,
+        "question": "Two suppliers each have a 10% chance of failing in a given year, independently. What is the chance both fail in the same year, and what does this show?",
+        "correct": "1%; a second source cuts the risk sharply",
+        "wrong": [
+            {
+                "text": "20%; a second source doubles the risk",
+                "why": "Multiply the chances. Don't add them."
+            },
+            {
+                "text": "10%; a second source changes nothing",
+                "why": "Both failing together is far less likely."
+            },
+            { "text": "5%; a second source halves the risk", "why": "It's 0.1 × 0.1, not half." }
+        ],
+        "explanation": "0.1 × 0.1 = 0.01. That's the case for multisourcing, as long as they don't share a hidden weakness.",
+        "termIds": ["multis"]
+    },
+    {
+        "id": "x66-4-2",
+        "codeWord": 66,
+        "level": 4,
+        "question": "A company wants the lower unit price of one supplier and the safety of several. Which arrangement comes closest?",
+        "correct": "Most volume to one, a smaller share to a backup",
+        "wrong": [
+            {
+                "text": "All volume to whoever is cheapest each week",
+                "why": "That builds no relationship and swings quality."
+            },
+            { "text": "Equal volume to ten suppliers", "why": "Ten small orders lose the price break." },
+            { "text": "All volume to one, with no other approved", "why": "One failure stops you." }
+        ],
+        "explanation": "It keeps scale with the main partner and a tested second source.",
+        "termIds": ["multis", "singles"]
+    },
+    {
+        "id": "x67-5-1",
+        "codeWord": 67,
+        "level": 5,
+        "question": "A team has 14 kinds of defects and time to fix two. Next it needs to find why the biggest one happens. Which two tools, in order?",
+        "correct": "Pareto chart, then fishbone diagram",
+        "wrong": [
+            {
+                "text": "Fishbone diagram, then Pareto chart",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            { "text": "Histogram, then Gantt chart", "why": "Neither one finds causes." },
+            {
+                "text": "Scatter diagram, then check sheet",
+                "why": "Neither one ranks problems or finds causes."
+            }
+        ],
+        "explanation": "Find the vital few, then explore causes.",
+        "termIds": ["pareto", "fish"]
+    },
+    {
+        "id": "x68-5-1",
+        "codeWord": 68,
+        "level": 5,
+        "question": "A process sits calmly inside its control limits, yet half the parts fail the customer's requirement. How is that possible?",
+        "correct": "It's stable but not capable",
+        "wrong": [
+            {
+                "text": "It's capable but not stable",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "The control limits were set by the customer",
+                "why": "They come from the process, not the customer."
+            },
+            {
+                "text": "The chart must be wrong",
+                "why": "The chart is fine. It answers a different question."
+            }
+        ],
+        "explanation": "Control limits come from the process and specification limits from the customer. Steady can still be steadily bad.",
+        "termIds": ["contl", "specl", "cpk"]
+    },
+    {
+        "id": "x67-4-1",
+        "codeWord": 67,
+        "level": 4,
+        "question": "A Six Sigma team is halfway through and is testing which factor really causes the scratches. Which step is it on, and what comes next?",
+        "correct": "Analyze; improve",
+        "wrong": [
+            { "text": "Measure; analyze", "why": "Measuring is done. They're testing causes." },
+            { "text": "Improve; control", "why": "They haven't fixed anything yet." },
+            { "text": "Define; measure", "why": "That's the start of a project." }
+        ],
+        "explanation": "Define, measure, analyze, improve, control.",
+        "termIds": ["dmaic"]
+    },
+    {
+        "id": "x68-4-1",
+        "codeWord": 68,
+        "level": 4,
+        "question": "A company spends more on training and less on warranty repairs. Total quality cost falls. Which costs moved?",
+        "correct": "Prevention up, external failure down",
+        "wrong": [
+            {
+                "text": "Appraisal up, internal failure down",
+                "why": "Training is prevention, not inspection."
+            },
+            { "text": "Internal failure up, prevention down", "why": "Scrap isn't mentioned." },
+            { "text": "External failure up, appraisal down", "why": "Warranty repairs fell." }
+        ],
+        "explanation": "A dollar of prevention often saves many dollars of failure.",
+        "termIds": ["prevc", "extfc"]
+    },
+    {
+        "id": "x67-5-2",
+        "codeWord": 67,
+        "level": 5,
+        "question": "\"Quality is free.\" \"Fitness for use.\" \"Most problems come from the system, not the worker.\" Whose ideas are these, in order?",
+        "correct": "Crosby, Juran, Deming",
+        "wrong": [
+            {
+                "text": "Deming, Crosby, Juran",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "Juran, Deming, Crosby",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "Crosby, Deming, Juran",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            }
+        ],
+        "explanation": "Zero defects, trilogy, 14 points.",
+        "termIds": ["crosby", "juran", "deming"]
+    },
+    {
+        "id": "x69-5-1",
+        "codeWord": 69,
+        "level": 5,
+        "question": "Points on a chart bounce randomly inside the limits, but a manager retrains staff after every low one. What is the mistake?",
+        "correct": "Treating normal variation as a special cause",
+        "wrong": [
+            {
+                "text": "Treating a special cause as normal variation",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            { "text": "Using limits that are too narrow", "why": "The limits aren't the mistake." },
+            { "text": "Tracking averages rather than ranges", "why": "The chart type isn't the mistake." }
+        ],
+        "explanation": "Common-cause variation needs a change to the system, not a reaction to each point.",
+        "termIds": ["comc", "spec2"]
+    },
+    {
+        "id": "x69-4-1",
+        "codeWord": 69,
+        "level": 4,
+        "question": "A bank wants to track the share of loan forms with errors each day. Another firm wants to track average bottle weight. Which charts fit?",
+        "correct": "p-chart, then x-bar chart",
+        "wrong": [
+            {
+                "text": "x-bar chart, then p-chart",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            { "text": "R-chart, then p-chart", "why": "An R-chart tracks spread." },
+            { "text": "Pareto chart, then R-chart", "why": "A Pareto chart ranks causes." }
+        ],
+        "explanation": "Proportion defective versus sample averages.",
+        "termIds": ["pchart", "xbar"]
+    },
+    {
+        "id": "x69-5-2",
+        "codeWord": 69,
+        "level": 5,
+        "question": "A customer allows 20 ± 3. A stable process has a standard deviation of 1.2. Is it capable?",
+        "correct": "No, its natural spread is 7.2 against a width of 6",
+        "wrong": [
+            {
+                "text": "Yes, its natural spread is 6 against a width of 7.2",
+                "why": "The numbers are swapped."
+            },
+            { "text": "Yes, 1.2 is less than 3", "why": "Compare 6 deviations with the full width." },
+            { "text": "No, 20 isn't in the center", "why": "Centering isn't the question." }
+        ],
+        "explanation": "6 × 1.2 = 7.2, which is wider than 6. The ratio is 0.83.",
+        "termIds": ["cpk"]
+    },
+    {
+        "id": "x70-5-1",
+        "codeWord": 70,
+        "level": 5,
+        "question": "A plant tidies benches with 5S, but the changeover still takes 3 hours, forcing giant batches. Which tool comes next, and what will shrink?",
+        "correct": "SMED; batch size and stock",
+        "wrong": [
+            { "text": "Andon; the number of workers", "why": "A signal light doesn't shorten changeovers." },
+            {
+                "text": "Kaizen; the number of customers",
+                "why": "Small improvements don't change customer count."
+            },
+            { "text": "TPM; the size of the building", "why": "Maintenance doesn't change the building." }
+        ],
+        "explanation": "Quick changeovers make small batches practical.",
+        "termIds": ["smed", "fives"]
+    },
+    {
+        "id": "x71-5-1",
+        "codeWord": 71,
+        "level": 5,
+        "question": "A lean team sees stock hiding problems, so it slowly removes the stock. Late deliveries and machine failures then surface. Is the plan failing?",
+        "correct": "No, exposing problems is the point",
+        "wrong": [
+            { "text": "Yes, stock should never fall", "why": "Lower stock is the goal." },
+            { "text": "Yes, demand must have dropped", "why": "Nothing suggests that." },
+            {
+                "text": "No, but only if it adds stock back",
+                "why": "Adding it back hides the problems again."
+            }
+        ],
+        "explanation": "Lower the water to see the rocks. That's how just-in-time drives improvement.",
+        "termIds": ["jit", "winv"]
+    },
+    {
+        "id": "x70-4-1",
+        "codeWord": 70,
+        "level": 4,
+        "question": "A plug only fits one way, so workers can't wire it wrong. A lamp lights up when a station needs help. Which tools are these?",
+        "correct": "Poka-yoke, then andon",
+        "wrong": [
+            {
+                "text": "Andon, then poka-yoke",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            { "text": "Kanban, then kaizen", "why": "No refill card or small improvement here." },
+            { "text": "5S, then SMED", "why": "No tidying or fast changeover here." }
+        ],
+        "explanation": "Mistake-proofing, then a visual signal.",
+        "termIds": ["poka", "andon"]
+    },
+    {
+        "id": "x71-4-1",
+        "codeWord": 71,
+        "level": 4,
+        "question": "Which one of the classic wastes tends to create most of the others?",
+        "correct": "Making more than is needed",
+        "wrong": [
+            {
+                "text": "Walking more than is needed",
+                "why": "It's one waste, but it doesn't create the rest."
+            },
+            {
+                "text": "Checking more than is needed",
+                "why": "It's extra processing. It doesn't create the rest."
+            },
+            { "text": "Waiting for the next step", "why": "Waiting is often a result, not the source." }
+        ],
+        "explanation": "Overproduction leads to extra stock, moving, waiting and hidden defects.",
+        "termIds": ["wover"]
+    },
+    {
+        "id": "x70-5-2",
+        "codeWord": 70,
+        "level": 5,
+        "question": "A customer buys 400 units per 8-hour shift with a 40-minute break. How often must a unit come off the line?",
+        "correct": "Every 66 seconds",
+        "wrong": [
+            { "text": "Every 72 seconds", "why": "Forgets to take out the break." },
+            { "text": "Every 50 seconds", "why": "Recheck: 440 ÷ 400." },
+            { "text": "Every 110 seconds", "why": "1.10 minutes is 66 seconds, not 110." }
+        ],
+        "explanation": "480 − 40 = 440 minutes. 440 ÷ 400 = 1.1 minutes = 66 seconds.",
+        "termIds": ["takt"]
+    },
+    {
+        "id": "x72-5-1",
+        "codeWord": 72,
+        "level": 5,
+        "question": "A cheap camera with poor pictures wins over people who never owned one, then improves until the leaders lose their market. Why did the leaders ignore it?",
+        "correct": "Their best customers didn't want it at first",
+        "wrong": [
+            { "text": "It was a new version of their own product", "why": "They had nothing like it." },
+            { "text": "It cost more than their cameras", "why": "It was cheaper." },
+            {
+                "text": "It copied their design exactly",
+                "why": "The design was different and worse at first."
+            }
+        ],
+        "explanation": "Disruptive innovations often start low and look unattractive to incumbents.",
+        "termIds": ["disrupt"]
+    },
+    {
+        "id": "x72-4-1",
+        "codeWord": 72,
+        "level": 4,
+        "question": "A firm tears up its 40-year-old claims process and redesigns it from a blank page. Another improves one form a week. Which approaches are these?",
+        "correct": "Reengineering, then kaizen",
+        "wrong": [
+            {
+                "text": "Kaizen, then reengineering",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "Benchmarking, then disruptive innovation",
+                "why": "Nobody compared or invented a new industry."
+            },
+            { "text": "Stage-gate, then reengineering", "why": "No go-or-stop gates are mentioned." }
+        ],
+        "explanation": "Radical redesign versus small, steady steps.",
+        "termIds": ["reeng", "kaizen"]
+    },
+    {
+        "id": "x72-5-2",
+        "codeWord": 72,
+        "level": 5,
+        "question": "A company wastes millions finishing products that should have been dropped early. Which practice fixes that?",
+        "correct": "Go-or-stop checkpoints between phases",
+        "wrong": [
+            { "text": "Asking outsiders for more ideas", "why": "More ideas make the pile bigger." },
+            {
+                "text": "Comparing itself with rivals each year",
+                "why": "Comparing doesn't stop bad projects."
+            },
+            { "text": "Launching every idea as a variant", "why": "That wastes even more." }
+        ],
+        "explanation": "A stage-gate process.",
+        "termIds": ["stageg"]
+    },
+    {
+        "id": "i66-3-1",
+        "codeWord": 66,
+        "level": 3,
+        "question": "You know exactly what you want: 5,000 steel bolts, size M8. You only need prices. What do you send?",
+        "correct": "RFQ",
+        "wrong": [
+            { "text": "RFP", "why": "A proposal is for problems with several solutions." },
+            { "text": "RFI", "why": "Information is for when you're still learning." },
+            { "text": "PO", "why": "A purchase order is the actual order." }
+        ],
+        "explanation": "Request for quotation: a fixed item, asking for a price.",
+        "termIds": ["rfq"]
+    },
+    {
+        "id": "i66-4-1",
+        "codeWord": 66,
+        "level": 4,
+        "question": "A company has never outsourced returns and isn't sure what's possible. Later it will ask for solutions, then for prices. In which order should the documents go out?",
+        "correct": "RFI, RFP, RFQ",
+        "wrong": [
+            { "text": "RFQ, RFP, RFI", "why": "Backward." },
+            { "text": "RFP, RFQ, RFI", "why": "You need information before proposals." },
+            { "text": "RFQ, RFI, RFP", "why": "You can't price something you haven't defined." }
+        ],
+        "explanation": "Learn first, then ask how, then ask how much.",
+        "termIds": ["rfi", "rfp", "rfq"]
+    },
+    {
+        "id": "i66-4-2",
+        "codeWord": 66,
+        "level": 4,
+        "question": "An invoice says 100 units and the order says 100. The dock counted 90. What should accounts payable do, and what check caught it?",
+        "correct": "Hold payment; three-way match",
+        "wrong": [
+            { "text": "Pay in full; purchase order", "why": "You'd pay for 10 units you never got." },
+            { "text": "Pay for 100; spend analysis", "why": "Spend analysis studies buying patterns." },
+            {
+                "text": "Reject the vendor; scorecard",
+                "why": "One short shipment is something to sort out first."
+            }
+        ],
+        "explanation": "Order, receipt and invoice must agree before you pay.",
+        "termIds": ["threew"]
+    },
+    {
+        "id": "i66-5-1",
+        "codeWord": 66,
+        "level": 5,
+        "question": "Buyer A always takes today's lowest bid. Buyer B studies three years of spend, quality and risk, then signs a long-term partner. What is B doing?",
+        "correct": "Strategic sourcing",
+        "wrong": [
+            { "text": "Spot buying", "why": "That's what A does." },
+            { "text": "Vertical integration", "why": "B didn't buy the supplier." },
+            { "text": "Consignment", "why": "Nothing is stored at the buyer's site unpaid." }
+        ],
+        "explanation": "It weighs long-term total value, not just today's price.",
+        "termIds": ["ssrc", "spend"]
+    },
+    {
+        "id": "i67-3-1",
+        "codeWord": 67,
+        "level": 3,
+        "question": "One program removes wasted steps. Another reduces variation and defects. A company runs both together. What is that called?",
+        "correct": "Lean Six Sigma",
+        "wrong": [
+            { "text": "Total quality management", "why": "TQM is about involving everyone in quality." },
+            { "text": "Just-in-time", "why": "JIT is about timing." },
+            { "text": "ISO 9001", "why": "That's a certifiable standard." }
+        ],
+        "explanation": "Lean = waste. Six Sigma = variation.",
+        "termIds": ["lss", "lean", "sixs"]
+    },
+    {
+        "id": "i67-4-1",
+        "codeWord": 67,
+        "level": 4,
+        "question": "An improvement has four roles: an executive who funds it, a full-time leader, a part-time leader and a helper with basic training. Which titles fit, in order?",
+        "correct": "Champion, Black Belt, Green Belt, Yellow Belt",
+        "wrong": [
+            {
+                "text": "Black Belt, Champion, Yellow Belt, Green Belt",
+                "why": "The executive is the Champion."
+            },
+            {
+                "text": "Champion, Green Belt, Black Belt, Yellow Belt",
+                "why": "Green Belts lead part time. Black Belts lead full time."
+            },
+            {
+                "text": "Master Black Belt, Yellow Belt, Green Belt, Champion",
+                "why": "The Champion is the executive, not the helper."
+            }
+        ],
+        "explanation": "Champion pays, Black leads full time, Green leads part time, Yellow helps.",
+        "termIds": ["bchamp", "bbbelt", "bgbelt", "bybelt"]
+    },
+    {
+        "id": "i67-4-2",
+        "codeWord": 67,
+        "level": 4,
+        "question": "A clinic wants to fix a slow check-in it already has. Another wants to create a check-in that has never existed. Which methods fit?",
+        "correct": "DMAIC, then DMADV",
+        "wrong": [
+            { "text": "DMADV, then DMAIC", "why": "Backward." },
+            { "text": "5S, then SMED", "why": "Those tidy a workplace and speed up changeovers." },
+            { "text": "PDCA, then EOQ", "why": "EOQ is an order size." }
+        ],
+        "explanation": "Improve an existing process with DMAIC. Design a new one with DMADV.",
+        "termIds": ["dmaic", "dmadv"]
+    },
+    {
+        "id": "i67-4-3",
+        "codeWord": 67,
+        "level": 4,
+        "question": "A machine keeps blowing fuses. The crew has replaced the fuse six times. What should they do next?",
+        "correct": "Keep asking why until they find the cause",
+        "wrong": [
+            { "text": "Buy stronger fuses", "why": "That could hide a dangerous fault." },
+            { "text": "Inspect the fuses more often", "why": "Inspection doesn't stop the cause." },
+            { "text": "Replace the machine", "why": "Costly, and you still wouldn't know why." }
+        ],
+        "explanation": "5 Whys: fix the source, not the symptom.",
+        "termIds": ["fivew", "rcause"]
+    },
+    {
+        "id": "i68-5-1",
+        "codeWord": 68,
+        "level": 5,
+        "question": "Before launch, a team lists every way a car seat could fail and scores each for severity, likelihood and how hard it is to detect. What is this tool?",
+        "correct": "FMEA",
+        "wrong": [
+            { "text": "Pareto chart", "why": "That ranks problems that already happened." },
+            { "text": "Control chart", "why": "That watches a running process." },
+            { "text": "Fishbone diagram", "why": "That explores causes of one problem." }
+        ],
+        "explanation": "Failure mode and effects analysis looks ahead at what could go wrong.",
+        "termIds": ["fmea"]
+    },
+    {
+        "id": "i69-4-1",
+        "codeWord": 69,
+        "level": 4,
+        "question": "A machine is ready 90% of the time, but it runs slowly and scraps some parts. Which single score captures all three?",
+        "correct": "OEE",
+        "wrong": [
+            { "text": "MTBF", "why": "That's hours between breakdowns." },
+            { "text": "OTIF", "why": "That's about deliveries." },
+            { "text": "DPMO", "why": "That's defects per million." }
+        ],
+        "explanation": "Overall equipment effectiveness = availability × performance × quality.",
+        "termIds": ["oee"]
+    },
+    {
+        "id": "i70-4-1",
+        "codeWord": 70,
+        "level": 4,
+        "question": "A station takes 40 seconds per unit. Customers need one every 60 seconds. Which numbers are these?",
+        "correct": "Cycle time, then takt time",
+        "wrong": [
+            { "text": "Takt time, then cycle time", "why": "Backward." },
+            { "text": "Lead time, then cycle time", "why": "Lead time is order to delivery." },
+            { "text": "Setup time, then takt time", "why": "Setup is getting ready." }
+        ],
+        "explanation": "Cycle time is how long you take. Takt is how often customers need one.",
+        "termIds": ["cyclet", "takt"]
+    },
+    {
+        "id": "i70-5-1",
+        "codeWord": 70,
+        "level": 5,
+        "question": "Best-sellers are stored at the back on the top shelf. Pickers walk miles each day. Which practice fixes this, and which waste does it cut?",
+        "correct": "Slotting; motion",
+        "wrong": [
+            { "text": "Slotting; defects", "why": "Right practice, but nothing is being made wrong." },
+            { "text": "Putaway; overproduction", "why": "Nothing extra is being made." },
+            { "text": "Cycle counting; waiting", "why": "Counting doesn't shorten the walk." }
+        ],
+        "explanation": "Put fast movers close by and at waist height.",
+        "termIds": ["slotting", "wmot"]
+    }
+]

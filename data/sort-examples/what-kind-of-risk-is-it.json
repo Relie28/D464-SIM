@@ -1,0 +1,56 @@
+{
+    "id": "risk",
+    "name": "What kind of risk is it?",
+    "codeWord": 41,
+    "question": "Which type of supply chain risk caused this?",
+    "categories": [
+        { "id": "reconom", "name": "Economic" },
+        { "id": "rlogis", "name": "Logistics" },
+        { "id": "rcap", "name": "Capacity" },
+        { "id": "rinfra", "name": "Infrastructure" }
+    ],
+    "examples": [
+        {
+            "text": "A new import tax makes your parts dearer",
+            "category": "reconom",
+            "why": "The cause is a tax."
+        },
+        {
+            "text": "The exchange rate moves against you",
+            "category": "reconom",
+            "why": "The cause is currency."
+        },
+        { "text": "The price of copper doubles", "category": "reconom", "why": "The cause is price." },
+        { "text": "Port workers go on strike", "category": "rlogis", "why": "Goods can't be moved." },
+        {
+            "text": "There aren't enough truck drivers this month",
+            "category": "rlogis",
+            "why": "The carriers are the problem."
+        },
+        {
+            "text": "Your only supplier is running flat out and can't add your order",
+            "category": "rcap",
+            "why": "It can't make enough."
+        },
+        {
+            "text": "A supplier loses one of its two machines",
+            "category": "rcap",
+            "why": "Its output is cut in half."
+        },
+        {
+            "text": "A blackout shuts down the warehouse",
+            "category": "rinfra",
+            "why": "The power system failed."
+        },
+        {
+            "text": "A bridge closes on the only route",
+            "category": "rinfra",
+            "why": "The road network failed."
+        },
+        {
+            "text": "A cyberattack takes down the ordering system",
+            "category": "rinfra",
+            "why": "The IT system failed."
+        }
+    ]
+}

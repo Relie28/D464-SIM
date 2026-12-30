@@ -1,0 +1,45 @@
+{
+    "id": "scor",
+    "name": "Which SCOR function is it?",
+    "codeWord": 39,
+    "question": "In the model your pre-assessment uses, which function does this belong to?",
+    "categories": [
+        { "id": "splan", "name": "Plan" },
+        { "id": "ssource", "name": "Source" },
+        { "id": "smake", "name": "Make" },
+        { "id": "sdeliv", "name": "Deliver" },
+        { "id": "sreturn", "name": "Return" }
+    ],
+    "examples": [
+        {
+            "text": "Balancing next quarter's demand with supply",
+            "category": "splan",
+            "why": "Strategy and balancing come first."
+        },
+        {
+            "text": "Setting the rules for how much stock to hold",
+            "category": "splan",
+            "why": "Deciding, not doing."
+        },
+        { "text": "Choosing a steel supplier", "category": "ssource", "why": "Buying." },
+        { "text": "Scheduling deliveries from vendors", "category": "ssource", "why": "Getting inputs in." },
+        { "text": "Testing and packaging the product", "category": "smake", "why": "Part of producing it." },
+        { "text": "Running the assembly line", "category": "smake", "why": "Turning inputs into product." },
+        {
+            "text": "Picking a carrier to reach customers",
+            "category": "sdeliv",
+            "why": "Getting it to the customer."
+        },
+        {
+            "text": "Managing customer orders and warehouses",
+            "category": "sdeliv",
+            "why": "Orders, storage, transport out."
+        },
+        {
+            "text": "Handling a box of defective units sent back",
+            "category": "sreturn",
+            "why": "Goods coming back."
+        },
+        { "text": "Approving a refund for unused stock", "category": "sreturn", "why": "Reverse flow." }
+    ]
+}

@@ -1,0 +1,1108 @@
+[
+    {
+        "id": "q1-3-1",
+        "codeWord": 1,
+        "level": 3,
+        "question": "A tax adviser had three empty appointment slots last Tuesday. Why can't she make that money back by selling those slots this week?",
+        "correct": "Unused service time is gone for good",
+        "wrong": [
+            {
+                "text": "The slots are protected by a contract",
+                "why": "No contract is mentioned. Time simply ran out."
+            },
+            {
+                "text": "Advice becomes a physical product once it's written",
+                "why": "Writing advice down doesn't bring back the empty hour."
+            },
+            {
+                "text": "Clients can predict exactly when they need advice",
+                "why": "Demand for advice is hard to predict, not exact."
+            }
+        ],
+        "explanation": "Time you didn't sell can't be shelved. That is what separates a service from a product."
+    },
+    {
+        "id": "q1-4-1",
+        "codeWord": 1,
+        "level": 4,
+        "question": "A hotel manager and a furniture maker both had a slow month. The furniture maker is far less worried. What best explains this?",
+        "correct": "Her unsold chairs can still be sold later",
+        "wrong": [
+            {
+                "text": "Her chairs vary more from one to the next",
+                "why": "Variation isn't why unsold stock keeps its value."
+            },
+            {
+                "text": "Her customers take part in making the chairs",
+                "why": "Customers join in at the hotel, not at the workshop."
+            },
+            {
+                "text": "Her demand is easier to predict than the hotel's",
+                "why": "Nothing says chair demand is easier to predict."
+            }
+        ],
+        "explanation": "Unsold chairs wait on a shelf. Unsold hotel nights vanish."
+    },
+    {
+        "id": "q1-5-1",
+        "codeWord": 1,
+        "level": 5,
+        "question": "An airline sells last-minute seats at a deep discount, yet a tire company won't do the same with unsold tires at month end. Which pair of facts explains both decisions?",
+        "correct": "Seats expire at takeoff; tires hold their value in storage",
+        "wrong": [
+            {
+                "text": "Seats are tangible; tires are an experience",
+                "why": "Backward: tires are tangible and flights are the experience."
+            },
+            {
+                "text": "Seats have patents; tires are easy to copy",
+                "why": "Patents don't explain a last-minute discount."
+            },
+            {
+                "text": "Seats cost more to make; tires cost less to ship",
+                "why": "Cost doesn't matter here. The deadline does."
+            }
+        ],
+        "explanation": "An empty seat is worth nothing after takeoff, so any price beats zero. Tires keep."
+    },
+    {
+        "id": "q2-3-1",
+        "codeWord": 2,
+        "level": 3,
+        "question": "Cotton bales leave the farm that grew them. Assuming a normal clothing supply chain, who receives them next?",
+        "correct": "The mill that turns them into fabric",
+        "wrong": [
+            {
+                "text": "The shop that sells the shirts",
+                "why": "The shop sells finished shirts, not raw cotton."
+            },
+            { "text": "The shopper who wears the shirts", "why": "The shopper is the last stop." },
+            {
+                "text": "The regional center that stores finished shirts",
+                "why": "There are no finished shirts to store yet."
+            }
+        ],
+        "explanation": "The bales are still raw, so the next stop must transform them."
+    },
+    {
+        "id": "q2-4-1",
+        "codeWord": 2,
+        "level": 4,
+        "question": "A store manager says, \"We buy it, so it should come to us first.\" The item is unprocessed cocoa beans. What is the store manager missing?",
+        "correct": "Nothing sellable exists until someone processes it",
+        "wrong": [
+            {
+                "text": "Stores always buy through a wholesaler",
+                "why": "Many stores buy direct. That isn't the reason."
+            },
+            {
+                "text": "Customers have to order before it ships",
+                "why": "Plenty is shipped before customers order."
+            },
+            {
+                "text": "Repair centers must inspect it first",
+                "why": "Repair centers handle broken products, not raw beans."
+            }
+        ],
+        "explanation": "A store sells finished goods. Beans have to become chocolate first."
+    },
+    {
+        "id": "q2-5-1",
+        "codeWord": 2,
+        "level": 5,
+        "question": "Put these in order for a bottled juice company: grocery shelf, fruit grower, regional warehouse, bottling site. Which stop is second, and what changes there?",
+        "correct": "Bottling site: inputs become a product",
+        "wrong": [
+            {
+                "text": "Regional warehouse: inputs become a product",
+                "why": "The warehouse is third, and nothing is transformed there."
+            },
+            { "text": "Grocery shelf: product becomes a sale", "why": "The shelf is the last stop." },
+            {
+                "text": "Bottling site: finished goods are stored",
+                "why": "Right stop, wrong job. It turns fruit into juice."
+            }
+        ],
+        "explanation": "Grower → bottling site → warehouse → shelf. The second stop is where the change happens."
+    },
+    {
+        "id": "q2-4-2",
+        "codeWord": 2,
+        "level": 4,
+        "question": "Iron ore, a finished washing machine and a worn-out motor are each on a truck. Which one is most likely headed to a plant to be transformed for the first time?",
+        "correct": "The iron ore",
+        "wrong": [
+            { "text": "The washing machine", "why": "It's already finished and heading for a store." },
+            { "text": "The worn-out motor", "why": "It's going to repair, not first-time production." },
+            { "text": "All three equally", "why": "Only one of them is still raw." }
+        ],
+        "explanation": "Only the ore is still an unprocessed input. The machine goes toward a store and the motor toward repair."
+    },
+    {
+        "id": "q2-3-2",
+        "codeWord": 2,
+        "level": 3,
+        "question": "Which move happens earliest in a typical chain?",
+        "correct": "Steel coils arriving where car doors are stamped",
+        "wrong": [
+            {
+                "text": "Cars arriving at a dealership",
+                "why": "That's near the end, after the cars are built."
+            },
+            { "text": "A buyer driving a car home", "why": "That's the last move." },
+            { "text": "A dealer sending a car in for service", "why": "Service happens after the sale." }
+        ],
+        "explanation": "Input to maker comes before anything else on the list."
+    },
+    {
+        "id": "q3-3-1",
+        "codeWord": 3,
+        "level": 3,
+        "question": "A restaurant's average review climbs from 3.4 to 4.7 stars. What should the owner most expect to rise as a result?",
+        "correct": "Return visits",
+        "wrong": [
+            { "text": "Cooking speed", "why": "Cooking speed is measured inside the kitchen." },
+            { "text": "The accuracy of the staffing plan", "why": "Reviews don't improve staffing plans." },
+            { "text": "The amount of food in storage", "why": "Reviews don't change what's in storage." }
+        ],
+        "explanation": "How people feel about you predicts whether they come back."
+    },
+    {
+        "id": "q3-4-1",
+        "codeWord": 3,
+        "level": 4,
+        "question": "A manager has room for one number on the dashboard to warn her that next year's sales may fall, even though this year's sales look fine. Which should she choose?",
+        "correct": "Post-purchase survey scores",
+        "wrong": [
+            {
+                "text": "Units made per labor hour",
+                "why": "That shows efficiency, not whether buyers will return."
+            },
+            { "text": "Current stock on hand", "why": "That shows supply, not feelings." },
+            { "text": "Machine uptime", "why": "That shows machine health." }
+        ],
+        "explanation": "Unhappy buyers leave later, so satisfaction drops before sales do."
+    },
+    {
+        "id": "q3-5-1",
+        "codeWord": 3,
+        "level": 5,
+        "question": "Two stores have the same sales today. Store A has high stock levels and average reviews. Store B has low stock levels and excellent reviews. Based only on this, which claim is safest?",
+        "correct": "Store B's buyers are more likely to return",
+        "wrong": [
+            { "text": "Store A's buyers are more likely to return", "why": "A only has average reviews." },
+            { "text": "Store A forecasts more accurately", "why": "Nothing here shows forecasting skill." },
+            { "text": "Store B's staff is more productive", "why": "Nothing here measures staff output." }
+        ],
+        "explanation": "Reviews link to future purchases. Stock levels say nothing about loyalty."
+    },
+    {
+        "id": "q4-3-1",
+        "codeWord": 4,
+        "level": 3,
+        "question": "Clients of a print shop often change the size, paper or quantity a day before the deadline, and the shop still delivers. What is the shop strongest at?",
+        "correct": "Handling change",
+        "wrong": [
+            { "text": "Keeping cost low", "why": "Cost isn't mentioned." },
+            { "text": "Predicting demand", "why": "They don't predict changes. They absorb them." },
+            { "text": "Pleasing reviewers", "why": "Reviews may follow, but the strength shown is adapting." }
+        ],
+        "explanation": "Bending to new requirements quickly is flexibility."
+    },
+    {
+        "id": "q4-4-1",
+        "codeWord": 4,
+        "level": 4,
+        "question": "A factory makes one product superbly, on time and at low cost. When buyers began asking for a different size, it needed five months to respond. Which performance area failed?",
+        "correct": "Flexibility",
+        "wrong": [
+            { "text": "Quality", "why": "Quality was superb." },
+            { "text": "Dependability" },
+            { "text": "Cost", "why": "Cost was low." }
+        ],
+        "explanation": "Everything else was fine. It couldn't change."
+    },
+    {
+        "id": "q4-5-1",
+        "codeWord": 4,
+        "level": 5,
+        "question": "Plant X fills any order in two days but only makes one design. Plant Y takes six days but can switch among forty designs overnight. Customer tastes shift every few weeks. Which plant fits, and on what measure?",
+        "correct": "Plant Y, on flexibility",
+        "wrong": [
+            { "text": "Plant X, on processing time", "why": "X is fast, but it only makes one design." },
+            { "text": "Plant X, on flexibility", "why": "X can't change designs at all." },
+            { "text": "Plant Y, on processing time", "why": "Y is the slower one." }
+        ],
+        "explanation": "The market changes, so the ability to switch beats raw speed."
+    },
+    {
+        "id": "q5-3-1",
+        "codeWord": 5,
+        "level": 3,
+        "question": "A shoe company lets each buyer pick the sole, color and laces online, then produces thousands of pairs a day on the same line. What is this?",
+        "correct": "Personal choice at high volume",
+        "wrong": [
+            { "text": "A one-time project", "why": "Thousands a day isn't a one-time job." },
+            { "text": "Large batches of identical goods", "why": "Each pair can be different." },
+            {
+                "text": "Work routed through a job shop",
+                "why": "They run on one line, not on separate routes."
+            }
+        ],
+        "explanation": "Choice plus volume is mass customization."
+    },
+    {
+        "id": "q5-4-1",
+        "codeWord": 5,
+        "level": 4,
+        "question": "Which company is closest to giving each buyer something personal without giving up factory efficiency?",
+        "correct": "An eyeglass maker combining stock lenses and frames to each order",
+        "wrong": [
+            { "text": "A studio sculpting a single bronze statue", "why": "One of a kind, with no volume." },
+            {
+                "text": "A plant filling a million identical shampoo bottles",
+                "why": "High volume, with no choice."
+            },
+            { "text": "A contractor building one stadium", "why": "One of a kind: a project." }
+        ],
+        "explanation": "The glasses are personal and still made from standard pieces at volume."
+    },
+    {
+        "id": "q5-5-1",
+        "codeWord": 5,
+        "level": 5,
+        "question": "A bakery wants to offer names on cakes without slowing its line. Which change moves it toward mass customization instead of toward custom one-offs?",
+        "correct": "Bake one standard cake and personalize it in the last step",
+        "wrong": [
+            {
+                "text": "Design each cake from scratch with the buyer",
+                "why": "Fully custom, and it slows the line."
+            },
+            {
+                "text": "Bake every cake to forecast with common names",
+                "why": "Common names are still a guess, not a choice."
+            },
+            { "text": "Limit orders to one cake size with no writing", "why": "That removes the choice." }
+        ],
+        "explanation": "Standard base, personal finish. That keeps volume and gives choice."
+    },
+    {
+        "id": "q6-3-1",
+        "codeWord": 6,
+        "level": 3,
+        "question": "A bicycle shop includes a water bottle and a tire pump with each bike. What role do those items play?",
+        "correct": "Extras that make the main purchase more attractive",
+        "wrong": [
+            { "text": "The main thing the customer came to buy", "why": "They came for the bike." },
+            {
+                "text": "Services that support the purchase",
+                "why": "A bottle and a pump are goods, not services."
+            },
+            {
+                "text": "The minimum needed to be considered",
+                "why": "Nobody rejects a bike for lacking a bottle."
+            }
+        ],
+        "explanation": "They're physical extras around the core purchase: peripheral goods."
+    },
+    {
+        "id": "q6-4-1",
+        "codeWord": 6,
+        "level": 4,
+        "question": "A phone seller wants to stand out using something extra that is also a physical good. Which option fits?",
+        "correct": "A case in the box",
+        "wrong": [
+            { "text": "Free setup by phone", "why": "Setup is a service." },
+            { "text": "A payment plan", "why": "Payment terms are a service." },
+            { "text": "An extended warranty", "why": "A warranty is a service promise." }
+        ],
+        "explanation": "The others are extras too, but they are services. Only the case is a good."
+    },
+    {
+        "id": "q6-5-1",
+        "codeWord": 6,
+        "level": 5,
+        "question": "For a car wash, sort these: the wash itself, an air freshener handed to the driver, and a free vacuum by staff. Which labeling is right?",
+        "correct": "Core service, peripheral good, peripheral service",
+        "wrong": [
+            {
+                "text": "Peripheral service, core good, peripheral good",
+                "why": "The wash is the main reason they came."
+            },
+            {
+                "text": "Core service, peripheral service, peripheral good",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "Core good, peripheral good, core service",
+                "why": "The wash is a service, not a good."
+            }
+        ],
+        "explanation": "The wash is why they came. The freshener is a thing. The vacuuming is an act."
+    },
+    {
+        "id": "q7-3-1",
+        "codeWord": 7,
+        "level": 3,
+        "question": "A distributor has 400 stores, limited trucks and perishable stock. Its new system studies all of it and proposes which store should get what tomorrow. What is the system adding?",
+        "correct": "A recommended decision",
+        "wrong": [
+            { "text": "A live map of truck positions", "why": "A live map is ordinary tracking." },
+            { "text": "A list of what each store holds", "why": "A stock list is ordinary reporting." },
+            {
+                "text": "A promise that trucks arrive on time",
+                "why": "Software can't promise what trucks do."
+            }
+        ],
+        "explanation": "Weighing limits and proposing action is the AI part."
+    },
+    {
+        "id": "q7-4-1",
+        "codeWord": 7,
+        "level": 4,
+        "question": "Which feature would show that a tool goes beyond ordinary reporting software?",
+        "correct": "It suggests the best move given the limits",
+        "wrong": [
+            {
+                "text": "It refreshes the stock screen every minute",
+                "why": "Faster reporting is still reporting."
+            },
+            { "text": "It shows each truck on a map", "why": "That's tracking." },
+            { "text": "It stores ten years of orders", "why": "That's storage." }
+        ],
+        "explanation": "Reporting shows. AI advises."
+    },
+    {
+        "id": "q7-5-1",
+        "codeWord": 7,
+        "level": 5,
+        "question": "Tool A shows stock at every site in real time. Tool B shows less, but tells the planner to move 300 units from Site 2 to Site 7 because of space and expiry dates. The planner's problem is too many factors to weigh. Which should she buy, and why?",
+        "correct": "B, because it turns limits into a decision",
+        "wrong": [
+            { "text": "A, because it shows more information", "why": "She already has enough information." },
+            {
+                "text": "A, because real-time data removes the limits",
+                "why": "Seeing data doesn't remove limits."
+            },
+            { "text": "B, because it guarantees the trucks", "why": "No tool guarantees trucks." }
+        ],
+        "explanation": "Her problem isn't seeing data. It's deciding with it."
+    },
+    {
+        "id": "q7-4-2",
+        "codeWord": 7,
+        "level": 4,
+        "question": "A planner complains, \"I can already see everything. I still don't know what to do.\" What does she need?",
+        "correct": "Software that ranks her options",
+        "wrong": [
+            {
+                "text": "A bigger display of the same data",
+                "why": "She said she can already see everything."
+            },
+            { "text": "More frequent stock counts", "why": "More data isn't the problem." },
+            { "text": "GPS units on every truck", "why": "Location isn't the question. The choice is." }
+        ],
+        "explanation": "\"I can see\" rules out display and monitoring. She needs a recommendation."
+    },
+    {
+        "id": "q7-3-2",
+        "codeWord": 7,
+        "level": 3,
+        "question": "Which request is best suited to artificial intelligence?",
+        "correct": "\"Tell me which orders to move, given these forty limits\"",
+        "wrong": [
+            { "text": "\"Show me yesterday's shipments\"", "why": "That's a report." },
+            { "text": "\"Print the stock list\"", "why": "That's a printout." },
+            { "text": "\"Tell me where truck 12 is\"", "why": "That's tracking." }
+        ],
+        "explanation": "Many limits plus a choice to make is where AI helps."
+    },
+    {
+        "id": "q8-3-1",
+        "codeWord": 8,
+        "level": 3,
+        "question": "An engineer changes a drone bracket's shape every other day and wants to hold each version by evening. Which approach fits?",
+        "correct": "Print each version from the digital file",
+        "wrong": [
+            {
+                "text": "Order a steel mold for each version",
+                "why": "Molds take weeks and cost too much for daily changes."
+            },
+            {
+                "text": "Run a large batch of each version",
+                "why": "You don't need a batch to test one shape."
+            },
+            {
+                "text": "Wait and mold only the final version",
+                "why": "Then nothing gets tested until the end."
+            }
+        ],
+        "explanation": "Fast, cheap first copies are what additive manufacturing does best."
+    },
+    {
+        "id": "q8-4-1",
+        "codeWord": 8,
+        "level": 4,
+        "question": "A company molds two million identical caps a month. A salesman says 3D printing would lower the cost per cap. Why be doubtful?",
+        "correct": "It shines at a few copies, not millions",
+        "wrong": [
+            { "text": "It can't work from a digital file", "why": "A digital file is exactly what it uses." },
+            { "text": "It needs a new mold for every cap", "why": "It needs no mold at all." },
+            { "text": "It only works for services", "why": "It makes physical goods." }
+        ],
+        "explanation": "No tooling is a big win for one piece and a poor one for millions."
+    },
+    {
+        "id": "q8-5-1",
+        "codeWord": 8,
+        "level": 5,
+        "question": "A firm has money for one 3D printer. Three teams want it: Design, still changing a new part weekly; Assembly, running at full volume; and Maintenance, whose machines overheat. Where is the best payoff?",
+        "correct": "Design, to try parts before scaling up",
+        "wrong": [
+            {
+                "text": "Assembly, to raise hourly output",
+                "why": "Printing is slow, so it won't raise output."
+            },
+            {
+                "text": "Maintenance, to stop machines overheating",
+                "why": "A printer doesn't cool machines."
+            },
+            { "text": "Assembly, to cut inspection time", "why": "Inspection isn't its strength." }
+        ],
+        "explanation": "Changing design plus not yet scaled means prototypes."
+    },
+    {
+        "id": "q9-3-1",
+        "codeWord": 9,
+        "level": 3,
+        "question": "A two-year software rollout has strong planning, clear roles and weekly tracking. What should the sponsor most reasonably expect from that discipline?",
+        "correct": "Spending stays near the plan",
+        "wrong": [
+            {
+                "text": "The product uses the newest technology",
+                "why": "Technology choices come from engineers."
+            },
+            { "text": "Users ask for fewer features", "why": "Users rarely ask for less." },
+            { "text": "The law changes in its favor", "why": "Project managers don't change laws." }
+        ],
+        "explanation": "Good project management protects scope, time and cost."
+    },
+    {
+        "id": "q9-4-1",
+        "codeWord": 9,
+        "level": 4,
+        "question": "A project delivered a brilliant product nine months late and at double the cost. What does this say about the project management?",
+        "correct": "It failed, because time and cost got away",
+        "wrong": [
+            {
+                "text": "It succeeded, because the product is brilliant",
+                "why": "Quality is only one part. Time and cost failed."
+            },
+            {
+                "text": "It can't be judged until customers rate it",
+                "why": "Ratings don't erase the delay and overrun."
+            },
+            {
+                "text": "It succeeded, because quality always comes first",
+                "why": "Quality alone isn't project success."
+            }
+        ],
+        "explanation": "Project management is judged on scope, time and cost."
+    },
+    {
+        "id": "q9-5-1",
+        "codeWord": 9,
+        "level": 5,
+        "question": "Halfway through, a client adds three features and still wants the original date. Which reply shows sound project management?",
+        "correct": "\"Then the budget or another feature has to change\"",
+        "wrong": [
+            { "text": "\"No problem, we'll fit it in\"", "why": "More work in the same time has a price." },
+            {
+                "text": "\"We'll decide at the end of the project\"",
+                "why": "By then it's too late to choose."
+            },
+            { "text": "\"We'll skip testing to make room\"", "why": "That trades quality away quietly." }
+        ],
+        "explanation": "Scope, time and cost pull on each other. Move one and another must give."
+    },
+    {
+        "id": "q10-3-1",
+        "codeWord": 10,
+        "level": 3,
+        "question": "Four tasks can slip by 0, 2, 5 and 9 days before the opening date moves. Which one should the manager check every morning?",
+        "correct": "The one that can slip 0 days",
+        "wrong": [
+            { "text": "The one that can slip 2 days", "why": "It has 2 days of room." },
+            { "text": "The one that can slip 5 days", "why": "It has 5 days of room." },
+            { "text": "The one that can slip 9 days", "why": "It has the most room of all." }
+        ],
+        "explanation": "No room to slip means it's on the critical path."
+    },
+    {
+        "id": "q10-4-1",
+        "codeWord": 10,
+        "level": 4,
+        "question": "Pouring the foundation costs the most. Painting takes the longest. Wiring can't be late at all without moving the finish date. Which one is critical?",
+        "correct": "Wiring",
+        "wrong": [
+            { "text": "Painting", "why": "Long isn't the same as critical." },
+            { "text": "The foundation", "why": "Expensive isn't the same as critical." },
+            { "text": "All three", "why": "Only one has no room to slip." }
+        ],
+        "explanation": "Cost and length don't decide it. No wiggle room does."
+    },
+    {
+        "id": "q10-5-1",
+        "codeWord": 10,
+        "level": 5,
+        "question": "An activity's earliest start is day 12 and its latest start is day 12. Another's are day 8 and day 14. If each starts two days after its earliest start, what happens?",
+        "correct": "Only the first one delays the project",
+        "wrong": [
+            { "text": "Only the second one delays the project", "why": "The second has 6 days of room." },
+            { "text": "Both delay the project", "why": "The second can absorb two days." },
+            { "text": "Neither delays the project", "why": "The first has no room at all." }
+        ],
+        "explanation": "Slack = latest − earliest: 0 and 6. Two days uses up the zero, not the six."
+    },
+    {
+        "id": "q10-4-2",
+        "codeWord": 10,
+        "level": 4,
+        "question": "A supervisor says, \"That task has 30 days of slack, so it's our most critical.\" What is wrong?",
+        "correct": "More slack means less critical",
+        "wrong": [
+            {
+                "text": "Slack only applies to tasks already finished",
+                "why": "Slack matters most before the task is done."
+            },
+            {
+                "text": "Thirty days is too short to matter",
+                "why": "The length isn't the issue. The direction is."
+            },
+            { "text": "Slack measures cost, not time", "why": "Slack is measured in time." }
+        ],
+        "explanation": "He has it backward. Zero is critical."
+    },
+    {
+        "id": "q10-5-2",
+        "codeWord": 10,
+        "level": 5,
+        "question": "A project has two routes: A→C→E takes 4 + 6 + 5 days, and B→D takes 8 + 5 days. How much could task D slip before the project finishes late?",
+        "correct": "2 days",
+        "wrong": [
+            { "text": "0 days", "why": "D isn't on the longest route, so it has some room." },
+            { "text": "5 days", "why": "5 is how long D takes." },
+            { "text": "15 days", "why": "15 is the whole project." }
+        ],
+        "explanation": "A-C-E = 15 and B-D = 13. The shorter route has 15 − 13 = 2 days of slack."
+    },
+    {
+        "id": "q11-3-1",
+        "codeWord": 11,
+        "level": 3,
+        "question": "A flood closes one of a company's four plants. Orders are due this month. What should it look at first?",
+        "correct": "How much more the other three can run",
+        "wrong": [
+            {
+                "text": "Which land to buy for a new plant",
+                "why": "Buying land won't help this month's orders."
+            },
+            {
+                "text": "Which robots to install in the flooded plant",
+                "why": "You can't install robots in a flooded plant."
+            },
+            {
+                "text": "Which slow sellers to spread across the plants",
+                "why": "Slow sellers aren't what customers are waiting for."
+            }
+        ],
+        "explanation": "Use what still works. Everything else takes too long."
+    },
+    {
+        "id": "q11-4-1",
+        "codeWord": 11,
+        "level": 4,
+        "question": "After a fire, a director says, \"This is our chance to fully automate the burned plant.\" It may be a good idea someday. Why isn't it the answer now?",
+        "correct": "It adds nothing to output soon",
+        "wrong": [
+            {
+                "text": "It would lower quality everywhere",
+                "why": "Automation doesn't have to hurt quality."
+            },
+            {
+                "text": "Automation can't be used after a fire",
+                "why": "It can be used later. It's just slow."
+            },
+            { "text": "It only helps low-demand products", "why": "It isn't limited to slow sellers." }
+        ],
+        "explanation": "The need is capacity now. Working sites give it now."
+    },
+    {
+        "id": "q11-5-1",
+        "codeWord": 11,
+        "level": 5,
+        "question": "Plant 1 is destroyed. Plant 2 can work at half speed. Plants 3 and 4 are running at 70%. Which plan restores the most output soonest?",
+        "correct": "Raise 3 and 4, and use what 2 can give",
+        "wrong": [
+            {
+                "text": "Close 2 until fully repaired and raise only 3",
+                "why": "Wastes the output Plant 2 can still give."
+            },
+            {
+                "text": "Seek funding to rebuild 1 before anything else",
+                "why": "Rebuilding is the slowest option."
+            },
+            {
+                "text": "Move low-demand items into 3 and 4",
+                "why": "Fill the capacity with what customers need most."
+            }
+        ],
+        "explanation": "Unaffected and partly affected sites both count."
+    },
+    {
+        "id": "x1-4-1",
+        "codeWord": 1,
+        "level": 4,
+        "question": "A clinic and a candle maker both improve their processes. Which challenge will the clinic face that the candle maker won't?",
+        "correct": "The customer is inside the process as it runs",
+        "wrong": [
+            { "text": "Inputs must be bought from suppliers", "why": "Both buy inputs." },
+            { "text": "Workers must be trained", "why": "Both train workers." },
+            { "text": "Costs must be controlled", "why": "Both control costs." }
+        ],
+        "explanation": "Services are produced and consumed at once, with the customer present.",
+        "termIds": ["insep", "perish"]
+    },
+    {
+        "id": "x2-5-1",
+        "codeWord": 2,
+        "level": 5,
+        "question": "A company maps everything from its miners to its repair vans and marks where buyers would pay more. What is it studying, and what does an unmarked step suggest?",
+        "correct": "Its value chain; possible waste",
+        "wrong": [
+            { "text": "Its value chain; a core competency", "why": "An unneeded step isn't a strength." },
+            { "text": "Its servicescape; possible waste", "why": "A servicescape is the look of a place." },
+            { "text": "Its scorecard; a lagging result", "why": "A scorecard tracks results, not steps." }
+        ],
+        "explanation": "A step no buyer would pay for adds cost, not value.",
+        "termIds": ["vchain", "valprop"]
+    },
+    {
+        "id": "x1-5-1",
+        "codeWord": 1,
+        "level": 5,
+        "question": "Two visits to the same salon with different stylists give very different results, and Friday's empty chair can't be sold on Saturday. Which two service traits are these?",
+        "correct": "Heterogeneity, then perishability",
+        "wrong": [
+            {
+                "text": "Perishability, then intangibility",
+                "why": "Two different results is variability, not perishability."
+            },
+            {
+                "text": "Intangibility, then simultaneity",
+                "why": "Nothing is about being unable to touch it."
+            },
+            {
+                "text": "Simultaneity, then heterogeneity",
+                "why": "Nothing is about the customer being present."
+            }
+        ],
+        "explanation": "Varies by provider; can't be stored.",
+        "termIds": ["heter", "perish"]
+    },
+    {
+        "id": "x3-4-1",
+        "codeWord": 3,
+        "level": 4,
+        "question": "A company reports only last quarter's profit and wonders why trouble always surprises it. What should it add?",
+        "correct": "Measures that hint at what comes next",
+        "wrong": [
+            {
+                "text": "More detail on last quarter's profit",
+                "why": "More detail on the past is still the past."
+            },
+            { "text": "A larger finance team", "why": "People don't create early warnings by themselves." },
+            { "text": "Profit for the quarter before last", "why": "That's even older news." }
+        ],
+        "explanation": "Profit is a lagging indicator. Satisfaction and employee turnover are leading ones.",
+        "termIds": ["lagind", "leadind"]
+    },
+    {
+        "id": "x4-5-1",
+        "codeWord": 4,
+        "level": 5,
+        "question": "A scorecard shows profit, on-time delivery steps and staff training. Which of the four usual views is missing?",
+        "correct": "Customer",
+        "wrong": [
+            { "text": "Financial", "why": "Profit already covers the financial view." },
+            { "text": "Internal process", "why": "Delivery steps cover internal process." },
+            { "text": "Learning and growth", "why": "Training covers learning and growth." }
+        ],
+        "explanation": "Balanced scorecard = financial, customer, internal process, learning and growth.",
+        "termIds": ["bsc"]
+    },
+    {
+        "id": "x3-5-1",
+        "codeWord": 3,
+        "level": 5,
+        "question": "A crew of 6 works 8 hours and packs 960 boxes. After a layout change, 5 people pack 900 in the same time. What happened to labor productivity?",
+        "correct": "It rose from 20 to 22.5 boxes per hour",
+        "wrong": [
+            { "text": "It fell from 960 to 900 boxes", "why": "That's output, not output per hour." },
+            {
+                "text": "It rose from 160 to 180 boxes per hour",
+                "why": "That's per person, not per labor hour."
+            },
+            { "text": "It fell from 20 to 18.75 boxes per hour", "why": "Recheck: 900 ÷ (5 × 8)." }
+        ],
+        "explanation": "960 ÷ 48 = 20. 900 ÷ 40 = 22.5. Output fell but productivity rose.",
+        "termIds": ["prod"]
+    },
+    {
+        "id": "x4-4-1",
+        "codeWord": 4,
+        "level": 4,
+        "question": "An airline finds that every 1-point rise in on-time arrivals comes with a 0.4-point rise in rebooking. What is it doing?",
+        "correct": "Linking an internal result to an external one",
+        "wrong": [
+            { "text": "Setting a minimum feature to be considered", "why": "That's an order qualifier." },
+            { "text": "Balancing scope, time and cost", "why": "That's the triple constraint." },
+            { "text": "Comparing itself with the best airline", "why": "That's benchmarking." }
+        ],
+        "explanation": "Modeling internal cause and external effect is interlinking.",
+        "termIds": ["interl"]
+    },
+    {
+        "id": "x5-4-1",
+        "codeWord": 5,
+        "level": 4,
+        "question": "A budget airline adds free gourmet meals, and its fares rise. Regular customers leave. What did it forget?",
+        "correct": "What made customers choose it: low cost",
+        "wrong": [
+            { "text": "What the minimum legal service was", "why": "Law isn't why they came." },
+            { "text": "How to make its service unique", "why": "Unique wasn't its strategy." },
+            { "text": "How to serve a narrow group", "why": "It served everyone on price." }
+        ],
+        "explanation": "Cost was the order winner. It spent that on something its buyers didn't value.",
+        "termIds": ["owin", "costl"]
+    },
+    {
+        "id": "x6-4-1",
+        "codeWord": 6,
+        "level": 4,
+        "question": "Every hotel in town now has free Wi-Fi. Ten years ago it won bookings. What has it become?",
+        "correct": "A minimum just to be considered",
+        "wrong": [
+            { "text": "A lasting edge over rivals", "why": "Everyone has it now, so it's no edge." },
+            { "text": "A core service" },
+            { "text": "A niche feature", "why": "Every hotel has it, so it's not a niche." }
+        ],
+        "explanation": "Order winners turn into order qualifiers over time.",
+        "termIds": ["oqual", "owin"]
+    },
+    {
+        "id": "x5-5-1",
+        "codeWord": 5,
+        "level": 5,
+        "question": "Firm A sells to everyone at the lowest price. Firm B sells left-handed tools only. Firm C charges triple for a design nobody else has. Which strategies are these?",
+        "correct": "Cost leadership, focus, differentiation",
+        "wrong": [
+            {
+                "text": "Focus, cost leadership, differentiation",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "Differentiation, focus, cost leadership",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "Cost leadership, differentiation, focus",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            }
+        ],
+        "explanation": "Lowest price, narrow segment, unique.",
+        "termIds": ["costl", "focus", "differ"]
+    },
+    {
+        "id": "x7-4-1",
+        "codeWord": 7,
+        "level": 4,
+        "question": "Sales, payroll and stock each live in separate software, and the numbers never agree. Which investment targets the root of this?",
+        "correct": "One shared system for the whole company",
+        "wrong": [
+            {
+                "text": "Tags that identify each pallet",
+                "why": "Tags identify goods but don't join departments."
+            },
+            { "text": "A virtual copy of the plant", "why": "A digital twin doesn't fix split records." },
+            { "text": "Bots that fill in forms", "why": "Bots would copy the bad numbers faster." }
+        ],
+        "explanation": "ERP joins functions on one set of data.",
+        "termIds": ["erp"]
+    },
+    {
+        "id": "x8-4-1",
+        "codeWord": 8,
+        "level": 4,
+        "question": "A turbine sends vibration readings, a model estimates it will fail in nine days, and engineers test a repair on its virtual copy. Name the three technologies in order.",
+        "correct": "IoT, predictive analytics, digital twin",
+        "wrong": [
+            {
+                "text": "Digital twin, IoT, predictive analytics",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "RFID, blockchain, digital twin",
+                "why": "Nothing is tagged or put in a shared ledger."
+            },
+            { "text": "IoT, ERP, blockchain", "why": "Nothing is about shared company records." }
+        ],
+        "explanation": "Sensors, estimate, virtual copy.",
+        "termIds": ["iot", "bigd", "dtwin"]
+    },
+    {
+        "id": "x7-5-1",
+        "codeWord": 7,
+        "level": 5,
+        "question": "Five firms that don't trust each other need one record of where each diamond has been, and nobody may quietly edit it. What fits?",
+        "correct": "Blockchain",
+        "wrong": [
+            { "text": "Customer relationship software", "why": "That tracks buyers, not diamonds." },
+            { "text": "A shared spreadsheet", "why": "Anyone could change a cell." },
+            { "text": "RFID alone", "why": "Tags identify but don't protect the record." }
+        ],
+        "explanation": "A shared ledger that resists tampering. RFID could feed it but wouldn't protect the record.",
+        "termIds": ["blockc", "rfid"]
+    },
+    {
+        "id": "x8-5-1",
+        "codeWord": 8,
+        "level": 5,
+        "question": "A clerk copies the same 12 fields between two screens 300 times a day. The rules never change. What is the cheapest sensible fix?",
+        "correct": "A software bot",
+        "wrong": [
+            { "text": "A physical robot", "why": "The work is on a screen, not physical." },
+            {
+                "text": "A machine-learning model",
+                "why": "The rules never change, so nothing needs learning."
+            },
+            { "text": "A digital twin" }
+        ],
+        "explanation": "Repetitive and rule-based is robotic process automation. No judgment or prediction is needed.",
+        "termIds": ["rpa"]
+    },
+    {
+        "id": "x10-5-1",
+        "codeWord": 10,
+        "level": 5,
+        "question": "An activity's estimates are 4 days if all goes well, 6 most likely and 14 if it goes badly. What duration does the usual three-estimate method use?",
+        "correct": "7 days",
+        "wrong": [
+            { "text": "8 days", "why": "That's the plain average." },
+            { "text": "6 days", "why": "That ignores the best and worst cases." },
+            { "text": "24 days", "why": "That forgets to divide." }
+        ],
+        "explanation": "(4 + 4 × 6 + 14) ÷ 6 = 42 ÷ 6 = 7.",
+        "termIds": ["pert"]
+    },
+    {
+        "id": "x10-5-2",
+        "codeWord": 10,
+        "level": 5,
+        "question": "Shortening task X costs $500 a day and task Y costs $200 a day. X has no slack and Y has 4 days. You must finish one day sooner. What do you do?",
+        "correct": "Pay $500 to shorten X",
+        "wrong": [
+            { "text": "Pay $200 to shorten Y", "why": "Y isn't critical, so the finish won't move." },
+            { "text": "Shorten both for $700", "why": "Shortening Y adds cost for nothing." },
+            { "text": "Nothing, since Y has slack", "why": "X has no slack, so waiting does nothing." }
+        ],
+        "explanation": "Only critical activities move the finish date. Cheaper doesn't help if it's off the path.",
+        "termIds": ["crash", "cpath"]
+    },
+    {
+        "id": "x9-4-1",
+        "codeWord": 9,
+        "level": 4,
+        "question": "A team misses a deadline because two people each thought the other owned the testing. Which tool would have prevented this?",
+        "correct": "A chart of who is responsible and accountable",
+        "wrong": [
+            { "text": "A bar chart of tasks against dates", "why": "That shows when, not who." },
+            { "text": "A list of three time estimates", "why": "That's PERT, about how long." },
+            { "text": "A diagram of possible causes", "why": "That's a fishbone, about why." }
+        ],
+        "explanation": "That's a RACI matrix.",
+        "termIds": ["raci"]
+    },
+    {
+        "id": "x9-5-1",
+        "codeWord": 9,
+        "level": 5,
+        "question": "\"Can it also do invoices?\" \"And maybe chat?\" Six small requests later, the project is two months late. What happened, and what would have controlled it?",
+        "correct": "Scope creep; a formal change process",
+        "wrong": [
+            { "text": "Crashing; more overtime", "why": "Nobody paid to go faster." },
+            { "text": "Slack; a shorter critical path", "why": "Slack isn't what grew." },
+            { "text": "Scope creep; a longer task list", "why": "Right problem, but a longer list feeds it." }
+        ],
+        "explanation": "Uncontrolled growth in scope needs approval that adjusts time and cost.",
+        "termIds": ["scopec", "iron"]
+    },
+    {
+        "id": "x11-4-1",
+        "codeWord": 11,
+        "level": 4,
+        "question": "A carmaker has two seat suppliers in different countries and feels safe. A flood stops both, because each buys foam from the same town. What should it have done?",
+        "correct": "Traced its suppliers' suppliers",
+        "wrong": [
+            { "text": "Added a third seat supplier", "why": "It might buy from the same town too." },
+            { "text": "Ordered seats in larger lots", "why": "Bigger lots only delay the shortage." },
+            { "text": "Moved its own assembly plant", "why": "The assembly plant wasn't the weak point." }
+        ],
+        "explanation": "Supply chain mapping reveals hidden shared risk in the second tier.",
+        "termIds": ["scmap", "multis"]
+    },
+    {
+        "id": "x11-5-1",
+        "codeWord": 11,
+        "level": 5,
+        "question": "After a pandemic, Firm 1 moves production from Asia to Mexico, and Firm 2 moves it back inside its home country, the U.S. What are these called?",
+        "correct": "Nearshoring, then reshoring",
+        "wrong": [
+            {
+                "text": "Reshoring, then nearshoring",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            { "text": "Offshoring, then outsourcing", "why": "Both moves come closer, not farther." },
+            {
+                "text": "Outsourcing, then backward integration",
+                "why": "Nobody hired out work or bought a supplier."
+            }
+        ],
+        "explanation": "Close by versus home.",
+        "termIds": ["nears", "resh"]
+    },
+    {
+        "id": "x11-4-2",
+        "codeWord": 11,
+        "level": 4,
+        "question": "Which step must happen before a disaster to be of any use during one?",
+        "correct": "Agreeing how critical work will continue",
+        "wrong": [
+            { "text": "Counting the damaged stock", "why": "That happens after." },
+            { "text": "Shifting orders to working plants", "why": "That happens during." },
+            { "text": "Announcing the reopening date", "why": "That happens near the end." }
+        ],
+        "explanation": "That's a business continuity plan.",
+        "termIds": ["bcp"]
+    },
+    {
+        "id": "i7-3-1",
+        "codeWord": 7,
+        "level": 3,
+        "question": "In one company, a sale at the counter automatically lowers stock, updates the accounts and tells purchasing to reorder. What kind of system makes this possible?",
+        "correct": "Enterprise resource planning",
+        "wrong": [
+            { "text": "Transportation management system", "why": "That plans trucks and carriers." },
+            { "text": "Computer-aided design", "why": "That's for drawing products." },
+            { "text": "Customer relationship management", "why": "That tracks dealings with buyers only." }
+        ],
+        "explanation": "ERP is one shared system for the whole company, so one entry updates everyone.",
+        "termIds": ["erp"]
+    },
+    {
+        "id": "i7-3-2",
+        "codeWord": 7,
+        "level": 3,
+        "question": "A picker's screen says \"Aisle 7, bin 12, take 3.\" Which system is talking to her?",
+        "correct": "WMS",
+        "wrong": [
+            { "text": "TMS", "why": "TMS handles transport between buildings." },
+            { "text": "MES", "why": "MES runs the factory floor." },
+            { "text": "CRM", "why": "CRM tracks customers." }
+        ],
+        "explanation": "A warehouse management system runs work inside the building.",
+        "termIds": ["wms"]
+    },
+    {
+        "id": "i7-3-3",
+        "codeWord": 7,
+        "level": 3,
+        "question": "Which software compares carriers, books a truck and tracks it on the road?",
+        "correct": "TMS",
+        "wrong": [
+            { "text": "WMS", "why": "WMS works inside the warehouse." },
+            { "text": "PLM", "why": "PLM stores product design data." },
+            { "text": "MRP", "why": "MRP works out which parts to order." }
+        ],
+        "explanation": "TMS is about freight between places.",
+        "termIds": ["tms"]
+    },
+    {
+        "id": "i7-4-1",
+        "codeWord": 7,
+        "level": 4,
+        "question": "A plant manager wants to know, right now, how many units line 2 has finished. The ERP only updates overnight. What is she missing?",
+        "correct": "A manufacturing execution system",
+        "wrong": [
+            {
+                "text": "A bigger ERP server",
+                "why": "Speed isn't the gap. ERP isn't built to watch machines."
+            },
+            { "text": "A transportation system", "why": "That tracks trucks." },
+            { "text": "A monthly planning meeting", "why": "Monthly is far too slow." }
+        ],
+        "explanation": "MES watches the shop floor live. ERP sees the whole business.",
+        "termIds": ["mes", "erp"]
+    },
+    {
+        "id": "i7-4-2",
+        "codeWord": 7,
+        "level": 4,
+        "question": "A store's computer sends an order into a supplier's computer. Nobody types or emails anything. Which technology is this?",
+        "correct": "EDI",
+        "wrong": [
+            { "text": "RFID", "why": "RFID reads tags on goods." },
+            { "text": "OEE", "why": "OEE is a machine score." },
+            { "text": "SOP", "why": "An SOP is a written procedure." }
+        ],
+        "explanation": "Electronic data interchange passes standard documents between companies.",
+        "termIds": ["edi"]
+    },
+    {
+        "id": "i2-4-1",
+        "codeWord": 2,
+        "level": 4,
+        "question": "A new hire hears \"receive, put away, pick, pack, ship.\" What is being described?",
+        "correct": "The flow of goods through a warehouse",
+        "wrong": [
+            {
+                "text": "The steps of quality function deployment",
+                "why": "That turns customer wants into design."
+            },
+            {
+                "text": "The five functions of SCOR",
+                "why": "Those are plan, source, make, deliver and return."
+            },
+            { "text": "The stages of a project", "why": "Projects have start, plan and finish stages." }
+        ],
+        "explanation": "Goods come in, get stored, get collected, get boxed and leave.",
+        "termIds": ["receiv", "putaw", "picking"]
+    },
+    {
+        "id": "i10-4-1",
+        "codeWord": 10,
+        "level": 4,
+        "question": "A manager needs to see all the tasks as bars on a calendar. Another needs to know who is accountable for each one. Which tools fit?",
+        "correct": "Gantt chart, then RACI matrix",
+        "wrong": [
+            { "text": "RACI matrix, then Gantt chart", "why": "Backward." },
+            {
+                "text": "PERT, then fishbone diagram",
+                "why": "PERT estimates time, and a fishbone finds causes."
+            },
+            { "text": "Critical path, then Pareto chart", "why": "A Pareto chart ranks problems." }
+        ],
+        "explanation": "Bars on a calendar = Gantt. Who does what = RACI.",
+        "termIds": ["gantt", "raci"]
+    }
+]

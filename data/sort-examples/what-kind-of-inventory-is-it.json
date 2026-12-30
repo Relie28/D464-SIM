@@ -1,0 +1,60 @@
+{
+    "id": "inv",
+    "name": "What kind of inventory is it?",
+    "codeWord": 34,
+    "question": "Which type of inventory is this?",
+    "categories": [
+        { "id": "rawm", "name": "Raw materials" },
+        { "id": "wip", "name": "Work-in-process" },
+        { "id": "fgi", "name": "Finished goods" },
+        { "id": "mro", "name": "MRO supplies" }
+    ],
+    "examples": [
+        {
+            "text": "Rolls of fabric waiting to be cut",
+            "category": "rawm",
+            "why": "Bought but not used yet."
+        },
+        { "text": "Logs at a paper mill", "category": "rawm", "why": "Unused input." },
+        {
+            "text": "Flour in a bakery's storeroom",
+            "category": "rawm",
+            "why": "No work has been done on it yet."
+        },
+        { "text": "Steel coils at a car plant", "category": "rawm", "why": "Waiting to enter the process." },
+        { "text": "Shirts with no buttons yet", "category": "wip", "why": "Started but not finished." },
+        { "text": "Dough rising overnight", "category": "wip", "why": "Between two steps." },
+        {
+            "text": "Car bodies waiting for paint",
+            "category": "wip",
+            "why": "Partly built, sitting between stations."
+        },
+        {
+            "text": "A half-assembled bookcase line",
+            "category": "wip",
+            "why": "Work has begun and isn't complete."
+        },
+        {
+            "text": "Boxed phones ready to ship",
+            "category": "fgi",
+            "why": "Complete and waiting for a buyer."
+        },
+        { "text": "Bread on the bakery shelf", "category": "fgi", "why": "Ready to sell." },
+        {
+            "text": "New cars parked at the factory gate",
+            "category": "fgi",
+            "why": "Finished, not yet sold."
+        },
+        {
+            "text": "Machine oil",
+            "category": "mro",
+            "why": "Keeps equipment running and never goes in the product."
+        },
+        { "text": "Spare conveyor belts", "category": "mro", "why": "For repairs." },
+        {
+            "text": "Gloves and cleaning rags",
+            "category": "mro",
+            "why": "Used up in operating, not part of the product."
+        }
+    ]
+}

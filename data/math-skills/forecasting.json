@@ -1,0 +1,86 @@
+[
+    {
+        "id": "sma",
+        "name": "Simple moving average",
+        "group": "Forecasting",
+        "codeWord": 23,
+        "countsForCodeWord": true,
+        "meaning": "The plain average of the last few periods, used as the next guess.",
+        "whenToUse": "“three-month moving average,” “last n periods”",
+        "formula": "Forecast = Sum of last n periods ÷ n",
+        "steps": ["Take only the newest n periods.", "Add them.", "Divide by n."],
+        "example": {
+            "question": "Sales were 90, 100 and 110. Three-month average?",
+            "steps": ["90 + 100 + 110 = 300", "300 ÷ 3"],
+            "answer": "100"
+        },
+        "commonMistake": "Including an older month that isn’t in the window."
+    },
+    {
+        "id": "wma",
+        "name": "Weighted moving average",
+        "group": "Forecasting",
+        "codeWord": 23,
+        "meaning": "An average where newer periods count more.",
+        "whenToUse": "“weights,” “0.5, 0.3, 0.2”",
+        "formula": "Forecast = Σ (weight × demand)",
+        "steps": ["Match each weight to its period.", "Multiply each pair.", "Add the results."],
+        "example": {
+            "question": "Weights 0.5, 0.3, 0.2 for newest to oldest: 120, 100, 90.",
+            "steps": ["0.5 × 120 = 60", "0.3 × 100 = 30", "0.2 × 90 = 18", "60 + 30 + 18"],
+            "answer": "108"
+        },
+        "commonMistake": "Putting the biggest weight on the oldest month."
+    },
+    {
+        "id": "ses",
+        "name": "Simple exponential smoothing",
+        "group": "Forecasting",
+        "codeWord": 24,
+        "countsForCodeWord": true,
+        "meaning": "You take your last guess and nudge it toward what really happened. The smoothing constant (alpha, α) is the size of the nudge: 0.2 means move 20% of the way.",
+        "whenToUse": "“smoothing constant,” “alpha,” “α = 0.2”",
+        "formula": "New forecast = α × Actual + (1 − α) × Old forecast",
+        "steps": [
+            "Multiply α by the actual demand.",
+            "Multiply (1 − α) by the old forecast.",
+            "Add the two.",
+            "Check: the answer must land between the old forecast and the actual."
+        ],
+        "example": {
+            "question": "Old forecast 100, actual 120, α = 0.2.",
+            "steps": ["0.2 × 120 = 24", "0.8 × 100 = 80", "24 + 80"],
+            "answer": "104"
+        },
+        "commonMistake": "Swapping the weights. Alpha always goes with the actual."
+    },
+    {
+        "id": "mad",
+        "name": "Mean absolute deviation (MAD)",
+        "group": "Forecasting",
+        "codeWord": 24,
+        "meaning": "How far off your forecasts are, on average, ignoring too high or too low.",
+        "whenToUse": "“MAD,” “average forecast error,” “absolute”",
+        "formula": "MAD = Σ |Actual − Forecast| ÷ n",
+        "steps": ["Find each error: actual − forecast.", "Drop the minus signs.", "Average them."],
+        "example": {
+            "question": "Errors were −5, +3 and −4.",
+            "steps": ["Drop the signs: 5, 3, 4", "5 + 3 + 4 = 12", "12 ÷ 3"],
+            "answer": "4"
+        },
+        "commonMistake": "Leaving the minus signs in, so the errors cancel out."
+    },
+    {
+        "id": "reg",
+        "name": "Regression forecast",
+        "group": "Forecasting",
+        "codeWord": 25,
+        "countsForCodeWord": true,
+        "meaning": "A straight line that turns one number into a prediction of another.",
+        "whenToUse": "“Y = a + bX,” “slope,” “intercept”",
+        "formula": "Y = a + bX",
+        "steps": ["Find the intercept a (the starting value).", "Multiply the slope b by X.", "Add them."],
+        "example": { "question": "Y = 40 + 6X, X = 5.", "steps": ["6 × 5 = 30", "40 + 30"], "answer": "70" },
+        "commonMistake": "Adding a and b before multiplying."
+    }
+]

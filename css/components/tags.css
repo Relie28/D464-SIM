@@ -1,0 +1,41 @@
+/* Small colored labels. */
+
+.tag {
+    font-size: 13px;
+    font-style: normal;
+    padding: 2px 9px;
+    border-radius: 4px;
+    white-space: nowrap;
+    background: var(--surface-raised);
+    color: var(--text-muted);
+}
+
+.tag.solid {
+    color: var(--good);
+    background: #00c97a1c;
+}
+
+.tag.fixed {
+    color: var(--accent);
+    background: #00e5ff1c;
+}
+
+.tag.lost {
+    color: var(--warning);
+    background: #ffd6001c;
+}
+
+.tag.missing {
+    color: var(--bad);
+    background: #ff5c741c;
+}
+
+.tag.on-pre-assessment {
+    color: #f9a8d4;
+    background: #f472b61c;
+}
+
+.tag.acronym {
+    color: var(--accent);
+    background: #00e5ff1c;
+}

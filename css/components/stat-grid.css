@@ -1,0 +1,20 @@
+/* Rows of big numbers. */
+
+.stat-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 10px;
+    margin: 18px 0;
+}
+
+.stat-grid > div {
+    background: var(--surface);
+    border-radius: 8px;
+    padding: 14px 16px;
+}
+
+.stat-grid b {
+    font:
+        900 40px/1 'Barlow Condensed',
+        sans-serif;
+}

@@ -1,0 +1,85 @@
+{
+    "id": "waste",
+    "name": "Which waste is it?",
+    "codeWord": 70,
+    "question": "Which lean waste is this?",
+    "categories": [
+        { "id": "wmot", "name": "Motion" },
+        { "id": "wtrans", "name": "Transportation" },
+        { "id": "wwait", "name": "Waiting" },
+        { "id": "winv", "name": "Inventory" },
+        { "id": "wproc", "name": "Overprocessing" },
+        { "id": "wover", "name": "Overproduction" },
+        { "id": "wdef", "name": "Defects" }
+    ],
+    "examples": [
+        {
+            "text": "A worker bends down 200 times a day for parts",
+            "category": "wmot",
+            "why": "A person is moving more than needed."
+        },
+        {
+            "text": "Searching three drawers for a tape measure",
+            "category": "wmot",
+            "why": "People searching and reaching."
+        },
+        {
+            "text": "A nurse walking to a distant supply room",
+            "category": "wmot",
+            "why": "The person travels, not the material."
+        },
+        {
+            "text": "Pallets moved to a far building and back again",
+            "category": "wtrans",
+            "why": "Material travels without gaining value."
+        },
+        {
+            "text": "Parts shipped between two plants just to be labeled",
+            "category": "wtrans",
+            "why": "Moving the item, not the person."
+        },
+        { "text": "A crew standing by while a machine warms up", "category": "wwait", "why": "Idle people." },
+        {
+            "text": "A report waiting two days for a signature",
+            "category": "wwait",
+            "why": "Work sits idle between steps."
+        },
+        {
+            "text": "A year's supply of boxes filling half the building",
+            "category": "winv",
+            "why": "More stock than needed now."
+        },
+        {
+            "text": "Shelves of parts for a model you stopped making",
+            "category": "winv",
+            "why": "Money tied up in unneeded stock."
+        },
+        {
+            "text": "Polishing the inside of a pipe nobody will see",
+            "category": "wproc",
+            "why": "Extra work the customer won't pay for."
+        },
+        {
+            "text": "Entering the same address into three systems",
+            "category": "wproc",
+            "why": "More processing than needed."
+        },
+        {
+            "text": "Five approvals for a $20 purchase",
+            "category": "wproc",
+            "why": "Extra steps that add no value."
+        },
+        {
+            "text": "Printing 5,000 flyers when 2,000 are needed",
+            "category": "wover",
+            "why": "Making more than demand."
+        },
+        {
+            "text": "Finishing next month's order this week",
+            "category": "wover",
+            "why": "Too soon is also overproduction."
+        },
+        { "text": "Repainting scratched doors", "category": "wdef", "why": "Rework." },
+        { "text": "Reshipping an order that was packed wrong", "category": "wdef", "why": "Fixing an error." }
+    ]
+}

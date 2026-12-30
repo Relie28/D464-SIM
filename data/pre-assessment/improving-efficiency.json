@@ -1,0 +1,126 @@
+[
+    {
+        "number": 66,
+        "question": "In which scenario would multisourcing be profitable for a business?",
+        "options": [
+            {
+                "text": "Procuring a component that requires a higher capital investment for manufacturing",
+                "whyWrong": "Big investment favors one committed partner."
+            },
+            {
+                "text": "Procuring a component that involves greater supplier knowledge",
+                "whyWrong": "Special knowledge favors one expert partner."
+            },
+            {
+                "text": "Procuring a component that is technologically intense that involves intellectual property",
+                "whyWrong": "Intellectual property should be shared with as few as possible."
+            },
+            { "text": "Procuring a component that requires flexibility with a high supply risk" }
+        ],
+        "correctIndex": 3,
+        "attempt1": 0,
+        "attempt2": 2
+    },
+    {
+        "number": 67,
+        "question": "A leading gear manufacturer had 51 manufacturing defects throughout the course of the year and achieved a Six Sigma quality performance rating. How many gears were manufactured during the year to qualify for Six Sigma performance?",
+        "options": [
+            {
+                "text": "1 million gears",
+                "whyWrong": "At 3.4 per million, 1 million gears allows only 3.4 defects."
+            },
+            { "text": "10 million gears", "whyWrong": "10 million gears allows only 34 defects." },
+            { "text": "15 million gears" },
+            { "text": "100 million gears", "whyWrong": "100 million gears would allow 340 defects." }
+        ],
+        "correctIndex": 2,
+        "attempt1": 0,
+        "attempt2": 1
+    },
+    {
+        "number": 68,
+        "question": "What is the length allowed for a shaft rod with a specification limit of 30 + 2 centimeters to adhere to quality standards?",
+        "options": [
+            { "text": "28 to 30 centimeters", "whyWrong": "That goes below 30. Only a plus is shown." },
+            { "text": "28 to 32 centimeters", "whyWrong": "That would be right for ± 2." },
+            { "text": "30 to 32 centimeters" },
+            { "text": "More than 32 centimeters", "whyWrong": "That's past the upper limit." }
+        ],
+        "correctIndex": 2,
+        "attempt1": 2,
+        "attempt2": 0
+    },
+    {
+        "number": 69,
+        "question": "How would a consumer electronics company monitoring its factory processes to improve product quality use an x-bar chart to determine whether its improvements were successful?",
+        "options": [
+            {
+                "text": "Observations are moving toward the upper control limit (UCL).",
+                "whyWrong": "Near a limit means it's close to going out of control."
+            },
+            {
+                "text": "Observations are moving toward the lower control limit (LCL).",
+                "whyWrong": "Near either limit is a warning, the lower one too."
+            },
+            { "text": "Observations are moving toward the mean and are stable." },
+            {
+                "text": "Observations are moving away from the mean exponentially.",
+                "whyWrong": "Away from the mean means it's getting worse."
+            }
+        ],
+        "correctIndex": 2,
+        "attempt1": 1,
+        "attempt2": 2
+    },
+    {
+        "number": 70,
+        "question": "In a garment factory, buttons are stored in an area that is inconvenient for employees to access, leading to increased takt time—the production rate for one good or service. Which waste should the factory eliminate to reduce the takt time and improve efficiency?",
+        "options": [
+            { "text": "Wait time", "whyWrong": "Nobody is standing idle. They're reaching." },
+            { "text": "Inventory", "whyWrong": "There's no excess stock here." },
+            { "text": "Motion" },
+            { "text": "Processing", "whyWrong": "No extra work is being done on the product." }
+        ],
+        "correctIndex": 2,
+        "attempt1": 2,
+        "attempt2": 0
+    },
+    {
+        "number": 71,
+        "question": "A production unit produces 5,000 units a day of a component that has a daily demand of 1,000 units with 4,000 units of inventory. Which production model can help improve the production unit’s inventory issue?",
+        "options": [
+            { "text": "Six Sigma", "whyWrong": "Six Sigma cuts defects. The parts aren't defective." },
+            { "text": "Pull system" },
+            { "text": "Push system", "whyWrong": "Push is what caused the pile." },
+            {
+                "text": "Economic order quantity",
+                "whyWrong": "EOQ sets how much to buy at a time. It doesn't stop overproduction."
+            }
+        ],
+        "correctIndex": 1,
+        "attempt1": 0,
+        "attempt2": 3
+    },
+    {
+        "number": 72,
+        "question": "What would be an example of disruptive innovation in the industry?",
+        "options": [
+            {
+                "text": "A company working on upgrading its current software products",
+                "whyWrong": "An upgrade is a small improvement."
+            },
+            {
+                "text": "A company launching a potato chip flavor that is already offered by a competitor",
+                "whyWrong": "That's copying a rival."
+            },
+            { "text": "A company working on a first-in-kind digital platform to predict supply-chain risks" },
+            {
+                "text": "A company planning to introduce a new variant of mountain bike",
+                "whyWrong": "A new variant is another version of an old product."
+            }
+        ],
+        "correctIndex": 2,
+        "attempt1": 3,
+        "attempt2": 3
+    }
+]

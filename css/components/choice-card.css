@@ -1,0 +1,32 @@
+/* Cards for math skills and sorting sets. */
+
+.choice-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.choice-card {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 14px 16px;
+}
+
+.choice-card:hover {
+    border-color: var(--accent);
+}
+
+.choice-card b {
+    font-weight: 500;
+}
+
+@media (max-width: 700px) {
+    .choice-grid {
+        grid-template-columns: 1fr;
+    }
+}

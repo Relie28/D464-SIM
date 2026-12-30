@@ -1,0 +1,120 @@
+[
+    {
+        "id": "ss",
+        "name": "Six Sigma: units and defects",
+        "group": "Quality",
+        "codeWord": 67,
+        "countsForCodeWord": true,
+        "meaning": "Six Sigma means no more than 3.4 defects per million chances.",
+        "whenToUse": "“Six Sigma,” a number of defects",
+        "formula": "Units (millions) = Defects ÷ 3.4",
+        "steps": [
+            "Memorize 3.4.",
+            "To find units, divide defects by 3.4. The answer is in millions.",
+            "To find defects allowed, multiply millions by 3.4."
+        ],
+        "example": {
+            "question": "51 defects at Six Sigma quality.",
+            "steps": ["51 ÷ 3.4 = 15"],
+            "answer": "15 million units"
+        },
+        "commonMistake": "Estimating. Divide it out."
+    },
+    {
+        "id": "dp",
+        "name": "DPMO",
+        "group": "Quality",
+        "codeWord": 67,
+        "meaning": "Mistakes scaled up to a million chances, so different processes can be compared.",
+        "whenToUse": "“per million opportunities”",
+        "formula": "DPMO = Defects ÷ (Units × Chances each) × 1,000,000",
+        "steps": [
+            "Multiply units by the chances for error in each.",
+            "Divide defects by that.",
+            "Multiply by 1,000,000."
+        ],
+        "example": {
+            "question": "20 errors, 1,000 forms, 10 boxes each.",
+            "steps": ["1,000 × 10 = 10,000 chances", "20 ÷ 10,000 = 0.002", "0.002 × 1,000,000"],
+            "answer": "2,000"
+        },
+        "commonMistake": "Forgetting that each unit has several chances to go wrong."
+    },
+    {
+        "id": "sp",
+        "name": "Specification limits",
+        "group": "Quality",
+        "codeWord": 68,
+        "countsForCodeWord": true,
+        "meaning": "The smallest and largest size the customer will accept.",
+        "whenToUse": "“30 + 2,” “± 2,” “allowed length”",
+        "formula": "Lower = Target − minus tolerance.  Upper = Target + plus tolerance",
+        "steps": [
+            "Read the sign first.",
+            "± means go both ways.",
+            "+ alone means go up only.",
+            "− alone means go down only."
+        ],
+        "example": {
+            "question": "30 + 2 cm, as WGU wrote it.",
+            "steps": ["Only a plus is shown", "30 up to 32"],
+            "answer": "30 to 32 cm"
+        },
+        "commonMistake": "Treating a plus as if it were ±."
+    },
+    {
+        "id": "cp",
+        "name": "Process capability (Cp)",
+        "group": "Quality",
+        "codeWord": 69,
+        "meaning": "Whether your process is precise enough for what the customer allows.",
+        "whenToUse": "“standard deviation,” “specification,” “capable”",
+        "formula": "Cp = (Upper spec − Lower spec) ÷ (6 × Standard deviation)",
+        "steps": [
+            "Upper limit minus lower limit gives the width.",
+            "Multiply the standard deviation by 6.",
+            "Divide. At least 1.0 is capable."
+        ],
+        "example": {
+            "question": "20 ± 3, standard deviation 1.",
+            "steps": ["Width: 23 − 17 = 6", "6 × 1 = 6", "6 ÷ 6"],
+            "answer": "1.0, just capable"
+        },
+        "commonMistake": "Using half the width."
+    },
+    {
+        "id": "rl",
+        "name": "System reliability",
+        "group": "Quality",
+        "codeWord": 15,
+        "meaning": "The chance that a whole system works, built from the chances of its parts.",
+        "whenToUse": "“in series,” “backup,” “probability of working”",
+        "formula": "Series: multiply.  Backup: 1 − (chance both fail)",
+        "steps": [
+            "If every part must work, multiply the chances.",
+            "If one is a backup, multiply the chances of failure and subtract from 1."
+        ],
+        "example": {
+            "question": "Two parts at 0.9 each.",
+            "steps": ["Both needed: 0.9 × 0.9 = 0.81", "One is a backup: 1 − 0.1 × 0.1 = 0.99"],
+            "answer": "0.81 or 0.99"
+        },
+        "commonMistake": "Averaging the chances."
+    },
+    {
+        "id": "mt",
+        "name": "Mean time between failures (MTBF)",
+        "group": "Quality",
+        "codeWord": 15,
+        "meaning": "On average, how long a machine runs before it breaks.",
+        "whenToUse": "“operating hours,” “number of breakdowns”",
+        "formula": "MTBF = Operating hours ÷ Number of failures",
+        "steps": ["Use hours actually running.", "Divide by the number of breakdowns."],
+        "example": {
+            "question": "1,000 hours, 4 breakdowns.",
+            "steps": ["1,000 ÷ 4"],
+            "answer": "250 hours"
+        },
+        "commonMistake": "Including the hours it was being repaired."
+    }
+]

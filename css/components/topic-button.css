@@ -1,0 +1,16 @@
+/* Rows that open a topic. */
+
+.topic-button {
+    display: block;
+    width: 100%;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.topic-button b {
+    font-weight: 500;
+}
+
+.topic-button:hover b {
+    color: var(--accent);
+}

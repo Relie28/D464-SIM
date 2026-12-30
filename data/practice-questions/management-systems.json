@@ -1,0 +1,1437 @@
+[
+    {
+        "id": "q12-3-1",
+        "codeWord": 12,
+        "level": 3,
+        "question": "A team bolts together one functioning tractor and drives it through mud for a week before ordering production tooling. What are they doing?",
+        "correct": "Trying out a first working copy",
+        "wrong": [
+            {
+                "text": "Checking whether farmers will buy it",
+                "why": "That's a market test. Nobody is selling yet."
+            },
+            { "text": "Sampling finished units off the line", "why": "No line is running yet." },
+            {
+                "text": "Measuring how many they can make a day",
+                "why": "One tractor says nothing about daily output."
+            }
+        ],
+        "explanation": "A working model under real conditions is a prototype test."
+    },
+    {
+        "id": "q12-4-1",
+        "codeWord": 12,
+        "level": 4,
+        "question": "A new blender runs perfectly, and the company has 500 finished units. It sells them in one city to see how many people buy. Which statement is right?",
+        "correct": "This tests the market, not the design",
+        "wrong": [
+            {
+                "text": "This tests a working model of the design",
+                "why": "The design is already finished and working."
+            },
+            { "text": "This tests the factory's volume", "why": "Volume isn't being measured." },
+            { "text": "This tests inspection accuracy", "why": "Nothing is being inspected." }
+        ],
+        "explanation": "Here the question is \"will they buy?\", so it's a market test. A prototype asks \"does it work?\""
+    },
+    {
+        "id": "q12-5-1",
+        "codeWord": 12,
+        "level": 5,
+        "question": "Which order makes sense for a new forklift?",
+        "correct": "Working model, then trial sales, then full production",
+        "wrong": [
+            {
+                "text": "Trial sales, then working model, then full production",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "Full production, then working model, then trial sales",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "Trial sales, then full production, then working model",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            }
+        ],
+        "explanation": "First prove it works, then prove it sells, then scale."
+    },
+    {
+        "id": "q13-3-1",
+        "codeWord": 13,
+        "level": 3,
+        "question": "A team building a new cooler already knows what buyers want. Now it wants to see where its cooler beats or trails the two best sellers. Which part of its planning matrix helps?",
+        "correct": "The side that scores it against rivals",
+        "wrong": [
+            { "text": "The list of buyer wants", "why": "That says what they want, not how rivals do." },
+            {
+                "text": "The triangle showing feature conflicts",
+                "why": "That shows features that fight each other."
+            },
+            { "text": "The center grid of strong and weak links", "why": "That links wants to features." }
+        ],
+        "explanation": "Comparing with rivals is competitive evaluation."
+    },
+    {
+        "id": "q13-4-1",
+        "codeWord": 13,
+        "level": 4,
+        "question": "Two teams have the same list of customer wants. One of them also discovered a want that no rival serves well. Which part of the house of quality most likely showed that?",
+        "correct": "Competitive evaluation",
+        "wrong": [
+            { "text": "Voice of the customer" },
+            { "text": "Technical features" },
+            { "text": "The roof" }
+        ],
+        "explanation": "The wants were identical. The gap versus rivals is what's new."
+    },
+    {
+        "id": "q13-5-1",
+        "codeWord": 13,
+        "level": 5,
+        "question": "Buyers rate \"stays cold\" as most important. Your cooler scores 3, Rival A scores 5 and Rival B scores 2. Which reading is correct, and where does it come from?",
+        "correct": "You trail A on what matters most; competitive evaluation",
+        "wrong": [
+            { "text": "You lead both rivals; relationship matrix", "why": "A scores 5 and you score 3." },
+            {
+                "text": "Buyers don't care about cold; voice of the customer",
+                "why": "They rated it the most important."
+            },
+            {
+                "text": "Cold conflicts with weight; the roof",
+                "why": "The scores compare rivals, not features."
+            }
+        ],
+        "explanation": "Side-by-side scores live in the competitive evaluation."
+    },
+    {
+        "id": "q14-3-1",
+        "codeWord": 14,
+        "level": 3,
+        "question": "Before release, engineers reshape a casing so that the plant can make it quickly with almost no rejects. Which idea guides them?",
+        "correct": "Make it easy to produce well",
+        "wrong": [
+            { "text": "Make it easy to recycle", "why": "That's design for environment." },
+            { "text": "Make it easy to ship", "why": "That's design for logistics." },
+            { "text": "Make it easy to upgrade", "why": "Nothing mentions upgrades." }
+        ],
+        "explanation": "Efficient production at high quality is design for manufacturability."
+    },
+    {
+        "id": "q14-4-1",
+        "codeWord": 14,
+        "level": 4,
+        "question": "Reducing 24 screws to 6 snap joints saves assembly time. Changing the material so parts also mold cleanly the first time goes further. Which broader idea covers both?",
+        "correct": "Design for manufacturability",
+        "wrong": [
+            { "text": "Design for assembly" },
+            { "text": "Design for environment" },
+            { "text": "Design for logistics" }
+        ],
+        "explanation": "Assembly covers only putting it together. Producing it efficiently and well is the wider idea."
+    },
+    {
+        "id": "q14-5-1",
+        "codeWord": 14,
+        "level": 5,
+        "question": "A phone is beautiful and tough, but the plant scraps one in five because the curve is hard to form. Which approach was skipped, and what should change?",
+        "correct": "Design for manufacturability; ease the curve",
+        "wrong": [
+            {
+                "text": "Design for reliability; add a backup part",
+                "why": "It's already tough. The plant is struggling."
+            },
+            {
+                "text": "Design for environment; use recycled glass",
+                "why": "Recycled glass wouldn't fix the scrap."
+            },
+            { "text": "Design for logistics; shrink the box", "why": "Shipping isn't the problem." }
+        ],
+        "explanation": "The product works for the user but not for the plant."
+    },
+    {
+        "id": "q15-3-1",
+        "codeWord": 15,
+        "level": 3,
+        "question": "A pump maker says, \"There is a 97% chance this runs 2,000 hours in normal use without failing.\" What is it describing?",
+        "correct": "Reliability",
+        "wrong": [{ "text": "Durability" }, { "text": "Serviceability" }, { "text": "Conformance" }],
+        "explanation": "Chance + time + normal conditions = reliability."
+    },
+    {
+        "id": "q15-4-1",
+        "codeWord": 15,
+        "level": 4,
+        "question": "Truck A lasts 20 years but breaks down every month. Truck B lasts 8 years and almost never breaks down. Which statement is right?",
+        "correct": "B is more reliable; A is more durable",
+        "wrong": [
+            { "text": "A is more reliable; B is more durable", "why": "Backward: A breaks every month." },
+            { "text": "A is better on both", "why": "A breaks down constantly." },
+            { "text": "B is better on both", "why": "B lasts only 8 years." }
+        ],
+        "explanation": "Lifespan is durability. Running without failure is reliability."
+    },
+    {
+        "id": "q15-5-1",
+        "codeWord": 15,
+        "level": 5,
+        "question": "A machine has two parts in a row, and both must work. Each has a 0.9 chance of working for the shift. What is the chance the machine works, and what is this called?",
+        "correct": "0.81; reliability",
+        "wrong": [
+            { "text": "0.90; durability", "why": "0.90 is one part alone." },
+            { "text": "1.80; reliability", "why": "A probability can't be above 1." },
+            {
+                "text": "0.81; serviceability",
+                "why": "Right number, wrong name. Serviceability is ease of repair."
+            }
+        ],
+        "explanation": "In series, multiply: 0.9 × 0.9 = 0.81."
+    },
+    {
+        "id": "q15-4-2",
+        "codeWord": 15,
+        "level": 4,
+        "question": "A buyer asks, \"What are the odds it quits on me this winter?\" Which quality is she asking about?",
+        "correct": "Reliability",
+        "wrong": [{ "text": "Durability" }, { "text": "Functionality" }, { "text": "Serviceability" }],
+        "explanation": "Odds + a stated period. She isn't asking how many years it lasts."
+    },
+    {
+        "id": "q15-3-2",
+        "codeWord": 15,
+        "level": 3,
+        "question": "\"When it breaks, a new part takes four minutes to fit.\" Which quality is this, and which is it NOT?",
+        "correct": "Serviceability, not reliability",
+        "wrong": [
+            {
+                "text": "Reliability, not serviceability",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            { "text": "Durability, not reliability", "why": "Nothing says how long it lasts." },
+            { "text": "Reliability, not durability", "why": "It's about fixing, not lifespan or odds." }
+        ],
+        "explanation": "It describes ease of repair, not the chance of breaking."
+    },
+    {
+        "id": "q16-3-1",
+        "codeWord": 16,
+        "level": 3,
+        "question": "A team is about to begin translating needs into a new stroller. What should be on the table first?",
+        "correct": "What parents say they want",
+        "wrong": [
+            { "text": "The engineering drawings", "why": "Drawings come after you know the needs." },
+            {
+                "text": "The finished planning matrix",
+                "why": "The matrix can't be finished before it starts."
+            },
+            {
+                "text": "The failure rate of the machines",
+                "why": "Machine failures aren't what parents want."
+            }
+        ],
+        "explanation": "Start by listening. Specs come later."
+    },
+    {
+        "id": "q16-4-1",
+        "codeWord": 16,
+        "level": 4,
+        "question": "An engineer opens the first meeting with, \"The frame must hold 40 kilograms at 3 millimeters thick.\" What came too early?",
+        "correct": "The technical answer, before the buyer's need",
+        "wrong": [
+            {
+                "text": "The buyer's need, before the technical answer",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            { "text": "The comparison with rivals", "why": "Rivals weren't mentioned." },
+            { "text": "The production schedule", "why": "No schedule was mentioned." }
+        ],
+        "explanation": "Technical specs are the output. The voice of the customer is the input."
+    },
+    {
+        "id": "q16-5-1",
+        "codeWord": 16,
+        "level": 5,
+        "question": "\"I can fold it with one hand\" and \"hinge force under 5 newtons\" both appear in a planning matrix. Which is which?",
+        "correct": "Customer's voice, then technical feature",
+        "wrong": [
+            {
+                "text": "Technical feature, then customer's voice",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            { "text": "Both are the customer's voice", "why": "Newtons aren't how customers talk." },
+            {
+                "text": "Both are technical features",
+                "why": "\"With one hand\" isn't an engineering measure."
+            }
+        ],
+        "explanation": "Plain words are the want. Measurable units are the how."
+    },
+    {
+        "id": "q17-3-1",
+        "codeWord": 17,
+        "level": 3,
+        "question": "A paint company ships only white base to its stores, and the color is mixed when the shopper picks one. What is the company doing?",
+        "correct": "Delaying the final step until demand is known",
+        "wrong": [
+            { "text": "Buying the stores that sell its paint", "why": "It didn't buy any stores." },
+            {
+                "text": "Making each can only after a phone order",
+                "why": "The white base is made in advance."
+            },
+            {
+                "text": "Sending finished colors out to a forecast",
+                "why": "Colors are mixed after the shopper picks."
+            }
+        ],
+        "explanation": "The last step is postponed until it's close to the customer."
+    },
+    {
+        "id": "q17-4-1",
+        "codeWord": 17,
+        "level": 4,
+        "question": "A sweater company knits everything undyed, sends it overseas, and dyes it once each region's favorite color is clear. It owns no stores and bought no one. A colleague calls this forward integration. Why is she wrong?",
+        "correct": "No new stage was acquired; only timing changed",
+        "wrong": [
+            {
+                "text": "Dyeing is a service, not a stage",
+                "why": "It doesn't matter whether dyeing is a service."
+            },
+            { "text": "Forward integration only applies to food", "why": "It applies to any industry." },
+            { "text": "The sweaters were made to order", "why": "They were knitted before anyone ordered." }
+        ],
+        "explanation": "Integration is about ownership. Postponement is about when."
+    },
+    {
+        "id": "q17-5-1",
+        "codeWord": 17,
+        "level": 5,
+        "question": "A juice firm sells in nine countries with nine labels. Label demand is hard to predict, but total demand is steady. Which move cuts leftover stock most?",
+        "correct": "Ship unlabeled bottles and label in each region",
+        "wrong": [
+            {
+                "text": "Label everything at the plant to a forecast",
+                "why": "That locks in nine separate guesses."
+            },
+            { "text": "Buy a grocery chain in each country", "why": "Owning stores doesn't predict labels." },
+            { "text": "Buy the orchard that supplies the fruit", "why": "Fruit supply isn't the problem." }
+        ],
+        "explanation": "The total is predictable and the variety isn't, so delay the variety."
+    },
+    {
+        "id": "q17-4-2",
+        "codeWord": 17,
+        "level": 4,
+        "question": "What is the main advantage of waiting to configure a product until it's near the buyer?",
+        "correct": "Fewer wrong guesses about variety",
+        "wrong": [
+            { "text": "Ownership of the retail stage", "why": "Nothing is bought, so no ownership changes." },
+            { "text": "No need for any raw materials", "why": "Materials are still needed." },
+            {
+                "text": "Longer production runs of each version",
+                "why": "Runs of each version aren't the goal. Runs of the base are."
+            }
+        ],
+        "explanation": "You hold generic stock, then commit once you know."
+    },
+    {
+        "id": "q17-3-2",
+        "codeWord": 17,
+        "level": 3,
+        "question": "Which one is NOT an example of postponement?",
+        "correct": "A maker buys the trucking firm that delivers its goods",
+        "wrong": [
+            {
+                "text": "A printer driver is packed by region at the last warehouse",
+                "why": "This is postponement: packed late, near the buyer."
+            },
+            {
+                "text": "T-shirts are printed after the team wins",
+                "why": "This is postponement: finished once demand is known."
+            },
+            {
+                "text": "Bulk coffee is bagged near the store",
+                "why": "This is postponement: packed near the buyer."
+            }
+        ],
+        "explanation": "Buying the next stage is forward integration."
+    },
+    {
+        "id": "q19-3-1",
+        "codeWord": 19,
+        "level": 3,
+        "question": "A tailor cuts cloth only after measuring the client. What does he not need to keep?",
+        "correct": "Finished suits",
+        "wrong": [
+            { "text": "Cloth", "why": "He still needs cloth ready to cut." },
+            { "text": "Thread", "why": "He still needs thread." },
+            { "text": "Skilled labor", "why": "He still needs skill." }
+        ],
+        "explanation": "In make-to-order, nothing finished waits on a shelf."
+    },
+    {
+        "id": "q19-4-1",
+        "codeWord": 19,
+        "level": 4,
+        "question": "A hearing-aid lab molds each shell from a scan of the patient's ear. A sandwich shop combines ready fillings as you point. Which pairing is right?",
+        "correct": "Make-to-order, then assemble-to-order",
+        "wrong": [
+            {
+                "text": "Assemble-to-order, then make-to-order",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            { "text": "Make-to-stock, then make-to-order", "why": "Neither one waits finished on a shelf." },
+            {
+                "text": "Make-to-order, then make-to-stock",
+                "why": "The sandwich is put together after you ask."
+            }
+        ],
+        "explanation": "The shell itself is made for one person. The sandwich is assembled from ready parts."
+    },
+    {
+        "id": "q19-5-1",
+        "codeWord": 19,
+        "level": 5,
+        "question": "A dental lab makes crowns for individual patients and wants to cut its 10-day wait. Which idea fits its strategy?",
+        "correct": "Keep more blank material and speed up shaping",
+        "wrong": [
+            {
+                "text": "Build a stock of finished crowns to a forecast",
+                "why": "You can't guess the shape of an unknown mouth."
+            },
+            { "text": "Hold popular crowns at each dentist's office", "why": "No crown fits everyone." },
+            {
+                "text": "Stop taking orders until crowns are ready",
+                "why": "Work can't start before the order."
+            }
+        ],
+        "explanation": "You can't stock a finished crown for an unknown mouth. Shorten the work after the order."
+    },
+    {
+        "id": "q20-3-1",
+        "codeWord": 20,
+        "level": 3,
+        "question": "One bakery fills its shelves at dawn. Another bakes only what customers ordered online. What does the first have at 8 a.m. that the second doesn't?",
+        "correct": "Products waiting for a buyer",
+        "wrong": [
+            { "text": "Flour and sugar", "why": "Both need ingredients." },
+            { "text": "People to bake", "why": "Both need bakers." },
+            { "text": "A working oven", "why": "Both need ovens." }
+        ],
+        "explanation": "Both need inputs, workers and equipment. Only one holds finished goods."
+    },
+    {
+        "id": "q20-4-1",
+        "codeWord": 20,
+        "level": 4,
+        "question": "Two firms make the same desk with the same wood, staff and machines. One needs a large warehouse for completed desks and the other doesn't. What explains it?",
+        "correct": "One builds before orders, one builds after",
+        "wrong": [
+            { "text": "One buys more wood than the other", "why": "They use the same wood." },
+            { "text": "One doesn't manufacture at all", "why": "Both of them make desks." },
+            { "text": "One plans its workforce and the other doesn't", "why": "Both of them plan staff." }
+        ],
+        "explanation": "Everything else is shared, so the difference is finished stock."
+    },
+    {
+        "id": "q20-5-1",
+        "codeWord": 20,
+        "level": 5,
+        "question": "Demand is steady, buyers won't wait, and the product never goes out of date. Which approach fits, and what is its price?",
+        "correct": "Make-to-stock; money tied up in finished goods",
+        "wrong": [
+            {
+                "text": "Make-to-order; money tied up in finished goods",
+                "why": "Make-to-order holds no finished goods."
+            },
+            {
+                "text": "Make-to-stock; a long wait for each buyer",
+                "why": "Buyers don't wait. It's already on the shelf."
+            },
+            { "text": "Make-to-order; buyers get it instantly", "why": "Make-to-order always has a wait." }
+        ],
+        "explanation": "No waiting means it must already exist, and that costs holding money."
+    },
+    {
+        "id": "q20-4-2",
+        "codeWord": 20,
+        "level": 4,
+        "question": "A colleague says the main difference between the two approaches is that \"only one of them needs raw materials.\" What is the best correction?",
+        "correct": "Both need them; only one stores finished items",
+        "wrong": [
+            {
+                "text": "Neither needs them; both store finished items",
+                "why": "Both need materials, and only one stores finished goods."
+            },
+            { "text": "Only make-to-order needs them", "why": "Make-to-stock needs them too." },
+            { "text": "Only make-to-stock needs them", "why": "Make-to-order needs them too." }
+        ],
+        "explanation": "Look for what is different, not what is shared."
+    },
+    {
+        "id": "q20-3-2",
+        "codeWord": 20,
+        "level": 3,
+        "question": "A company switches from building ahead of time to building after each sale. Which cost should drop most?",
+        "correct": "Storing completed products",
+        "wrong": [
+            { "text": "Buying materials", "why": "You still buy materials." },
+            { "text": "Paying workers", "why": "You still pay workers." },
+            { "text": "Running machines", "why": "You still run machines." }
+        ],
+        "explanation": "Finished-goods storage is what the switch removes."
+    },
+    {
+        "id": "q21-3-1",
+        "codeWord": 21,
+        "level": 3,
+        "question": "Three refrigerator models travel along one line. Each gets a compressor, then a door, then a test, always in that order. Which process is this?",
+        "correct": "Flow shop",
+        "wrong": [{ "text": "Job shop" }, { "text": "Project" }, { "text": "Continuous flow" }],
+        "explanation": "Countable items, same sequence, several models."
+    },
+    {
+        "id": "q21-4-1",
+        "codeWord": 21,
+        "level": 4,
+        "question": "A plant runs around the clock and is highly automated. It makes sedans and vans on one fixed route. Many would call it continuous. Why is it a flow shop?",
+        "correct": "You can count each unit, and models differ",
+        "wrong": [
+            { "text": "It never stops running", "why": "Running nonstop is what makes it look continuous." },
+            { "text": "Every unit follows its own route", "why": "Its vehicles share one fixed route." },
+            { "text": "It makes only one unit in total", "why": "It makes thousands." }
+        ],
+        "explanation": "Continuous flow is for output you pour, not output you count."
+    },
+    {
+        "id": "q21-5-1",
+        "codeWord": 21,
+        "level": 5,
+        "question": "Match these: refining gasoline, building a tunnel, repairing assorted antiques, assembling microwaves.",
+        "correct": "Continuous, project, job shop, flow shop",
+        "wrong": [
+            {
+                "text": "Flow shop, project, continuous, job shop",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "Continuous, job shop, project, flow shop",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "Project, continuous, flow shop, job shop",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            }
+        ],
+        "explanation": "Pours, one of a kind, own route each, same route for all."
+    },
+    {
+        "id": "q21-4-2",
+        "codeWord": 21,
+        "level": 4,
+        "question": "Which change would turn a flow shop into a job shop?",
+        "correct": "Letting each order take its own route",
+        "wrong": [
+            { "text": "Running the line faster", "why": "Faster is still the same sequence." },
+            {
+                "text": "Adding another model on the same route",
+                "why": "The same route keeps it a flow shop."
+            },
+            { "text": "Automating the last station", "why": "Automation doesn't change the route." }
+        ],
+        "explanation": "The shared fixed sequence is what makes it a flow shop."
+    },
+    {
+        "id": "q21-3-2",
+        "codeWord": 21,
+        "level": 3,
+        "question": "Which product is most likely to come from a continuous flow process?",
+        "correct": "Liquid detergent",
+        "wrong": [
+            { "text": "Motorcycles", "why": "You can count motorcycles." },
+            { "text": "Office chairs", "why": "You can count chairs." },
+            { "text": "Wedding cakes", "why": "Each cake is different and countable." }
+        ],
+        "explanation": "If it pours, it's continuous. The others can be counted."
+    },
+    {
+        "id": "q22-3-1",
+        "codeWord": 22,
+        "level": 3,
+        "question": "An ice cream chain wants to predict sales from temperature, price and day of the week together. Which tool fits?",
+        "correct": "Multiple linear regression",
+        "wrong": [
+            { "text": "Simple moving average" },
+            { "text": "Single exponential smoothing" },
+            { "text": "Delphi method" }
+        ],
+        "explanation": "Three drivers means more than one independent variable."
+    },
+    {
+        "id": "q22-4-1",
+        "codeWord": 22,
+        "level": 4,
+        "question": "A manager has years of sales history plus ad spending and fuel prices. She suspects both outside factors drive sales. Why won't a moving average do?",
+        "correct": "It only looks at past sales",
+        "wrong": [
+            { "text": "It needs expert opinion", "why": "Averages don't use experts." },
+            { "text": "It needs at least five variables", "why": "Averages use one: past sales." },
+            { "text": "It only works for services", "why": "It works for goods too." }
+        ],
+        "explanation": "Averages and smoothing ignore outside causes."
+    },
+    {
+        "id": "q22-5-1",
+        "codeWord": 22,
+        "level": 5,
+        "question": "Model 1 is Sales = 40 + 3 × ads. Model 2 is Sales = 25 + 2 × ads + 4 × stores. With 10 ads and 5 stores, what does the multiple regression predict?",
+        "correct": "65",
+        "wrong": [
+            { "text": "70", "why": "That's Model 1, with one driver." },
+            { "text": "45", "why": "That leaves out the stores." },
+            { "text": "85", "why": "Recheck: 25 + 2 × 10 + 4 × 5." }
+        ],
+        "explanation": "Model 2 has two drivers: 25 + 20 + 20 = 65."
+    },
+    {
+        "id": "q24-3-1",
+        "codeWord": 24,
+        "level": 3,
+        "question": "A planner chooses a constant of 0.1 for a product. Demand suddenly jumps. What will the next forecast do?",
+        "correct": "Rise only slightly",
+        "wrong": [
+            { "text": "Jump to match", "why": "Only a constant near 1 would do that." },
+            { "text": "Fall", "why": "Demand rose, so it can't fall." },
+            { "text": "Switch to expert opinion", "why": "The method doesn't change itself." }
+        ],
+        "explanation": "A low constant gives the newest number little weight."
+    },
+    {
+        "id": "q24-4-1",
+        "codeWord": 24,
+        "level": 4,
+        "question": "Demand for a snack bounces up and down at random, but the true level hasn't changed in years. Which constant suits it?",
+        "correct": "A low one, so the noise is ignored",
+        "wrong": [
+            { "text": "A high one, so the noise is followed", "why": "You'd be chasing random bounces." },
+            {
+                "text": "Exactly 1, so the forecast equals last month",
+                "why": "That chases every bounce completely."
+            },
+            {
+                "text": "It doesn't matter for noisy data",
+                "why": "Noise is exactly when the constant matters."
+            }
+        ],
+        "explanation": "Low alpha is calm. Don't chase noise."
+    },
+    {
+        "id": "q24-5-1",
+        "codeWord": 24,
+        "level": 5,
+        "question": "Last forecast was 100 and actual demand was 150. Using a constant of 0.2, what is the next forecast?",
+        "correct": "110",
+        "wrong": [
+            { "text": "140", "why": "That uses 0.8 on the actual." },
+            { "text": "125", "why": "That's a plain average." },
+            { "text": "150", "why": "That jumps all the way." }
+        ],
+        "explanation": "0.2 × 150 + 0.8 × 100 = 30 + 80 = 110. It moved only 20% of the way."
+    },
+    {
+        "id": "q24-4-2",
+        "codeWord": 24,
+        "level": 4,
+        "question": "Forecast A moved from 200 to 280 after demand hit 300. Forecast B moved from 200 to 220. Which has the lower constant?",
+        "correct": "B",
+        "wrong": [
+            { "text": "A", "why": "A moved most of the way, so its constant is high." },
+            { "text": "They are the same", "why": "They moved by very different amounts." },
+            { "text": "It can't be told without the price", "why": "Price has nothing to do with it." }
+        ],
+        "explanation": "B barely reacted: 0.2. A moved 80% of the way: 0.8."
+    },
+    {
+        "id": "q25-3-1",
+        "codeWord": 25,
+        "level": 3,
+        "question": "In Y = 30 + 4X, what does the 4 tell you?",
+        "correct": "How much Y changes when X goes up by one",
+        "wrong": [
+            { "text": "Where the line starts", "why": "That's the 30, the intercept." },
+            { "text": "The average size of the error", "why": "That's MAD." },
+            { "text": "The number of past periods used", "why": "That's for moving averages." }
+        ],
+        "explanation": "That's the slope, b."
+    },
+    {
+        "id": "q25-4-1",
+        "codeWord": 25,
+        "level": 4,
+        "question": "A colleague says her straight-line forecast needs \"the starting value and one more number.\" What is the other number?",
+        "correct": "The slope",
+        "wrong": [
+            { "text": "The gradient of error", "why": "An everyday word put there as bait." },
+            { "text": "The decline", "why": "Another everyday word for a tilt." },
+            { "text": "The smoothing constant" }
+        ],
+        "explanation": "A line = intercept + slope × X. Everyday synonyms are bait; the regression word is slope."
+    },
+    {
+        "id": "q25-5-1",
+        "codeWord": 25,
+        "level": 5,
+        "question": "At $0 of ads, sales are 50 units. Each extra $1,000 of ads adds 8 units. What are the slope and the forecast at $5,000?",
+        "correct": "8 and 90",
+        "wrong": [
+            { "text": "50 and 58", "why": "50 is the starting value, not the slope." },
+            { "text": "8 and 58", "why": "Right slope, but multiply it by 5." },
+            { "text": "50 and 258", "why": "258 treats dollars as thousands." }
+        ],
+        "explanation": "Y = 50 + 8 × 5 = 90."
+    },
+    {
+        "id": "q25-4-2",
+        "codeWord": 25,
+        "level": 4,
+        "question": "Two lines start at the same point, but one climbs faster. What differs?",
+        "correct": "The slope",
+        "wrong": [
+            { "text": "The intercept" },
+            { "text": "The number of variables", "why": "Each has one X." },
+            { "text": "The time period", "why": "Time isn't part of the line's shape." }
+        ],
+        "explanation": "Same start, different steepness."
+    },
+    {
+        "id": "q25-3-2",
+        "codeWord": 25,
+        "level": 3,
+        "question": "Which pair fully describes a straight-line regression forecast?",
+        "correct": "Intercept and slope",
+        "wrong": [
+            { "text": "Alpha and slant", "why": "Alpha belongs to smoothing." },
+            { "text": "Gradient and alpha", "why": "Neither one describes a line in regression." },
+            { "text": "Mean and range", "why": "Those describe a set of numbers." }
+        ],
+        "explanation": "Y = a + bX."
+    },
+    {
+        "id": "q26-3-1",
+        "codeWord": 26,
+        "level": 3,
+        "question": "A press costs $9,000 a month whether it's busy or not. What makes each poster cheaper?",
+        "correct": "Printing more posters on it",
+        "wrong": [
+            { "text": "Printing fewer posters on it", "why": "Fewer posters means each carries more cost." },
+            { "text": "Slowing each print run", "why": "Slower runs don't spread the cost." },
+            { "text": "Using a smaller press area", "why": "A smaller area means less output." }
+        ],
+        "explanation": "The same fixed cost spread across more units."
+    },
+    {
+        "id": "q26-4-1",
+        "codeWord": 26,
+        "level": 4,
+        "question": "A manager proposes running the big machine at half volume \"to save money.\" What most likely happens to the cost of each unit?",
+        "correct": "It goes up",
+        "wrong": [
+            { "text": "It goes down", "why": "Fewer units share the same fixed cost." },
+            { "text": "It stays exactly the same", "why": "The fixed share per unit changes." },
+            { "text": "It drops to the variable cost", "why": "Fixed cost never disappears." }
+        ],
+        "explanation": "The fixed cost is now shared by fewer units."
+    },
+    {
+        "id": "q26-5-1",
+        "codeWord": 26,
+        "level": 5,
+        "question": "A plant has $10,000 of fixed cost and $2 per unit of variable cost. What happens to the average unit cost when output goes from 1,000 to 5,000?",
+        "correct": "It falls from $12 to $4",
+        "wrong": [
+            { "text": "It falls from $10 to $2", "why": "That leaves out the $2 variable cost." },
+            { "text": "It stays at $2", "why": "That leaves out fixed cost." },
+            { "text": "It rises from $12 to $20", "why": "Volume went up, so cost per unit falls." }
+        ],
+        "explanation": "10,000 ÷ 1,000 + 2 = 12. 10,000 ÷ 5,000 + 2 = 4."
+    },
+    {
+        "id": "q26-4-2",
+        "codeWord": 26,
+        "level": 4,
+        "question": "A hospital doubled its size, and its cost per patient rose because departments got in each other's way. What happened?",
+        "correct": "It passed the point where bigger helps",
+        "wrong": [
+            { "text": "It reached economies of scale", "why": "Then cost per patient would have fallen." },
+            { "text": "It lowered its fixed cost", "why": "A bigger hospital has more fixed cost." },
+            {
+                "text": "It became a bottleneck",
+                "why": "A bottleneck is one slow step, not a whole hospital."
+            }
+        ],
+        "explanation": "Growing too large causes diseconomies of scale."
+    },
+    {
+        "id": "q29-3-1",
+        "codeWord": 29,
+        "level": 3,
+        "question": "A shop resequences the same ten jobs and finishes the whole set two hours sooner on the same machines. What improved most directly?",
+        "correct": "How well the machines are used",
+        "wrong": [
+            { "text": "How long the products last", "why": "Speed doesn't change product life." },
+            { "text": "How friendly the service feels", "why": "Nothing here is about service." },
+            { "text": "How few defects there are", "why": "Nothing here is about defects." }
+        ],
+        "explanation": "Same work in less total time means less idle time."
+    },
+    {
+        "id": "q29-4-1",
+        "codeWord": 29,
+        "level": 4,
+        "question": "A manager claims that finishing a batch of jobs faster proves quality went up. What does it actually show?",
+        "correct": "Less idle equipment",
+        "wrong": [
+            { "text": "Fewer rejected parts", "why": "Speed says nothing about quality." },
+            { "text": "Happier customers", "why": "Customers aren't measured here." },
+            { "text": "Longer shelf life", "why": "Shelf life is about the product." }
+        ],
+        "explanation": "Makespan is a time measure, linked to equipment use."
+    },
+    {
+        "id": "q29-5-1",
+        "codeWord": 29,
+        "level": 5,
+        "question": "Two schedules process the same 30 hours of work on five machines. One spans 8 hours and the other spans 10. What are their utilizations?",
+        "correct": "75% and 60%",
+        "wrong": [
+            {
+                "text": "60% and 75%",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            { "text": "80% and 100%", "why": "Divide by 5 machines × the span." },
+            { "text": "30% and 30%", "why": "The two spans are different, so the results differ." }
+        ],
+        "explanation": "30 ÷ (5 × 8) = 75%. 30 ÷ (5 × 10) = 60%. The shorter span uses equipment better."
+    },
+    {
+        "id": "q29-4-2",
+        "codeWord": 29,
+        "level": 4,
+        "question": "Which goal goes most naturally with shrinking the time from first start to last finish?",
+        "correct": "Keeping equipment busy",
+        "wrong": [
+            { "text": "Raising product durability", "why": "Durability is about design." },
+            { "text": "Improving review scores", "why": "Reviews come from customers." },
+            { "text": "Extending shelf life", "why": "Shelf life is about the product." }
+        ],
+        "explanation": "Short makespan, high utilization."
+    },
+    {
+        "id": "q29-3-2",
+        "codeWord": 29,
+        "level": 3,
+        "question": "Machines sit idle between jobs because of poor sequencing. Which number gets worse?",
+        "correct": "Total time to finish the set",
+        "wrong": [
+            { "text": "Product reliability", "why": "Sequencing doesn't change reliability." },
+            { "text": "Number of suppliers", "why": "Suppliers aren't involved." },
+            { "text": "Customer ratings", "why": "Not directly. The clock is what gets worse." }
+        ],
+        "explanation": "Idle gaps stretch the makespan."
+    },
+    {
+        "id": "x12-4-1",
+        "codeWord": 12,
+        "level": 4,
+        "question": "A bank's app is excellent, but one rude phone call loses a client. Which idea explains why a single contact mattered so much?",
+        "correct": "Every contact forms the customer's impression",
+        "wrong": [
+            {
+                "text": "The building's look shapes expectations",
+                "why": "That's the servicescape, but this was a call."
+            },
+            {
+                "text": "The app was only a peripheral service",
+                "why": "The size of the service isn't the point."
+            },
+            { "text": "The contract had no guarantee", "why": "A contract isn't what upset them." }
+        ],
+        "explanation": "A moment of truth.",
+        "termIds": ["moment"]
+    },
+    {
+        "id": "x14-5-1",
+        "codeWord": 14,
+        "level": 5,
+        "question": "Two suppliers both ship shafts inside the 10 ± 0.5 limits. Supplier 1's cluster tightly at 10.0. Supplier 2's spread evenly from 9.5 to 10.5. Whose shafts cost society less, and by which idea?",
+        "correct": "Supplier 1; loss grows away from the target",
+        "wrong": [
+            {
+                "text": "Both the same; all are within limits",
+                "why": "Within limits isn't equally good in Taguchi's view."
+            },
+            {
+                "text": "Supplier 2; it uses the full range",
+                "why": "Using the full range means more variation."
+            },
+            { "text": "Both the same; the average is 10", "why": "Same average, but very different spread." }
+        ],
+        "explanation": "Taguchi: \"within spec\" isn't equally good. Being on target is.",
+        "termIds": ["taguchi", "specl"]
+    },
+    {
+        "id": "x15-5-1",
+        "codeWord": 15,
+        "level": 5,
+        "question": "A pump works 90% of the time it's needed. An identical backup is added and only one must work. What is the system's reliability?",
+        "correct": "99%",
+        "wrong": [
+            { "text": "81%", "why": "That's the chance both work." },
+            { "text": "90%", "why": "That ignores the backup." },
+            { "text": "180%", "why": "A chance can't pass 100%." }
+        ],
+        "explanation": "It fails only if both fail: 1 − 0.1 × 0.1 = 0.99.",
+        "termIds": ["reliab", "dfr"]
+    },
+    {
+        "id": "x15-4-1",
+        "codeWord": 15,
+        "level": 4,
+        "question": "Adding a feature to a machine puts one more part in the chain, and every part must work. What happens to its reliability?",
+        "correct": "It falls",
+        "wrong": [
+            { "text": "It rises", "why": "Another needed part is another thing to fail." },
+            { "text": "It stays the same", "why": "Each needed part lowers it." },
+            { "text": "It doubles", "why": "It can't rise by adding risk." }
+        ],
+        "explanation": "In series, each extra part multiplies in another number below 1.",
+        "termIds": ["reliab"]
+    },
+    {
+        "id": "x13-5-1",
+        "codeWord": 13,
+        "level": 5,
+        "question": "In a house of quality, \"lighter frame\" and \"stronger frame\" fight each other. Where is that conflict shown?",
+        "correct": "The roof",
+        "wrong": [
+            { "text": "The center grid", "why": "That links wants to features." },
+            { "text": "The left-hand list", "why": "That lists customer wants." },
+            { "text": "The right-hand ratings", "why": "That compares rivals." }
+        ],
+        "explanation": "The roof shows how technical features affect one another.",
+        "termIds": ["roof", "hoq"]
+    },
+    {
+        "id": "x12-5-1",
+        "codeWord": 12,
+        "level": 5,
+        "question": "Guests expected a 5-minute check-in. Managers believed guests cared only about price, so check-in was never staffed. Where is the gap?",
+        "correct": "Between guest expectations and what managers believe",
+        "wrong": [
+            { "text": "Between the ads and the actual service", "why": "Ads weren't the issue." },
+            {
+                "text": "Between the written standard and the delivery",
+                "why": "No standard was ever written."
+            },
+            { "text": "Between the price and the cost", "why": "Price isn't the gap." }
+        ],
+        "explanation": "The first gap in the service quality gap model: management doesn't know what customers expect.",
+        "termIds": ["gapm"]
+    },
+    {
+        "id": "x14-4-1",
+        "codeWord": 14,
+        "level": 4,
+        "question": "Design hands finished drawings to production, which finds they can't be built, and sends them back. This happens four times. What approach avoids it?",
+        "correct": "Have both groups develop the product together",
+        "wrong": [
+            { "text": "Give design more time alone", "why": "More time alone repeats the same problem." },
+            { "text": "Test the market before drawing", "why": "Buyers aren't the problem." },
+            { "text": "Inspect more units at the end", "why": "Inspection finds problems late." }
+        ],
+        "explanation": "Concurrent engineering.",
+        "termIds": ["cengr", "dfm"]
+    },
+    {
+        "id": "x17-4-1",
+        "codeWord": 17,
+        "level": 4,
+        "question": "A fashion brand's demand is wildly unpredictable, yet it picks the cheapest supplier with a 90-day wait. What is the mismatch?",
+        "correct": "It needs a responsive chain and built an efficient one",
+        "wrong": [
+            {
+                "text": "It needs an efficient chain and built a responsive one",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            { "text": "It integrated forward too early", "why": "It didn't buy anyone." },
+            { "text": "It postponed the wrong step", "why": "Nothing was delayed on purpose." }
+        ],
+        "explanation": "Unpredictable demand calls for speed, not lowest cost.",
+        "termIds": ["effsc", "respsc"]
+    },
+    {
+        "id": "x18-5-1",
+        "codeWord": 18,
+        "level": 5,
+        "question": "Machine 1 costs $20,000 and $3,000 a year to run. Machine 2 costs $14,000 and $5,000 a year. Over 5 years, which costs less, and what is this view called?",
+        "correct": "Machine 1 by $4,000; total cost of ownership",
+        "wrong": [
+            {
+                "text": "Machine 2 by $6,000; total cost of ownership",
+                "why": "That compares purchase prices only."
+            },
+            { "text": "Machine 2 by $4,000; fixed cost", "why": "Backward: machine 1 is lower." },
+            { "text": "Machine 1 by $2,000; variable cost", "why": "Recheck: 35,000 versus 39,000." }
+        ],
+        "explanation": "20,000 + 15,000 = 35,000. 14,000 + 25,000 = 39,000.",
+        "termIds": ["tco"]
+    },
+    {
+        "id": "x17-5-1",
+        "codeWord": 17,
+        "level": 5,
+        "question": "A PC maker stocks parts by forecast but assembles only after an order. A rival assembles everything by forecast. How do their push-pull boundaries differ?",
+        "correct": "The first places it earlier, before assembly",
+        "wrong": [
+            {
+                "text": "The first places it later, after assembly",
+                "why": "Its assembly waits for orders, so pull starts sooner."
+            },
+            { "text": "The rival has no push stage", "why": "The rival is nearly all push." },
+            { "text": "Both place it at the supplier", "why": "Both forecast well past the supplier." }
+        ],
+        "explanation": "Before the boundary is push, after it is pull. The first firm's assembly is already pull.",
+        "termIds": ["ppb", "ato"]
+    },
+    {
+        "id": "x17-4-2",
+        "codeWord": 17,
+        "level": 4,
+        "question": "A coffee chain buys a coffee farm. A coffee farm opens cafés. Which moves are these?",
+        "correct": "Backward, then forward integration",
+        "wrong": [
+            {
+                "text": "Forward, then backward integration",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "Outsourcing, then offshoring",
+                "why": "They bought stages. They didn't hand work out."
+            },
+            { "text": "Postponement, then integration", "why": "Nothing was delayed." }
+        ],
+        "explanation": "Toward the supplier is backward. Toward the customer is forward.",
+        "termIds": ["backint", "forint"]
+    },
+    {
+        "id": "x21-4-1",
+        "codeWord": 21,
+        "level": 4,
+        "question": "A hospital puts all X-ray equipment in one wing and all labs in another. Patients walk different routes. Which layout is this?",
+        "correct": "Process layout",
+        "wrong": [
+            { "text": "Product layout" },
+            { "text": "Fixed-position layout" },
+            { "text": "Cellular layout" }
+        ],
+        "explanation": "Grouped by function with varied routes.",
+        "termIds": ["procl"]
+    },
+    {
+        "id": "x21-5-1",
+        "codeWord": 21,
+        "level": 5,
+        "question": "A shop's drills, lathes and mills are in three separate rooms. One family of 40 similar parts makes up most of the work and travels a kilometer. What change helps most?",
+        "correct": "Group one of each machine for that family",
+        "wrong": [
+            { "text": "Buy faster lathes", "why": "Speed isn't the problem. Distance is." },
+            { "text": "Put more drills in the drill room", "why": "Still a long walk between rooms." },
+            {
+                "text": "Keep each part still and move the machines",
+                "why": "Small parts are easy to move. Machines aren't."
+            }
+        ],
+        "explanation": "Cellular layout: a small group of different machines for a family of parts.",
+        "termIds": ["cell", "procl"]
+    },
+    {
+        "id": "x19-4-1",
+        "codeWord": 19,
+        "level": 4,
+        "question": "An aircraft stays in one bay while crews, tools and wings come to it. A quiz writer calls this a flow shop. What is it?",
+        "correct": "A fixed-position layout",
+        "wrong": [
+            { "text": "A product layout" },
+            { "text": "A process layout" },
+            { "text": "A cellular layout" }
+        ],
+        "explanation": "The item is too big to move.",
+        "termIds": ["fixl"]
+    },
+    {
+        "id": "x20-5-1",
+        "codeWord": 20,
+        "level": 5,
+        "question": "A factory sits between make-to-stock and make-to-order. It keeps standard motors and colored shells and joins them after each sale. Which describes it, and what does it hold?",
+        "correct": "Assemble-to-order; components",
+        "wrong": [
+            { "text": "Make-to-stock; finished goods", "why": "Nothing is finished before the sale." },
+            { "text": "Make-to-order; raw materials only", "why": "It holds more than raw materials." },
+            { "text": "Engineer-to-order; designs", "why": "The designs already exist." }
+        ],
+        "explanation": "Ready modules, final assembly after the order.",
+        "termIds": ["ato"]
+    },
+    {
+        "id": "x21-5-2",
+        "codeWord": 21,
+        "level": 5,
+        "question": "Demand is 240 units a day and the line runs 480 minutes. One station takes 2.5 minutes per unit. Can a single worker there keep up?",
+        "correct": "No, a unit is needed every 2 minutes",
+        "wrong": [
+            {
+                "text": "Yes, a unit is needed every 2 minutes",
+                "why": "Right pace, but 2.5 minutes is slower than 2."
+            },
+            { "text": "No, a unit is needed every 0.5 minutes", "why": "Upside down: 480 ÷ 240." },
+            {
+                "text": "Yes, a unit is needed every 2.5 minutes",
+                "why": "2.5 is the station's time, not the pace needed."
+            }
+        ],
+        "explanation": "Takt = 480 ÷ 240 = 2 minutes. 2.5 is too slow.",
+        "termIds": ["takt"]
+    },
+    {
+        "id": "x24-5-1",
+        "codeWord": 24,
+        "level": 5,
+        "question": "The forecast errors for five weeks are +8, +6, +9, +7 and +5. What does this pattern reveal?",
+        "correct": "The forecast is always too low: bias",
+        "wrong": [
+            {
+                "text": "The forecast is random and healthy",
+                "why": "Random errors would be a mix of plus and minus."
+            },
+            {
+                "text": "The forecast is always too high: bias",
+                "why": "Actual minus forecast is positive, so the forecast is low."
+            },
+            { "text": "The smoothing constant equals 1", "why": "Nothing here shows the constant." }
+        ],
+        "explanation": "Error = actual − forecast. All positive means actual keeps beating the forecast.",
+        "termIds": ["bias", "ferr"]
+    },
+    {
+        "id": "x23-5-1",
+        "codeWord": 23,
+        "level": 5,
+        "question": "Errors for four months were −10, +20, −30 and +20. What is the mean absolute deviation?",
+        "correct": "20",
+        "wrong": [
+            { "text": "0", "why": "Zero hides the misses. Drop the signs." },
+            { "text": "80", "why": "That's the total. Divide by 4." },
+            { "text": "5", "why": "Recheck: 80 ÷ 4." }
+        ],
+        "explanation": "Ignore signs: (10 + 20 + 30 + 20) ÷ 4 = 20. Averaging with the signs gives 0 and hides the problem.",
+        "termIds": ["mad"]
+    },
+    {
+        "id": "x22-4-1",
+        "codeWord": 22,
+        "level": 4,
+        "question": "A company launches a product unlike anything before it. There is no sales history at all. Which approach makes sense?",
+        "correct": "Structured rounds of expert opinion",
+        "wrong": [
+            { "text": "A three-month moving average", "why": "There are no past months." },
+            {
+                "text": "Exponential smoothing with a low constant",
+                "why": "Smoothing needs a past forecast and sales."
+            },
+            { "text": "Regression on past sales", "why": "There are no past sales to fit." }
+        ],
+        "explanation": "With no data, use judgment, such as the Delphi method.",
+        "termIds": ["delphi"]
+    },
+    {
+        "id": "x23-4-1",
+        "codeWord": 23,
+        "level": 4,
+        "question": "Sales have climbed by about 50 units every month for two years. A manager uses a six-month moving average. What will go wrong?",
+        "correct": "It will always lag below the real level",
+        "wrong": [
+            {
+                "text": "It will always run above the real level",
+                "why": "It would only run above if sales were falling."
+            },
+            {
+                "text": "It will ignore the last six months",
+                "why": "Those six months are exactly what it uses."
+            },
+            { "text": "It will react too fast", "why": "Averages react slowly." }
+        ],
+        "explanation": "Averages of old, lower numbers trail a rising trend.",
+        "termIds": ["sma", "trend"]
+    },
+    {
+        "id": "x24-5-2",
+        "codeWord": 24,
+        "level": 5,
+        "question": "Weights of 0.5, 0.3 and 0.2 go to the newest, middle and oldest months, which sold 200, 150 and 100. What is the weighted forecast?",
+        "correct": "165",
+        "wrong": [
+            { "text": "150", "why": "That's the plain average." },
+            { "text": "135", "why": "That puts the big weight on the oldest month." },
+            { "text": "450", "why": "That adds without weights." }
+        ],
+        "explanation": "0.5 × 200 + 0.3 × 150 + 0.2 × 100 = 100 + 45 + 20 = 165.",
+        "termIds": ["wma"]
+    },
+    {
+        "id": "x25-4-1",
+        "codeWord": 25,
+        "level": 4,
+        "question": "Lemonade sales jump every July. Car sales sank for three years in a downturn, then recovered. Which patterns are these?",
+        "correct": "Seasonal, then cyclical",
+        "wrong": [
+            {
+                "text": "Cyclical, then seasonal",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            { "text": "Trend, then random", "why": "July repeats every year, so it isn't a trend." },
+            { "text": "Random, then trend", "why": "July repeats, so it isn't random." }
+        ],
+        "explanation": "Repeats within a year is seasonal. Multi-year with the economy is cyclical.",
+        "termIds": ["season", "cyc"]
+    },
+    {
+        "id": "x26-5-1",
+        "codeWord": 26,
+        "level": 5,
+        "question": "The first unit takes 100 hours on an 80% learning curve. How long should the fourth unit take?",
+        "correct": "64 hours",
+        "wrong": [
+            { "text": "80 hours", "why": "That's unit 2." },
+            { "text": "60 hours", "why": "There's no unit 3 step. Count doublings." },
+            { "text": "25 hours", "why": "The rate is 0.8 each doubling, not ÷ 4." }
+        ],
+        "explanation": "Each doubling multiplies by 0.8: unit 2 = 80, unit 4 = 64.",
+        "termIds": ["learnc"]
+    },
+    {
+        "id": "x27-4-1",
+        "codeWord": 27,
+        "level": 4,
+        "question": "A stadium kitchen once made 900 meals in an hour in a perfect test. On normal nights it manages 700. Which number should the planner use?",
+        "correct": "700, the rate it can sustain",
+        "wrong": [
+            { "text": "900, the rate it has proven", "why": "A perfect test isn't a normal night." },
+            { "text": "800, the average of the two", "why": "Averages of two limits mean nothing here." },
+            { "text": "1,600, both combined", "why": "You can't add two views of one kitchen." }
+        ],
+        "explanation": "Effective capacity, not theoretical capacity.",
+        "termIds": ["effcap", "theocap"]
+    },
+    {
+        "id": "x26-4-1",
+        "codeWord": 26,
+        "level": 4,
+        "question": "A firm builds a plant two years before it expects the sales. Its rival waits until its plant overflows. What does the rival risk?",
+        "correct": "Losing sales it can't serve",
+        "wrong": [
+            { "text": "Paying for empty space", "why": "That's the risk of building early." },
+            { "text": "Falling unit cost", "why": "A full plant doesn't lower cost further." },
+            { "text": "Owning too much stock", "why": "A full plant has little stock." }
+        ],
+        "explanation": "A lag strategy avoids idle capacity but risks lost sales.",
+        "termIds": ["caplag", "capcush"]
+    },
+    {
+        "id": "x27-5-1",
+        "codeWord": 27,
+        "level": 5,
+        "question": "A tax office could double staff every April and cut them in May, or keep staff steady and take prepaid early filings to spread the work. Which strategies are these?",
+        "correct": "Chase, then level",
+        "wrong": [
+            {
+                "text": "Level, then chase",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            { "text": "Lead, then lag", "why": "Those are about when to build capacity." },
+            { "text": "Lag, then lead", "why": "Those are about when to build capacity." }
+        ],
+        "explanation": "Follow demand versus hold output steady.",
+        "termIds": ["chase", "levels"]
+    },
+    {
+        "id": "x28-5-1",
+        "codeWord": 28,
+        "level": 5,
+        "question": "Four jobs take 6, 2, 8 and 4 hours on one machine. Which order gives the lowest average time in the shop?",
+        "correct": "2, 4, 6, 8",
+        "wrong": [
+            {
+                "text": "8, 6, 4, 2",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "6, 2, 8, 4",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "4, 2, 8, 6",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            }
+        ],
+        "explanation": "Shortest processing time first keeps the fewest jobs waiting.",
+        "termIds": ["spt", "flowt"]
+    },
+    {
+        "id": "x29-5-1",
+        "codeWord": 29,
+        "level": 5,
+        "question": "Jobs P, Q and R take 3, 5 and 2 days and are due on days 9, 5 and 10. Which one runs first if avoiding late jobs matters most?",
+        "correct": "Q",
+        "wrong": [
+            { "text": "P", "why": "P is due on day 9, so it can wait." },
+            { "text": "R", "why": "R is due on day 10, so it can wait." },
+            { "text": "It makes no difference", "why": "Q would be late if it waited." }
+        ],
+        "explanation": "Earliest due date first: Q is due on day 5 and needs all 5.",
+        "termIds": ["edd", "tardy"]
+    },
+    {
+        "id": "x28-4-1",
+        "codeWord": 28,
+        "level": 4,
+        "question": "A single machine must run the same five jobs. A manager tries every order to cut the makespan and gets nowhere. Why?",
+        "correct": "On one machine the total never changes",
+        "wrong": [
+            { "text": "He should have used due dates", "why": "Due dates change lateness, not the total." },
+            { "text": "The jobs were too short", "why": "Any lengths add up the same way." },
+            { "text": "The machine is the wrong size", "why": "Size doesn't matter. The sum does." }
+        ],
+        "explanation": "With no setup differences, the span is the sum whatever the order.",
+        "termIds": ["makespan"]
+    },
+    {
+        "id": "x29-4-1",
+        "codeWord": 29,
+        "level": 4,
+        "question": "A rule finishes many jobs early, but one huge job keeps getting pushed back. Which rule is it?",
+        "correct": "Shortest processing time",
+        "wrong": [
+            { "text": "Earliest due date" },
+            { "text": "First come, first served" },
+            { "text": "Longest wait first", "why": "That would help the big job, not delay it." }
+        ],
+        "explanation": "Long jobs always lose under this rule.",
+        "termIds": ["spt"]
+    },
+    {
+        "id": "i18-4-1",
+        "codeWord": 18,
+        "level": 4,
+        "question": "A buyer picks a $9 part from overseas over a $10 local one. Freight and duty add $2.40. What did he forget to compare?",
+        "correct": "Landed cost",
+        "wrong": [
+            { "text": "Unit price", "why": "That's the only thing he did compare." },
+            { "text": "Fixed cost", "why": "Fixed cost isn't the issue." },
+            { "text": "Book value", "why": "That's an accounting value." }
+        ],
+        "explanation": "The overseas part really costs $11.40.",
+        "termIds": ["landed"]
+    },
+    {
+        "id": "i15-4-1",
+        "codeWord": 15,
+        "level": 4,
+        "question": "One plant changes belts every 90 days. Another waits until a sensor shows the belt is wearing. Which kinds of maintenance are these?",
+        "correct": "Preventive, then predictive",
+        "wrong": [
+            { "text": "Predictive, then preventive", "why": "Backward." },
+            { "text": "Corrective, then preventive", "why": "Neither one waits for a breakdown." },
+            { "text": "Preventive, then corrective", "why": "The second acts before it breaks." }
+        ],
+        "explanation": "Calendar = preventive. Sensor = predictive.",
+        "termIds": ["pmaint", "pdm"]
+    },
+    {
+        "id": "i21-3-1",
+        "codeWord": 21,
+        "level": 3,
+        "question": "A plant makes 800 blue chairs, cleans the machines, then makes 800 red ones. Which process is this?",
+        "correct": "Batch",
+        "wrong": [
+            { "text": "Continuous flow", "why": "It stops and changes over, and you can count chairs." },
+            { "text": "Project", "why": "It isn't one unique item." },
+            { "text": "Job shop", "why": "The items are alike and follow the same steps." }
+        ],
+        "explanation": "A run of one, a changeover, then a run of the next.",
+        "termIds": ["batch"]
+    },
+    {
+        "id": "i21-4-1",
+        "codeWord": 21,
+        "level": 4,
+        "question": "Put these in order from most variety and least volume to least variety and most volume.",
+        "correct": "Job shop, batch, assembly line, continuous",
+        "wrong": [
+            { "text": "Continuous, assembly line, batch, job shop", "why": "Backward." },
+            {
+                "text": "Batch, job shop, continuous, assembly line",
+                "why": "A job shop has more variety than a batch."
+            },
+            {
+                "text": "Assembly line, continuous, job shop, batch",
+                "why": "The line and continuous flow are high volume."
+            }
+        ],
+        "explanation": "This is the product-process matrix: as volume rises, variety falls.",
+        "termIds": ["jobshop", "batch", "flowshop", "contflow"]
+    },
+    {
+        "id": "i17-4-1",
+        "codeWord": 17,
+        "level": 4,
+        "question": "A toy maker fills its warehouse in September. A steel buyer stocks up before a tariff starts. Which kinds of inventory are these?",
+        "correct": "Anticipation, then hedge",
+        "wrong": [
+            { "text": "Hedge, then anticipation", "why": "Backward." },
+            { "text": "Pipeline, then cycle", "why": "Nothing is in transit." },
+            { "text": "Safety, then pipeline", "why": "Neither one covers random surprises." }
+        ],
+        "explanation": "A known busy season is anticipation. An expected price rise is a hedge.",
+        "termIds": ["antic", "hedgei"]
+    },
+    {
+        "id": "i24-4-1",
+        "codeWord": 24,
+        "level": 4,
+        "question": "The tracking signal has crept up to +7. What does it tell the planner?",
+        "correct": "The forecast is consistently too low",
+        "wrong": [
+            { "text": "The forecast is perfectly balanced", "why": "Balanced would sit near zero." },
+            { "text": "Demand is purely random", "why": "Random errors cancel out." },
+            { "text": "The smoothing constant is 7", "why": "A constant is between 0 and 1." }
+        ],
+        "explanation": "A large signal means errors keep leaning one way. Positive means actual keeps beating the forecast.",
+        "termIds": ["tracks", "bias"]
+    },
+    {
+        "id": "i22-4-1",
+        "codeWord": 22,
+        "level": 4,
+        "question": "\"We sold 80 last week, so we'll say 80 again.\" What is this method, and what is it good for?",
+        "correct": "Naive forecast; a baseline to beat",
+        "wrong": [
+            { "text": "Delphi method; new products", "why": "Delphi asks experts." },
+            { "text": "Regression; finding causes", "why": "Regression uses outside variables." },
+            {
+                "text": "Weighted average; seasonal items",
+                "why": "Only one past number is used, with no weights."
+            }
+        ],
+        "explanation": "The simplest forecast. If your fancy method can't beat it, don't use it.",
+        "termIds": ["naive"]
+    }
+]

@@ -1,0 +1,84 @@
+{
+    "id": "fulf",
+    "name": "How is the order filled?",
+    "codeWord": 20,
+    "question": "Which fulfillment strategy fits this?",
+    "categories": [
+        { "id": "mts", "name": "Make-to-stock" },
+        { "id": "ato", "name": "Assemble-to-order" },
+        { "id": "mto", "name": "Make-to-order" },
+        { "id": "eto", "name": "Engineer-to-order" }
+    ],
+    "examples": [
+        {
+            "text": "Toothpaste",
+            "category": "mts",
+            "why": "Same for everyone, cheap, and buyers won't wait."
+        },
+        {
+            "text": "Light bulbs on a store shelf",
+            "category": "mts",
+            "why": "Finished before anyone asks for them."
+        },
+        { "text": "Canned soup", "category": "mts", "why": "Steady demand and a long shelf life." },
+        {
+            "text": "Bottled water",
+            "category": "mts",
+            "why": "A standard item that must be there when you're thirsty."
+        },
+        { "text": "Batteries", "category": "mts", "why": "Bought on the spot, made to a forecast." },
+        {
+            "text": "A sub sandwich made from ready fillings",
+            "category": "ato",
+            "why": "Parts are ready, and the combination is yours."
+        },
+        {
+            "text": "A desktop computer with your choice of standard parts",
+            "category": "ato",
+            "why": "Standard modules are joined after you order."
+        },
+        {
+            "text": "A pizza built from prepared dough and toppings",
+            "category": "ato",
+            "why": "Everything is ready but not yet combined."
+        },
+        {
+            "text": "A sofa frame matched with your choice of stocked cushions",
+            "category": "ato",
+            "why": "Stocked pieces, final assembly after the order."
+        },
+        {
+            "text": "Prescription eyeglass lenses ground for you",
+            "category": "mto",
+            "why": "The lens itself is made for one person."
+        },
+        {
+            "text": "A wedding dress sewn to your measurements",
+            "category": "mto",
+            "why": "Work begins after the order, from an existing pattern."
+        },
+        {
+            "text": "A birthday cake baked with your message",
+            "category": "mto",
+            "why": "It doesn't exist until you order it."
+        },
+        { "text": "Dental crowns", "category": "mto", "why": "Each one is made for one mouth." },
+        {
+            "text": "Custom kitchen cabinets cut to your room",
+            "category": "mto",
+            "why": "Made after the order, to your sizes."
+        },
+        { "text": "A satellite", "category": "eto", "why": "It has to be designed before it can be built." },
+        {
+            "text": "A one-off factory robot for a unique task",
+            "category": "eto",
+            "why": "Engineers start from a blank page."
+        },
+        {
+            "text": "An architect-designed house",
+            "category": "eto",
+            "why": "Design begins after you hire them."
+        },
+        { "text": "A custom roller coaster", "category": "eto", "why": "New drawings for every park." }
+    ]
+}

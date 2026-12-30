@@ -1,0 +1,57 @@
+{
+    "id": "mode",
+    "name": "Which way should it ship?",
+    "codeWord": 46,
+    "question": "Which mode of transportation fits best?",
+    "categories": [
+        { "id": "pipel", "name": "Pipeline" },
+        { "id": "rail", "name": "Rail" },
+        { "id": "truck", "name": "Truck" },
+        { "id": "airm", "name": "Air" },
+        { "id": "water", "name": "Water" }
+    ],
+    "examples": [
+        {
+            "text": "Crude oil from a field to a refinery every day",
+            "category": "pipel",
+            "why": "It flows, nonstop, on a fixed route."
+        },
+        { "text": "Natural gas to a city", "category": "pipel", "why": "Gas, constant volume." },
+        {
+            "text": "Coal from a mine to a power plant 1,200 miles away",
+            "category": "rail",
+            "why": "Heavy, bulky and a long way over land."
+        },
+        {
+            "text": "Grain across the middle of the country",
+            "category": "rail",
+            "why": "Cheap per ton for bulk over long distances."
+        },
+        { "text": "Furniture from a local warehouse to homes", "category": "truck", "why": "Door to door." },
+        {
+            "text": "Groceries to 30 stores around one city",
+            "category": "truck",
+            "why": "Short trips, many stops."
+        },
+        {
+            "text": "A human organ for a transplant tonight",
+            "category": "airm",
+            "why": "Speed is everything."
+        },
+        {
+            "text": "A critical part for a stopped production line overseas",
+            "category": "airm",
+            "why": "Small, urgent and valuable."
+        },
+        {
+            "text": "Containers of toys from China, not needed for two months",
+            "category": "water",
+            "why": "Huge volume, overseas, no hurry."
+        },
+        {
+            "text": "Cars from Japan to California",
+            "category": "water",
+            "why": "Heavy, overseas, cheap per unit."
+        }
+    ]
+}

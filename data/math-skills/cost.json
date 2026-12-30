@@ -1,0 +1,84 @@
+[
+    {
+        "id": "tc",
+        "name": "Total cost",
+        "group": "Cost",
+        "codeWord": 18,
+        "countsForCodeWord": true,
+        "meaning": "Everything you spend: one-time costs plus the cost of each unit.",
+        "whenToUse": "“fixed cost,” “variable cost per unit,” “total cost”",
+        "formula": "Total = Fixed + (Variable × Units)",
+        "steps": [
+            "Find the cost you pay once (fixed or setup).",
+            "Multiply the cost per unit by the number of units.",
+            "Add the two."
+        ],
+        "example": {
+            "question": "Fixed cost $4,000, variable cost $5 a unit, 1,000 units.",
+            "steps": ["Fixed: $4,000", "Variable: $5 × 1,000 = $5,000", "Total: $4,000 + $5,000"],
+            "answer": "$9,000"
+        },
+        "commonMistake": "Adding first and multiplying second. Always multiply first."
+    },
+    {
+        "id": "be",
+        "name": "Break-even point",
+        "group": "Cost",
+        "codeWord": 18,
+        "countsForCodeWord": true,
+        "meaning": "The quantity where two choices cost exactly the same.",
+        "whenToUse": "“at what quantity,” “cost the same,” “worth it”",
+        "formula": "Units = Fixed ÷ (Buy price − Variable cost)",
+        "steps": [
+            "Subtract your unit cost from the supplier’s price. That’s what you save on each unit.",
+            "Divide the fixed cost by that saving."
+        ],
+        "example": {
+            "question": "Setup $6,000, make for $8 each, or buy for $11 each.",
+            "steps": ["Saving per unit: $11 − $8 = $3", "$6,000 ÷ $3"],
+            "answer": "2,000 units"
+        },
+        "commonMistake": "Dividing by the price rather than by the difference."
+    },
+    {
+        "id": "mb",
+        "name": "Make or buy",
+        "group": "Cost",
+        "codeWord": 18,
+        "countsForCodeWord": true,
+        "meaning": "Comparing the full cost of doing it yourself with paying someone else.",
+        "whenToUse": "“in-house or outside,” “which is cheaper”",
+        "formula": "Compare: Fixed + Variable × Units  vs.  Price × Units",
+        "steps": [
+            "Work out the total cost to make.",
+            "Work out the total cost to buy.",
+            "Pick the smaller one and subtract to find the saving."
+        ],
+        "example": {
+            "question": "Need 900 units. Make: $3,000 + $4 each. Buy: $7 each.",
+            "steps": ["Make: $3,000 + $3,600 = $6,600", "Buy: $7 × 900 = $6,300", "Buy is lower by $300"],
+            "answer": "Buy, saving $300"
+        },
+        "commonMistake": "Comparing only the unit prices and forgetting the setup."
+    },
+    {
+        "id": "lc",
+        "name": "Landed cost",
+        "group": "Cost",
+        "codeWord": 44,
+        "meaning": "What an item really costs by the time it reaches you.",
+        "whenToUse": "“freight, duty, insurance,” “total cost to get it here”",
+        "formula": "Landed = Price + Freight + Insurance + Duty + Fees (per unit)",
+        "steps": [
+            "Find the freight per unit: total freight ÷ units.",
+            "Find the duty per unit: price × duty rate.",
+            "Add price, freight and duty."
+        ],
+        "example": {
+            "question": "Lamp $20, 10% duty, $600 freight for 200 lamps.",
+            "steps": ["Freight: $600 ÷ 200 = $3", "Duty: $20 × 10% = $2", "$20 + $3 + $2"],
+            "answer": "$25 each"
+        },
+        "commonMistake": "Adding the whole freight bill to one unit."
+    }
+]

@@ -1,0 +1,184 @@
+[
+    {
+        "number": 48,
+        "competency": "C4",
+        "topic": "Role of Sustainability",
+        "termId": "earthj",
+        "clue": "living things have \"rights\"",
+        "answer": "Earth justice",
+        "why": "Rights are a justice word. If nature has rights, that's justice for the Earth.",
+        "trap": "On the pre-assessment you picked sustainable development both times. That is about future people's needs, not nature's rights."
+    },
+    {
+        "number": 49,
+        "competency": "C4",
+        "topic": "Role of Sustainability",
+        "termId": "iso14",
+        "clue": "\"environmental management\"",
+        "answer": "ISO 14000",
+        "why": "9 = quality, 14 = environment, 26 = social responsibility, 27 = information security.",
+        "trap": "9001 is the famous one, which is why it's bait. Environment is 14000."
+    },
+    {
+        "number": 50,
+        "competency": "C4",
+        "topic": "Governance",
+        "termId": "cgov",
+        "clue": "\"investors control management\"",
+        "answer": "Corporate governance",
+        "why": "To govern is to control. Governance is who's in charge and who checks them.",
+        "trap": "Agency relationship is one piece: the manager acting for the owner. The whole framework is governance."
+    },
+    {
+        "number": 51,
+        "competency": "C4",
+        "topic": "Governance",
+        "termId": "agent",
+        "clue": "\"on behalf of the owner\"",
+        "answer": "A manager",
+        "why": "Agent = acts for someone else. A sports agent acts for the player, a manager acts for the owner.",
+        "trap": "Suppliers and distributors act for themselves."
+    },
+    {
+        "number": 52,
+        "competency": "C4",
+        "topic": "Governance",
+        "termId": "groi",
+        "clue": "\"transitional economy\" + \"high confidence\"",
+        "answer": "Guaranteed return on investment",
+        "why": "When a country is changing its whole system, everything feels risky. The thing that calms an investor most is knowing the money will come back.",
+        "trap": "Financial institution support sounds safest, and share capital sounds official. Neither one promises the investor anything. Look for the word guaranteed.",
+        "note": "WGU keys this as guaranteed return on investment. In real life, be wary of anyone who guarantees a return."
+    },
+    {
+        "number": 53,
+        "competency": "C4",
+        "topic": "Governance",
+        "termId": "board",
+        "clue": "\"ratings systems\" + governance",
+        "answer": "Quality and diversity of directors",
+        "why": "Governance is run by the board, so raters look at the board.",
+        "trap": "Anything about products, suppliers or distribution is operations. You had this right on attempt 1."
+    },
+    {
+        "number": 54,
+        "competency": "C4",
+        "topic": "Corporate Social Responsibility",
+        "termId": "smedia",
+        "clue": "technology changing how CSR is managed",
+        "answer": "Social media",
+        "why": "One post can praise or shame a company in front of millions. That forces good behavior.",
+        "trap": "Robots, drones and digital twins change production, not public accountability."
+    },
+    {
+        "number": 55,
+        "competency": "C4",
+        "topic": "Corporate Social Responsibility",
+        "termId": "tbl",
+        "clue": "\"measure\" the success of social responsibility",
+        "answer": "Triple bottom line",
+        "why": "A normal bottom line counts profit. This one counts people, planet and profit.",
+        "trap": "A code of conduct tells people how to behave; it doesn't measure. You had this right on attempt 1."
+    },
+    {
+        "number": 56,
+        "competency": "C4",
+        "topic": "ESG Reports",
+        "termId": "esg",
+        "clue": "\"ESG framework\" used for",
+        "answer": "Ecosystem, people or governance risk",
+        "why": "Match the letters: ecosystem = E.",
+        "trap": "Equipment productivity and quality specs aren't E, S or G. Employee retention looks like S, but the ecosystem risk is the clearest match."
+    },
+    {
+        "number": 57,
+        "competency": "C4",
+        "topic": "ESG Reports",
+        "termId": "psoc",
+        "clue": "\"equal opportunity\"",
+        "answer": "Social",
+        "why": "Social is the people pillar: fairness, safety, rights.",
+        "trap": "Governance is boards and controls. If it happens to a person, it's social."
+    },
+    {
+        "number": 58,
+        "competency": "C4",
+        "topic": "ESG Reports",
+        "termId": "sc3",
+        "clue": "\"scope 3\"",
+        "answer": "Suppliers' emissions",
+        "why": "1 = what I burn. 2 = the power I buy. 3 = everyone else in my chain.",
+        "trap": "On the pre-assessment you picked your own plant both times. That is scope 1. Scope 3 is always someone else's."
+    },
+    {
+        "number": 59,
+        "competency": "C4",
+        "topic": "ESG Reports",
+        "termId": "iso26",
+        "clue": "\"guidance for the ESG framework\"",
+        "answer": "ISO 26000",
+        "why": "26000 is the social responsibility standard, and ESG is social responsibility in investor language.",
+        "trap": "14000 only covers the E."
+    },
+    {
+        "number": 60,
+        "competency": "C4",
+        "topic": "Ethics",
+        "termId": "longst",
+        "clue": "\"positive image\" + \"long term\"",
+        "answer": "Fair and honest treatment",
+        "why": "Ads work for a month. Fairness works for decades.",
+        "trap": "Marketing, price and competing aggressively are short-term moves."
+    },
+    {
+        "number": 61,
+        "competency": "C4",
+        "topic": "Ethics",
+        "termId": "sbelief",
+        "clue": "\"alignment\" among people + \"culture\"",
+        "answer": "Shared belief",
+        "why": "Aligned means pointing the same way, and people point the same way when they believe the same things.",
+        "trap": "Goodwill is reputation outside the company, not agreement inside it."
+    },
+    {
+        "number": 62,
+        "competency": "C4",
+        "topic": "Ethics",
+        "termId": "conse",
+        "clue": "customer's data given away",
+        "answer": "Consumer",
+        "why": "Ask who was hurt. The customer's location was shared, so it's a breach of consumer ethics.",
+        "trap": "\"Violating\" sounds legal, and you picked Legal both times. The question asks which ethical area, and the victim names it.",
+        "note": "Many textbooks would also accept legal here. WGU keys it as Consumer."
+    },
+    {
+        "number": 63,
+        "competency": "C4",
+        "topic": "Ethics",
+        "termId": "indera",
+        "clue": "\"highest profit for shareholders\" + ignores others",
+        "answer": "Industrial and post-industrial era",
+        "why": "Think factory owners: long hours, child labor, profit first.",
+        "trap": "The information era is the opposite: the public can see everything. You had this right on attempt 1."
+    },
+    {
+        "number": 64,
+        "competency": "C4",
+        "topic": "Ethics",
+        "termId": "attrit",
+        "clue": "\"ethical\" + workforce reduction",
+        "answer": "Don't refill empty positions",
+        "why": "Nobody gets fired. The team shrinks as people leave on their own.",
+        "trap": "Union support sounds caring, but it doesn't reduce the workforce."
+    },
+    {
+        "number": 65,
+        "competency": "C4",
+        "topic": "Ethics",
+        "termId": "devenv",
+        "clue": "\"mining\" + \"new country\"",
+        "answer": "Economic development vs. environmental protection",
+        "why": "A mine brings jobs and tears up land. That's the tug of war.",
+        "trap": "The other pairs aren't opposites. Competing values must pull against each other."
+    }
+]

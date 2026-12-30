@@ -1,0 +1,42 @@
+/* Cards, notes and confirmation boxes. */
+
+.card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.rules ul,
+.plain-list {
+    padding-left: 20px;
+    color: var(--text-muted);
+}
+
+.rules li,
+.plain-list li {
+    margin: 6px 0;
+}
+
+.plain-list b {
+    color: var(--text);
+    font-weight: 500;
+}
+
+.note {
+    border-radius: 6px;
+    background: var(--surface-raised);
+    padding: 13px 16px;
+    margin: 16px 0;
+    max-width: 70ch;
+}
+
+.note.warning {
+    background: #ffd60014;
+    color: #ffe976;
+}
+
+.confirm-box {
+    border-color: var(--warning);
+    margin: 14px 0;
+}

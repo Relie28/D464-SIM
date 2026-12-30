@@ -1,0 +1,48 @@
+{
+    "id": "pp",
+    "name": "Push or pull?",
+    "codeWord": 71,
+    "question": "Is this a push system or a pull system?",
+    "categories": [
+        { "id": "push", "name": "Push" },
+        { "id": "pull", "name": "Pull" }
+    ],
+    "examples": [
+        {
+            "text": "Making 5,000 coats in July from a forecast",
+            "category": "push",
+            "why": "A forecast triggers the work."
+        },
+        {
+            "text": "Baking a new tray when the display tray is empty",
+            "category": "pull",
+            "why": "Real use triggers the work."
+        },
+        {
+            "text": "Running the machine all day to keep it busy",
+            "category": "push",
+            "why": "Nobody has asked for the output."
+        },
+        {
+            "text": "Refilling a bin when its card comes back",
+            "category": "pull",
+            "why": "The card is a signal of real use."
+        },
+        {
+            "text": "Shipping stores a fixed amount every Monday whatever they sold",
+            "category": "push",
+            "why": "Sent whether needed or not."
+        },
+        {
+            "text": "Building a laptop only after an online order",
+            "category": "pull",
+            "why": "The customer triggers it."
+        },
+        { "text": "Cooking 60 burgers before the lunch rush", "category": "push", "why": "Made on a guess." },
+        {
+            "text": "A supplier replaces exactly what was sold yesterday",
+            "category": "pull",
+            "why": "Actual sales trigger it."
+        }
+    ]
+}

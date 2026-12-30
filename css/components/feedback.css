@@ -1,0 +1,30 @@
+/* The box shown after each answer. */
+
+.feedback {
+    margin-top: 22px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 18px;
+}
+
+.feedback p + p {
+    margin-top: 8px;
+}
+
+.tip {
+    color: #ffe976;
+}
+
+.why-right b {
+    font-weight: 500;
+}
+
+.steps {
+    padding-left: 22px;
+    margin: 8px 0;
+}
+
+.steps li {
+    margin: 5px 0;
+}

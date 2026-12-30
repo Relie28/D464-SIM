@@ -1,0 +1,1243 @@
+[
+    {
+        "id": "q32-3-1",
+        "codeWord": 32,
+        "level": 3,
+        "question": "A clinic finds that patients wait mainly for one X-ray machine, so it schedules everything else around it. A friend says that idea is \"for factories.\" Is the clinic wrong?",
+        "correct": "No, any process has a limiting step",
+        "wrong": [
+            { "text": "Yes, it needs a physical product", "why": "It works for services too." },
+            { "text": "Yes, it only applies to finance", "why": "It isn't limited to finance." },
+            {
+                "text": "No, but only because X-rays use equipment",
+                "why": "Equipment isn't the point. Any slow step counts."
+            }
+        ],
+        "explanation": "The Theory of Constraints works for goods and services."
+    },
+    {
+        "id": "q32-4-1",
+        "codeWord": 32,
+        "level": 4,
+        "question": "A call center speeds up its fastest team by 20%. Total calls handled don't change. Why?",
+        "correct": "The slowest step still sets the pace",
+        "wrong": [
+            {
+                "text": "Call centers can't be improved this way",
+                "why": "They can, if you fix the slowest step."
+            },
+            { "text": "Faster teams lower quality", "why": "Nothing here mentions quality." },
+            { "text": "Demand must have fallen", "why": "Nothing here says demand changed." }
+        ],
+        "explanation": "Improving a step that isn't the constraint doesn't help."
+    },
+    {
+        "id": "q32-5-1",
+        "codeWord": 32,
+        "level": 5,
+        "question": "You've found the slowest step and are getting the most out of it. According to the approach, what comes next?",
+        "correct": "Make every other step work at its pace",
+        "wrong": [
+            { "text": "Speed up every step equally", "why": "Speeding up the others only creates waiting." },
+            {
+                "text": "Build stock after the slowest step",
+                "why": "Stock belongs before the slow step, not after."
+            },
+            { "text": "Move on to the fastest step", "why": "The fastest step isn't limiting anything." }
+        ],
+        "explanation": "Identify, exploit, subordinate everything else, then elevate."
+    },
+    {
+        "id": "q33-4-1",
+        "codeWord": 33,
+        "level": 4,
+        "question": "A shop's yearly sales of an item double. Its manager also doubles the size of each order. Is he right?",
+        "correct": "No, the best order grows by less than half",
+        "wrong": [
+            {
+                "text": "Yes, order size and demand move together",
+                "why": "The square root breaks that link."
+            },
+            { "text": "No, the best order should shrink", "why": "More demand never means smaller orders." },
+            { "text": "No, the best order stays the same", "why": "It does grow, just slowly." }
+        ],
+        "explanation": "Demand sits under a square root, so 2× demand means about 1.41× the order."
+    },
+    {
+        "id": "q33-3-1",
+        "codeWord": 33,
+        "level": 3,
+        "question": "Storage gets much more expensive while nothing else changes. What should happen to the size of each order?",
+        "correct": "It should get smaller",
+        "wrong": [
+            {
+                "text": "It should get bigger",
+                "why": "Bigger orders mean more storage, which now costs more."
+            },
+            {
+                "text": "It should stay the same",
+                "why": "Holding cost is in the formula, so it must change."
+            },
+            { "text": "It should double", "why": "That's the wrong direction." }
+        ],
+        "explanation": "Holding cost is on the bottom of the EOQ formula. More expensive to hold means order less at a time."
+    },
+    {
+        "id": "q34-3-1",
+        "codeWord": 34,
+        "level": 3,
+        "question": "Between cutting and sewing, a shop keeps a rack of cut pieces so sewing can continue if cutting stops. What is on the rack?",
+        "correct": "Work-in-process",
+        "wrong": [
+            { "text": "Raw materials" },
+            { "text": "Finished goods" },
+            { "text": "Repair supplies", "why": "Repair supplies fix machines. They aren't sewn." }
+        ],
+        "explanation": "Half-done and between steps: a buffer."
+    },
+    {
+        "id": "q34-4-1",
+        "codeWord": 34,
+        "level": 4,
+        "question": "A plant removes all the partly built units between its stations. The next day, one short stoppage idles the whole line. What did those units provide?",
+        "correct": "Protection between steps",
+        "wrong": [
+            { "text": "Protection against late suppliers", "why": "That's raw material stock." },
+            { "text": "Items ready for customers", "why": "That's finished goods." },
+            { "text": "Parts for fixing machines", "why": "That's MRO." }
+        ],
+        "explanation": "WIP separates steps so one hiccup doesn't spread."
+    },
+    {
+        "id": "q34-5-1",
+        "codeWord": 34,
+        "level": 5,
+        "question": "A plant has bolts in a bin, half-built mowers on carts, boxed mowers by the door, and grease for the machines. In that order, what are they?",
+        "correct": "Raw material, WIP, finished goods, MRO",
+        "wrong": [
+            {
+                "text": "WIP, raw material, finished goods, MRO",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "Raw material, finished goods, WIP, MRO",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "MRO, WIP, finished goods, raw material",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            }
+        ],
+        "explanation": "Unused input, in between, ready to sell, keeps machines running."
+    },
+    {
+        "id": "q35-3-1",
+        "codeWord": 35,
+        "level": 3,
+        "question": "In a meeting, one person argues, \"Every pallet back there is money we could use elsewhere.\" Who is most likely speaking?",
+        "correct": "The finance director",
+        "wrong": [
+            { "text": "The sales director", "why": "Sales wants more stock, not less." },
+            { "text": "The customer service lead", "why": "Service wants stock ready for customers." },
+            { "text": "The IT manager", "why": "IT isn't concerned with pallets." }
+        ],
+        "explanation": "Finance sees stock as tied-up cash."
+    },
+    {
+        "id": "q35-4-1",
+        "codeWord": 35,
+        "level": 4,
+        "question": "One department wants plenty of stock so it never has to turn a buyer away. Another wants as little as possible. Which pairing is right?",
+        "correct": "Sales wants more; finance wants less",
+        "wrong": [
+            {
+                "text": "Finance wants more; sales wants less",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "Customer service wants less; sales wants less",
+                "why": "Both hate turning customers away."
+            },
+            { "text": "IT wants more; finance wants more", "why": "Finance wants less, and IT has no stake." }
+        ],
+        "explanation": "Sales fears lost sales. Finance fears idle cash."
+    },
+    {
+        "id": "q35-5-1",
+        "codeWord": 35,
+        "level": 5,
+        "question": "Cutting average stock by $400,000 raises shortages slightly. Holding stock costs 20% a year. Who is happiest, and how much is saved a year?",
+        "correct": "Finance, $80,000",
+        "wrong": [
+            { "text": "Sales, $80,000", "why": "Sales worries about running out." },
+            { "text": "Finance, $400,000", "why": "That's the stock cut, not the yearly saving." },
+            { "text": "Customer service, $20,000", "why": "Service is worried, and the math is off." }
+        ],
+        "explanation": "0.20 × 400,000 = $80,000. It pleases finance and worries sales."
+    },
+    {
+        "id": "q36-3-1",
+        "codeWord": 36,
+        "level": 3,
+        "question": "A bike maker knows it will build 500 bikes next month. How should it work out how many wheels it needs?",
+        "correct": "Calculate it: 1,000",
+        "wrong": [
+            {
+                "text": "Forecast it from past wheel sales",
+                "why": "You know the bikes, so there's nothing to guess."
+            },
+            { "text": "Ask a panel of experts", "why": "Experts aren't needed for multiplication." },
+            { "text": "Order the same as last month", "why": "Last month's plan may be different." }
+        ],
+        "explanation": "Wheels depend on bikes: 500 × 2."
+    },
+    {
+        "id": "q36-4-1",
+        "codeWord": 36,
+        "level": 4,
+        "question": "A tire company sells tires to car plants for new cars and to drivers as replacements. Which demand has to be forecast?",
+        "correct": "The replacement tires",
+        "wrong": [
+            { "text": "The tires for new cars", "why": "Those are calculated from the car plan." },
+            { "text": "Both, in the same way", "why": "They're different kinds of demand." },
+            { "text": "Neither one", "why": "Drivers' purchases still have to be guessed." }
+        ],
+        "explanation": "New-car tires can be calculated from the build plan. Drivers' purchases come from the market."
+    },
+    {
+        "id": "q36-5-1",
+        "codeWord": 36,
+        "level": 5,
+        "question": "Each lamp needs 1 base, 2 bulbs and 3 screws. The plan is 200 lamps, and 100 bulbs are already on hand. How many bulbs should be ordered, and what kind of demand is this?",
+        "correct": "300; dependent",
+        "wrong": [
+            { "text": "400; dependent", "why": "Subtract the 100 already on hand." },
+            { "text": "300; independent", "why": "Bulbs go inside the lamp, so it's dependent." },
+            { "text": "200; independent", "why": "Wrong on both counts." }
+        ],
+        "explanation": "200 × 2 = 400, minus 100 = 300. Bulbs go inside the lamp."
+    },
+    {
+        "id": "q36-4-2",
+        "codeWord": 36,
+        "level": 4,
+        "question": "Which item's need can be worked out without any forecast of its own, once the build plan is set?",
+        "correct": "The seat inside a tractor",
+        "wrong": [
+            { "text": "The tractor", "why": "It's sold to customers, so forecast it." },
+            { "text": "A tube of toothpaste", "why": "It's sold to customers." },
+            { "text": "A home printer", "why": "It's sold to customers." }
+        ],
+        "explanation": "It goes inside something else, so it's dependent."
+    },
+    {
+        "id": "q37-3-1",
+        "codeWord": 37,
+        "level": 3,
+        "question": "A port closure means parts that normally take 12 days now take 26. What has changed?",
+        "correct": "The wait from order to arrival",
+        "wrong": [
+            { "text": "The number of parts needed", "why": "You still need the same number." },
+            { "text": "The cost of placing an order", "why": "Placing an order costs the same." },
+            { "text": "The accuracy of the sales forecast", "why": "Sales didn't change." }
+        ],
+        "explanation": "That wait is the lead time."
+    },
+    {
+        "id": "q37-4-1",
+        "codeWord": 37,
+        "level": 4,
+        "question": "A store hasn't changed its sales, order size or supplier. It still runs out, because deliveries started arriving later. What should it adjust first?",
+        "correct": "The stock level at which it reorders",
+        "wrong": [
+            { "text": "The price of the item", "why": "Price isn't causing late deliveries." },
+            { "text": "The number of items it sells", "why": "Selling less isn't the fix." },
+            { "text": "The brand it carries", "why": "The brand isn't the problem." }
+        ],
+        "explanation": "Longer lead time means reordering earlier."
+    },
+    {
+        "id": "q37-5-1",
+        "codeWord": 37,
+        "level": 5,
+        "question": "Daily sales are 40 units and the wait for delivery grows from 5 to 8 days. With no safety stock, how does the reorder point change?",
+        "correct": "From 200 to 320",
+        "wrong": [
+            { "text": "From 200 to 240", "why": "Only one extra day was added. Three were." },
+            { "text": "From 45 to 48", "why": "Multiply, don't add." },
+            { "text": "It doesn't change", "why": "A longer wait always raises it." }
+        ],
+        "explanation": "40 × 5 = 200. 40 × 8 = 320."
+    },
+    {
+        "id": "q39-3-1",
+        "codeWord": 39,
+        "level": 3,
+        "question": "A team decides how the company will balance next year's demand with its supply before anyone buys or builds. Which part of the supply chain model is it doing?",
+        "correct": "Plan",
+        "wrong": [{ "text": "Source" }, { "text": "Make" }, { "text": "Deliver" }],
+        "explanation": "Strategy and balancing come first."
+    },
+    {
+        "id": "q39-4-1",
+        "codeWord": 39,
+        "level": 4,
+        "question": "\"We chose which suppliers to sign.\" \"We set the direction the whole chain will follow.\" In the supply chain operations model, these two statements are:",
+        "correct": "Source, then plan",
+        "wrong": [
+            {
+                "text": "Plan, then source",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            { "text": "Source, then make", "why": "Setting direction isn't producing." },
+            { "text": "Plan, then deliver", "why": "Choosing suppliers isn't planning." }
+        ],
+        "explanation": "Choosing suppliers is buying. Setting direction is planning."
+    },
+    {
+        "id": "q39-5-1",
+        "codeWord": 39,
+        "level": 5,
+        "question": "A chain has reliable suppliers, efficient plants and fast trucks, but each pulls in a different direction and stock is always wrong. Which function is weakest?",
+        "correct": "Plan",
+        "wrong": [{ "text": "Source" }, { "text": "Make" }, { "text": "Deliver" }],
+        "explanation": "The doing parts are fine. What's missing is the strategy tying them together."
+    },
+    {
+        "id": "q41-3-1",
+        "codeWord": 41,
+        "level": 3,
+        "question": "A supplier's parts suddenly cost 18% more because its country's currency jumped. What type of risk is this?",
+        "correct": "Economic",
+        "wrong": [
+            { "text": "Capacity", "why": "The supplier can still make enough." },
+            { "text": "Logistics", "why": "Nothing stopped the goods from moving." },
+            { "text": "Infrastructure", "why": "Roads, power and IT are fine." }
+        ],
+        "explanation": "Currency, tax and price are economic causes."
+    },
+    {
+        "id": "q41-4-1",
+        "codeWord": 41,
+        "level": 4,
+        "question": "Trucks of flowers wait at a border. The roads are clear, the drivers are ready and the grower has plenty. A new import duty was announced overnight. What kind of risk is this?",
+        "correct": "Economic",
+        "wrong": [
+            { "text": "Logistics", "why": "The delay is the symptom. The duty is the cause." },
+            { "text": "Infrastructure", "why": "The roads are clear." },
+            { "text": "Capacity", "why": "The grower has plenty." }
+        ],
+        "explanation": "The symptom is a delay, but the cause is a duty."
+    },
+    {
+        "id": "q41-5-1",
+        "codeWord": 41,
+        "level": 5,
+        "question": "Match the causes to the risks: a tariff rise, a drivers' strike, a power grid failure, a supplier at full output.",
+        "correct": "Economic, logistics, infrastructure, capacity",
+        "wrong": [
+            {
+                "text": "Logistics, economic, capacity, infrastructure",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "Economic, capacity, infrastructure, logistics",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "Infrastructure, logistics, economic, capacity",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            }
+        ],
+        "explanation": "Go by the cause each time."
+    },
+    {
+        "id": "q42-3-1",
+        "codeWord": 42,
+        "level": 3,
+        "question": "A cement maker wants one number to show it is becoming a better neighbor to the planet. Which should it publish?",
+        "correct": "Power used per ton made",
+        "wrong": [
+            { "text": "Profit per ton made", "why": "Profit is a money measure." },
+            { "text": "Days to fill an order", "why": "Days is a speed measure." },
+            { "text": "Return on its newest kiln", "why": "Return is a money measure." }
+        ],
+        "explanation": "Using less energy is an environmental result."
+    },
+    {
+        "id": "q42-4-1",
+        "codeWord": 42,
+        "level": 4,
+        "question": "A shipping firm reports cheaper routes, faster delivery and higher returns, and calls it \"our sustainability results.\" What is missing?",
+        "correct": "Any measure of environmental impact",
+        "wrong": [
+            { "text": "Any measure of cost", "why": "Cheaper routes is a cost measure." },
+            { "text": "Any measure of time", "why": "Faster delivery is a time measure." },
+            { "text": "Any measure of investment", "why": "Higher returns is an investment measure." }
+        ],
+        "explanation": "Those are all business metrics."
+    },
+    {
+        "id": "q42-5-1",
+        "codeWord": 42,
+        "level": 5,
+        "question": "A plant used 500 MWh to make 1,000 tons last year and 540 MWh to make 1,200 tons this year. Did its environmental efficiency improve?",
+        "correct": "Yes, energy per ton fell from 0.50 to 0.45",
+        "wrong": [
+            { "text": "No, total energy use went up", "why": "Total rose, but output rose more." },
+            { "text": "No, energy per ton rose from 0.45 to 0.50", "why": "Backward: it fell." },
+            {
+                "text": "It can't be judged without the profit",
+                "why": "Profit isn't needed to judge energy use."
+            }
+        ],
+        "explanation": "500 ÷ 1,000 = 0.50. 540 ÷ 1,200 = 0.45."
+    },
+    {
+        "id": "q43-3-1",
+        "codeWord": 43,
+        "level": 3,
+        "question": "Within an hour, a grocer learns which farm, field and harvest day a bad batch of spinach came from. What does its chain have?",
+        "correct": "The ability to see and trace",
+        "wrong": [
+            { "text": "The ability to recover", "why": "Recovery is resilience." },
+            { "text": "The ability to fill orders fast", "why": "That's responsiveness." },
+            { "text": "The ability to change volume", "why": "That's flexibility." }
+        ],
+        "explanation": "Tracing back needs visibility."
+    },
+    {
+        "id": "q43-4-1",
+        "codeWord": 43,
+        "level": 4,
+        "question": "After an earthquake, one firm was back to normal in a week. Another knew within minutes which parts were stuck where, but took months to recover. What was the second firm good at?",
+        "correct": "Visibility",
+        "wrong": [{ "text": "Resilience" }, { "text": "Agility" }, { "text": "Responsiveness" }],
+        "explanation": "It could see but not bounce back."
+    },
+    {
+        "id": "q43-5-1",
+        "codeWord": 43,
+        "level": 5,
+        "question": "A carmaker must recall only the 312 cars with faulty airbags, not all 90,000. Which capability makes that possible, and what is the benefit?",
+        "correct": "Visibility; a much smaller recall",
+        "wrong": [
+            { "text": "Agility; a faster new design", "why": "Agility is reacting fast, not tracing." },
+            { "text": "Resilience; no recall needed", "why": "Resilience is recovering afterward." },
+            { "text": "Responsiveness; faster car orders", "why": "Responsiveness is filling orders." }
+        ],
+        "explanation": "Tracing each part limits the damage."
+    },
+    {
+        "id": "q44-3-1",
+        "codeWord": 44,
+        "level": 3,
+        "question": "A new hire is responsible for how goods move between sites and where they're kept. Which field is she in?",
+        "correct": "Logistics",
+        "wrong": [
+            { "text": "Advertising", "why": "That's promotion." },
+            { "text": "Purchasing", "why": "That's buying." },
+            { "text": "Demand planning", "why": "That's predicting sales." }
+        ],
+        "explanation": "Moving and storing."
+    },
+    {
+        "id": "q44-4-1",
+        "codeWord": 44,
+        "level": 4,
+        "question": "Which of these problems belongs on a logistics manager's desk?",
+        "correct": "Pallets sit too long between the dock and the shelf",
+        "wrong": [
+            { "text": "A supplier wants a new contract price", "why": "That's purchasing." },
+            { "text": "Shoppers don't know the brand", "why": "That's marketing." },
+            { "text": "The sales forecast was too high", "why": "That's demand planning." }
+        ],
+        "explanation": "It's about how material flows."
+    },
+    {
+        "id": "q44-5-1",
+        "codeWord": 44,
+        "level": 5,
+        "question": "Two firms buy, make and sell the same goods at the same prices. One ships half-empty trucks and stores goods twice. Which function should it fix, and what is that function managing badly?",
+        "correct": "Logistics; the flow of material",
+        "wrong": [
+            { "text": "Purchasing; the choice of suppliers", "why": "They buy the same goods." },
+            { "text": "Marketing; the demand for goods", "why": "They sell the same goods." },
+            { "text": "Planning; the size of the market", "why": "Market size isn't the difference." }
+        ],
+        "explanation": "Transport and storage are material flow."
+    },
+    {
+        "id": "q45-3-1",
+        "codeWord": 45,
+        "level": 3,
+        "question": "Shoppers buy 5% more soup. The store orders 10% more, the wholesaler 20% more and the factory 40% more. What is happening?",
+        "correct": "Orders swell as they move upstream",
+        "wrong": [
+            { "text": "Deliveries are being combined", "why": "That's consolidation." },
+            { "text": "Trucks are returning full", "why": "That's a backhaul." },
+            { "text": "The forecast is being averaged", "why": "Averaging would shrink the swings." }
+        ],
+        "explanation": "That growing swing is the bullwhip effect."
+    },
+    {
+        "id": "q45-4-1",
+        "codeWord": 45,
+        "level": 4,
+        "question": "Which action would best calm wild swings in a factory's orders when shoppers are actually buying steadily?",
+        "correct": "Share store sales data with every stage",
+        "wrong": [
+            {
+                "text": "Tell each stage to hold more extra stock",
+                "why": "That padding is what causes the swings."
+            },
+            { "text": "Order less often in larger lots", "why": "Bigger, rarer orders make swings worse." },
+            { "text": "Add another warehouse between stages", "why": "Another stage adds more distortion." }
+        ],
+        "explanation": "Padding at each stage causes the swings. Shared true demand removes the guessing."
+    },
+    {
+        "id": "q45-5-1",
+        "codeWord": 45,
+        "level": 5,
+        "question": "Store sales are 100 a week. Each of three stages adds 10% to the order it receives, just to be safe. What does the last stage order, and what is this called?",
+        "correct": "About 133; bullwhip effect",
+        "wrong": [
+            {
+                "text": "130; backorder",
+                "why": "Each 10% builds on the last one, and this isn't a backorder."
+            },
+            { "text": "110; bullwhip effect", "why": "That's only the first stage." },
+            { "text": "About 133; consolidation", "why": "Right number, wrong name." }
+        ],
+        "explanation": "100 × 1.1 × 1.1 × 1.1 ≈ 133. Small padding compounds."
+    },
+    {
+        "id": "q46-3-1",
+        "codeWord": 46,
+        "level": 3,
+        "question": "A producer needs to move millions of liters of crude oil from one fixed point to another every day for 30 years. How should it go?",
+        "correct": "Pipeline",
+        "wrong": [{ "text": "Truck" }, { "text": "Rail" }, { "text": "Air" }],
+        "explanation": "It flows, it's nonstop and the route never changes."
+    },
+    {
+        "id": "q46-4-1",
+        "codeWord": 46,
+        "level": 4,
+        "question": "A pump-and-pipe system is cheap to run. Why would a furniture company still not use one?",
+        "correct": "It only carries things that flow",
+        "wrong": [
+            { "text": "It's slower than a ship", "why": "Speed isn't what rules it out." },
+            { "text": "It needs a driver for each load", "why": "Pipes don't need drivers." },
+            { "text": "It can't cross a city", "why": "Pipes run under cities." }
+        ],
+        "explanation": "Pipelines suit liquids and gases."
+    },
+    {
+        "id": "q46-5-1",
+        "codeWord": 46,
+        "level": 5,
+        "question": "Match the best mode: heart valves needed tonight, coal across a continent, natural gas from a field, couches to homes.",
+        "correct": "Air, rail, pipeline, truck",
+        "wrong": [
+            {
+                "text": "Truck, rail, pipeline, air",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "Air, pipeline, rail, truck",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "Rail, truck, pipeline, air",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            }
+        ],
+        "explanation": "Urgent, bulk, flows, door to door."
+    },
+    {
+        "id": "q47-3-1",
+        "codeWord": 47,
+        "level": 3,
+        "question": "After dropping off furniture, a driver picks up lumber near the drop-off and brings it home. What did he avoid?",
+        "correct": "Driving back empty",
+        "wrong": [
+            { "text": "Mixing small loads", "why": "That's consolidation." },
+            { "text": "Running out of stock", "why": "That's a stockout." },
+            { "text": "Storing goods at a dock", "why": "That's cross-docking." }
+        ],
+        "explanation": "A paid load on the return trip is a backhaul."
+    },
+    {
+        "id": "q47-4-1",
+        "codeWord": 47,
+        "level": 4,
+        "question": "One truck takes five small customers' boxes in a single full load. Another delivers paint and returns with tiles. Which terms fit?",
+        "correct": "Consolidation, then backhaul",
+        "wrong": [
+            {
+                "text": "Backhaul, then consolidation",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            {
+                "text": "Cross-docking, then backorder",
+                "why": "Nothing is moved dock to dock or out of stock."
+            },
+            { "text": "Backorder, then consolidation", "why": "Nothing is out of stock." }
+        ],
+        "explanation": "Combining loads versus filling the return trip."
+    },
+    {
+        "id": "q47-5-1",
+        "codeWord": 47,
+        "level": 5,
+        "question": "A round trip costs $800. A driver earns $1,000 going out. A return load would pay $350 and add $50 of cost. What happens to profit if he takes it?",
+        "correct": "It rises from $200 to $500",
+        "wrong": [
+            { "text": "It rises from $200 to $550", "why": "Forgets the extra $50 of cost." },
+            { "text": "It falls from $200 to $150", "why": "The return load adds profit." },
+            { "text": "It stays at $200", "why": "$350 of income for $50 of cost changes it." }
+        ],
+        "explanation": "Profit goes from 1,000 − 800 = 200 to 1,350 − 850 = 500."
+    },
+    {
+        "id": "x31-5-1",
+        "codeWord": 31,
+        "level": 5,
+        "question": "A café serves 30 customers an hour, and each spends 20 minutes inside. On average, how many are inside?",
+        "correct": "10",
+        "wrong": [
+            { "text": "600", "why": "That mixes hours and minutes." },
+            { "text": "90", "why": "30 × 1/3, not × 3." },
+            { "text": "1.5", "why": "That divides the wrong way." }
+        ],
+        "explanation": "Little's Law: 30 per hour × 1/3 hour = 10.",
+        "termIds": ["little"]
+    },
+    {
+        "id": "x32-4-1",
+        "codeWord": 32,
+        "level": 4,
+        "question": "Management celebrates because the step after the slowest one is now 50% faster. What changes for the whole line?",
+        "correct": "Nothing, except more idle time there",
+        "wrong": [
+            { "text": "Output rises by 50%", "why": "The slowest step still limits output." },
+            { "text": "The slowest step speeds up", "why": "Nothing was done to the slowest step." },
+            { "text": "Output rises by 25%", "why": "Any gain needs the slowest step to improve." }
+        ],
+        "explanation": "Improving a non-constraint only creates waiting.",
+        "termIds": ["toc", "bneck"]
+    },
+    {
+        "id": "x30-5-1",
+        "codeWord": 30,
+        "level": 5,
+        "question": "A bakery's oven handles 80 loaves an hour, and demand is 76. The manager is proud it's 95% busy. What should worry her?",
+        "correct": "There's almost no cushion for a surprise",
+        "wrong": [
+            { "text": "Utilization is too low", "why": "95% is very high." },
+            { "text": "The oven isn't the slowest step", "why": "Nothing says another step is slower." },
+            { "text": "Demand is above capacity", "why": "76 is below 80." }
+        ],
+        "explanation": "76 ÷ 80 = 95%. High utilization leaves little safety capacity, and lines build quickly.",
+        "termIds": ["util", "safecap"]
+    },
+    {
+        "id": "x32-5-1",
+        "codeWord": 32,
+        "level": 5,
+        "question": "The constraint costs $1,000 for each hour it stops. The next step costs $50 an hour. A $400 repair could save one hour at either one. Where should it go?",
+        "correct": "The constraint",
+        "wrong": [
+            { "text": "The next step", "why": "An hour there is worth only $50." },
+            { "text": "Split it between both", "why": "Half a fix saves neither hour." },
+            { "text": "Neither one", "why": "$400 to save $1,000 is worth it." }
+        ],
+        "explanation": "An hour lost at the constraint is lost for the whole system.",
+        "termIds": ["toc"]
+    },
+    {
+        "id": "x38-5-1",
+        "codeWord": 38,
+        "level": 5,
+        "question": "A store sells 50 units a day, delivery takes 6 days, and it keeps 80 units just in case. When should it reorder?",
+        "correct": "When stock falls to 380",
+        "wrong": [
+            { "text": "When stock falls to 300", "why": "Leaves out the 80 cushion." },
+            { "text": "When stock falls to 80", "why": "That's only the cushion." },
+            { "text": "When stock falls to 130", "why": "Adds one day, not six." }
+        ],
+        "explanation": "50 × 6 + 80 = 380.",
+        "termIds": ["rop", "sstock"]
+    },
+    {
+        "id": "x33-5-1",
+        "codeWord": 33,
+        "level": 5,
+        "question": "Two clinics stock gloves. One orders 500 whenever the count hits 200. The other checks every Friday and tops up to 900. Which systems are these?",
+        "correct": "Fixed quantity, then fixed period",
+        "wrong": [
+            {
+                "text": "Fixed period, then fixed quantity",
+                "why": "You have it backward or in the wrong order. Match each clue one at a time."
+            },
+            { "text": "Both fixed quantity", "why": "The second goes by the calendar." },
+            { "text": "Both fixed period", "why": "The first goes by the count." }
+        ],
+        "explanation": "Same amount with varying timing versus same timing with varying amount.",
+        "termIds": ["fqs", "fps"]
+    },
+    {
+        "id": "x35-5-1",
+        "codeWord": 35,
+        "level": 5,
+        "question": "Cost of goods sold is $1.2 million and average stock is $200,000. How many times does the stock turn over, and who would like a higher number?",
+        "correct": "6; finance",
+        "wrong": [
+            { "text": "6; customer service", "why": "Service prefers more stock, so lower turns." },
+            { "text": "2.4; finance", "why": "Recheck: 1,200,000 ÷ 200,000." },
+            { "text": "12; sales", "why": "Recheck the division, and sales prefers more stock." }
+        ],
+        "explanation": "1,200,000 ÷ 200,000 = 6. Higher turns mean less cash tied up.",
+        "termIds": ["itur"]
+    },
+    {
+        "id": "x36-4-1",
+        "codeWord": 36,
+        "level": 4,
+        "question": "A few items make up most of a warehouse's money, and thousands of others make up almost none. How should it divide its attention?",
+        "correct": "Tight control on the few, simple rules for the rest",
+        "wrong": [
+            { "text": "Equal control for every item", "why": "Wastes effort on cheap items." },
+            { "text": "Tight control on the thousands", "why": "Backward: those hold little money." },
+            { "text": "Control by order of arrival", "why": "Arrival order says nothing about value." }
+        ],
+        "explanation": "ABC analysis.",
+        "termIds": ["abc"]
+    },
+    {
+        "id": "x37-4-1",
+        "codeWord": 37,
+        "level": 4,
+        "question": "A bakery buys pumpkins for one weekend. Leftovers are worthless and shortages lose sales. Which kind of decision is this?",
+        "correct": "A single-period order",
+        "wrong": [
+            { "text": "A fixed-period review", "why": "There's only one period." },
+            { "text": "A quantity discount" },
+            { "text": "A reorder point" }
+        ],
+        "explanation": "One chance to order: the newsvendor problem.",
+        "termIds": ["newsv"]
+    },
+    {
+        "id": "x36-5-1",
+        "codeWord": 36,
+        "level": 5,
+        "question": "The schedule calls for 120 tables. Each takes 4 legs. There are 100 legs on hand and 60 already on order. How many more legs are needed?",
+        "correct": "320",
+        "wrong": [
+            { "text": "480", "why": "Subtract what you have and what's coming." },
+            { "text": "380", "why": "Forgets the 60 on order." },
+            { "text": "540", "why": "Adds the 60. Subtract it." }
+        ],
+        "explanation": "120 × 4 = 480. 480 − 100 − 60 = 320.",
+        "termIds": ["mrp", "bom"]
+    },
+    {
+        "id": "x45-4-1",
+        "codeWord": 45,
+        "level": 4,
+        "question": "A soup maker offers a huge discount every March. Stores stock up, then buy nothing for months, and the plant swings between overtime and idle. What is the cause?",
+        "correct": "Its own price promotion",
+        "wrong": [
+            { "text": "Its natural demand cycle", "why": "Eaters didn't change. The discount did." },
+            { "text": "Its slow trucks", "why": "Trucks don't create yearly swings." },
+            { "text": "Its number of stores", "why": "Store count doesn't create swings." }
+        ],
+        "explanation": "Promotions cause forward buying, a classic driver of the bullwhip effect.",
+        "termIds": ["bullw"]
+    },
+    {
+        "id": "x40-5-1",
+        "codeWord": 40,
+        "level": 5,
+        "question": "Inventory sits 45 days, customers pay in 30 and the firm pays suppliers in 50. How many days is its cash tied up?",
+        "correct": "25",
+        "wrong": [
+            { "text": "125", "why": "Adds payables. Subtract them." },
+            { "text": "65", "why": "Uses only some of the numbers." },
+            { "text": "35", "why": "Recheck: 45 + 30 − 50." }
+        ],
+        "explanation": "45 + 30 − 50 = 25.",
+        "termIds": ["c2c"]
+    },
+    {
+        "id": "x47-4-1",
+        "codeWord": 47,
+        "level": 4,
+        "question": "Trucks arrive at 6 a.m., and by 9 a.m. the goods have left on other trucks. Nothing went on a shelf. What is this?",
+        "correct": "Cross-docking",
+        "wrong": [{ "text": "Backhaul" }, { "text": "Consolidation" }, { "text": "Postponement" }],
+        "explanation": "Dock to dock with almost no storage.",
+        "termIds": ["crossd"]
+    },
+    {
+        "id": "x44-5-1",
+        "codeWord": 44,
+        "level": 5,
+        "question": "An online shoe seller takes back 30% of what it sells. Which part of its operation needs the most design attention that a normal store might ignore?",
+        "correct": "Moving goods back from customers",
+        "wrong": [
+            { "text": "Sending ads to customers", "why": "Every store advertises." },
+            { "text": "Choosing raw materials", "why": "It sells shoes. It doesn't make them." },
+            { "text": "Building to forecast", "why": "Every store forecasts." }
+        ],
+        "explanation": "Reverse logistics.",
+        "termIds": ["revlog", "ecom"]
+    },
+    {
+        "id": "x46-5-1",
+        "codeWord": 46,
+        "level": 5,
+        "question": "A shipment can go by air for $9,000 in 2 days or by sea for $2,000 in 30 days. Holding it in transit costs $300 a day. Which has the lower total cost?",
+        "correct": "Air, $9,600",
+        "wrong": [
+            { "text": "Sea, $2,000", "why": "Leaves out 30 days of holding cost." },
+            { "text": "Sea, $11,000", "why": "Right total for sea, but it's the higher one." },
+            { "text": "Air, $9,000", "why": "Leaves out 2 days of holding cost." }
+        ],
+        "explanation": "Air: 9,000 + 600 = 9,600. Sea: 2,000 + 9,000 = 11,000.",
+        "termIds": ["airm", "water"]
+    },
+    {
+        "id": "x43-4-1",
+        "codeWord": 43,
+        "level": 4,
+        "question": "A firm hires a company to run its warehouses and trucks. It still owns the goods. What did it hire, and what does it risk losing?",
+        "correct": "A third-party logistics provider; some control",
+        "wrong": [
+            { "text": "A freight pipeline; flexibility", "why": "A pipeline carries liquids." },
+            { "text": "A wholesaler; ownership of the goods", "why": "It still owns the goods." },
+            { "text": "A certifier; its ISO status", "why": "Nobody was certified." }
+        ],
+        "explanation": "A 3PL. Outsourcing trades control for expertise and cost.",
+        "termIds": ["tpl", "outsrc"]
+    },
+    {
+        "id": "x39-4-1",
+        "codeWord": 39,
+        "level": 4,
+        "question": "A buyer lets its supplier watch the shelf and decide when to refill. Orders become smoother for both. What is this?",
+        "correct": "Vendor-managed inventory",
+        "wrong": [
+            { "text": "Single sourcing" },
+            { "text": "A fixed-period system" },
+            { "text": "Forward integration" }
+        ],
+        "explanation": "The supplier manages the stock, which also dampens the bullwhip.",
+        "termIds": ["vmi"]
+    },
+    {
+        "id": "i45-4-1",
+        "codeWord": 45,
+        "level": 4,
+        "question": "A new analyst is asked for \"late orders by carrier\" from 40,000 rows, in ten minutes. Which tool should she open?",
+        "correct": "A pivot table",
+        "wrong": [
+            { "text": "A Gantt chart", "why": "That shows tasks on a calendar." },
+            { "text": "A fishbone diagram", "why": "That explores causes." },
+            { "text": "A bill of materials", "why": "That lists parts in a product." }
+        ],
+        "explanation": "A pivot table groups and counts thousands of rows in seconds.",
+        "termIds": ["pivot"]
+    },
+    {
+        "id": "i36-3-1",
+        "codeWord": 36,
+        "level": 3,
+        "question": "A shirt comes in 3 sizes and 4 colors. How many SKUs does the store need?",
+        "correct": "12",
+        "wrong": [
+            { "text": "7", "why": "Add is wrong here. Every size comes in every color." },
+            { "text": "1", "why": "One code couldn't tell a small red from a large blue." },
+            { "text": "4", "why": "That counts the colors and forgets the sizes." }
+        ],
+        "explanation": "Each size and color pair gets its own code: 3 × 4 = 12.",
+        "termIds": ["sku"]
+    },
+    {
+        "id": "i43-4-1",
+        "codeWord": 43,
+        "level": 4,
+        "question": "Your store and a rival sell the same cereal. Which number under the barcode is the same in both, and which one is different?",
+        "correct": "GTIN is the same; the SKU is different",
+        "wrong": [
+            { "text": "SKU is the same; the GTIN is different", "why": "Backward." },
+            { "text": "Both are the same", "why": "Each company makes up its own SKUs." },
+            { "text": "Both are different", "why": "The GTIN belongs to the product, whoever sells it." }
+        ],
+        "explanation": "A GTIN is worldwide. A SKU is each company's own code.",
+        "termIds": ["gtin", "sku"]
+    },
+    {
+        "id": "i43-4-2",
+        "codeWord": 43,
+        "level": 4,
+        "question": "A pallet goes missing between two warehouses. Which identifier was made to track that one pallet?",
+        "correct": "SSCC",
+        "wrong": [
+            { "text": "UPC", "why": "That identifies the product, not this pallet." },
+            { "text": "SKU", "why": "That identifies a kind of item." },
+            { "text": "GLN", "why": "That identifies a place." }
+        ],
+        "explanation": "It gives each shipping unit its own number.",
+        "termIds": ["sscc"]
+    },
+    {
+        "id": "i34-3-1",
+        "codeWord": 34,
+        "level": 3,
+        "question": "A warehouse counts aisle 1 today, aisle 2 tomorrow and so on, and never shuts down for a yearly count. What is this called?",
+        "correct": "Cycle counting",
+        "wrong": [
+            { "text": "Cross-docking", "why": "That's moving goods dock to dock." },
+            { "text": "Slotting", "why": "That's choosing where items live." },
+            { "text": "Kitting", "why": "That's packing parts together as a set." }
+        ],
+        "explanation": "A little counting every day keeps records right.",
+        "termIds": ["cycct"]
+    },
+    {
+        "id": "i37-4-1",
+        "codeWord": 37,
+        "level": 4,
+        "question": "The system says 200 razors. The shelf has 188. Nothing was sold. What is the gap called?",
+        "correct": "Shrinkage",
+        "wrong": [
+            { "text": "Backorder", "why": "That's an order waiting for stock." },
+            { "text": "Safety stock", "why": "That's extra stock on purpose." },
+            { "text": "Lead time", "why": "That's waiting time." }
+        ],
+        "explanation": "Missing stock from theft, damage or mistakes.",
+        "termIds": ["shrink"]
+    },
+    {
+        "id": "i34-4-1",
+        "codeWord": 34,
+        "level": 4,
+        "question": "A pharmacy always ships the pills that expire soonest, even if they arrived last. Which rule is it using?",
+        "correct": "FEFO",
+        "wrong": [
+            { "text": "FIFO", "why": "FIFO goes by arrival. These arrived last." },
+            { "text": "LIFO", "why": "LIFO ignores the expiry date." },
+            { "text": "EOQ", "why": "EOQ is an order size." }
+        ],
+        "explanation": "First expired, first out: the date on the label decides.",
+        "termIds": ["fefo", "fifo"]
+    },
+    {
+        "id": "i33-4-1",
+        "codeWord": 33,
+        "level": 4,
+        "question": "You need 300 mugs. The factory won't sell fewer than 1,000. What are you running into?",
+        "correct": "A minimum order quantity",
+        "wrong": [
+            {
+                "text": "An economic order quantity",
+                "why": "That's your cheapest order size, not their rule."
+            },
+            { "text": "A reorder point", "why": "That's when to order." },
+            { "text": "A quantity on hand", "why": "That's what you have now." }
+        ],
+        "explanation": "MOQ is the supplier's rule. EOQ is your own best size.",
+        "termIds": ["moq", "eoq"]
+    },
+    {
+        "id": "i35-4-1",
+        "codeWord": 35,
+        "level": 4,
+        "question": "Bolts sit in your plant, but you only pay when you use one. Until then, who owns them?",
+        "correct": "The supplier, under consignment",
+        "wrong": [
+            {
+                "text": "You, because they're in your building",
+                "why": "Location doesn't decide ownership here."
+            },
+            { "text": "The carrier, until you sign", "why": "The carrier never owns the goods." },
+            { "text": "Nobody, until they're counted", "why": "Goods always have an owner." }
+        ],
+        "explanation": "With consignment, ownership passes when you use the item.",
+        "termIds": ["consign"]
+    },
+    {
+        "id": "i47-3-1",
+        "codeWord": 47,
+        "level": 3,
+        "question": "Your 3 pallets share a trailer with five other companies' freight. What did you book?",
+        "correct": "LTL",
+        "wrong": [
+            { "text": "FTL", "why": "FTL means the whole trailer is yours." },
+            { "text": "Parcel", "why": "Parcel is for small boxes." },
+            { "text": "Intermodal", "why": "Intermodal means one container on several kinds of transport." }
+        ],
+        "explanation": "Less than truckload: you pay for part of the trailer.",
+        "termIds": ["ltl"]
+    },
+    {
+        "id": "i46-4-1",
+        "codeWord": 46,
+        "level": 4,
+        "question": "One sealed container crosses the ocean by ship, rides a train and finishes on a truck. Nobody opens it. What is this?",
+        "correct": "Intermodal shipping",
+        "wrong": [
+            { "text": "Cross-docking", "why": "Cross-docking moves goods between trucks." },
+            { "text": "Less than truckload", "why": "That's sharing a trailer." },
+            { "text": "Backhaul", "why": "That's a load on the return trip." }
+        ],
+        "explanation": "Several modes, one container.",
+        "termIds": ["intermod"]
+    },
+    {
+        "id": "i44-3-1",
+        "codeWord": 44,
+        "level": 3,
+        "question": "The driver signs one paper that proves he took 12 pallets and must deliver them. What is it?",
+        "correct": "Bill of lading",
+        "wrong": [
+            { "text": "Purchase order", "why": "That's your order to the supplier." },
+            { "text": "Packing list", "why": "That says what's in the boxes." },
+            { "text": "Invoice", "why": "That asks for payment." }
+        ],
+        "explanation": "It is both a receipt and a contract with the carrier.",
+        "termIds": ["bol"]
+    },
+    {
+        "id": "i44-4-1",
+        "codeWord": 44,
+        "level": 4,
+        "question": "A receiving team knows at 9 a.m. exactly what a 2 p.m. truck will bring. Which message told them?",
+        "correct": "ASN",
+        "wrong": [
+            { "text": "POD", "why": "Proof of delivery comes after." },
+            { "text": "BOL", "why": "The bill of lading travels with the driver." },
+            { "text": "RFQ", "why": "That asks for a price." }
+        ],
+        "explanation": "An advance ship notice arrives before the goods.",
+        "termIds": ["asn"]
+    },
+    {
+        "id": "i40-4-1",
+        "codeWord": 40,
+        "level": 4,
+        "question": "A supplier delivers on the right day but sends 95 of the 100 cases. Did it meet OTIF?",
+        "correct": "No, because it wasn't in full",
+        "wrong": [
+            { "text": "Yes, because it was on time", "why": "On time is only half of it." },
+            { "text": "Yes, because 95% is close enough", "why": "In full means all of it." },
+            { "text": "It depends on the price", "why": "Price has nothing to do with it." }
+        ],
+        "explanation": "On time AND in full. Both must be true.",
+        "termIds": ["otif"]
+    },
+    {
+        "id": "i44-5-1",
+        "codeWord": 44,
+        "level": 5,
+        "question": "Your container sat at the port six days too long. Later, a truck driver waited four hours at your dock. Which two charges will you see?",
+        "correct": "Demurrage, then detention",
+        "wrong": [
+            { "text": "Detention, then demurrage", "why": "Backward." },
+            { "text": "Fuel surcharge, then demurrage", "why": "Fuel surcharge follows diesel prices." },
+            { "text": "Duty, then detention", "why": "Duty is an import tax, not a delay fee." }
+        ],
+        "explanation": "Port or terminal = demurrage. Truck held at your site = detention.",
+        "termIds": ["demur", "deten"]
+    },
+    {
+        "id": "i41-4-1",
+        "codeWord": 41,
+        "level": 4,
+        "question": "A contract says \"FOB Shanghai.\" The container falls overboard halfway across the Pacific. Whose loss is it?",
+        "correct": "The buyer's",
+        "wrong": [
+            { "text": "The seller's", "why": "The seller's risk ended at loading." },
+            {
+                "text": "The carrier's, always",
+                "why": "Carrier liability is limited and is a separate matter."
+            },
+            { "text": "The port's", "why": "The port's job was done." }
+        ],
+        "explanation": "Under FOB, risk passes once the goods are on the ship.",
+        "termIds": ["fob", "incot"]
+    },
+    {
+        "id": "i41-5-1",
+        "codeWord": 41,
+        "level": 5,
+        "question": "Which pair goes from the seller doing the least to the seller doing the most?",
+        "correct": "EXW, then DDP",
+        "wrong": [
+            { "text": "DDP, then EXW", "why": "Backward." },
+            { "text": "CIF, then EXW", "why": "CIF asks more of the seller than EXW." },
+            { "text": "DDP, then FOB", "why": "Backward: DDP is the most." }
+        ],
+        "explanation": "Ex Works: the buyer collects. Delivered Duty Paid: the seller does everything.",
+        "termIds": ["exw", "ddp"]
+    },
+    {
+        "id": "i41-4-2",
+        "codeWord": 41,
+        "level": 4,
+        "question": "An importer needs to know the tax rate on leather boots. What must it look up first?",
+        "correct": "The product's HTS code",
+        "wrong": [
+            { "text": "The product's SKU", "why": "That's an in-house code." },
+            { "text": "The carrier's rate card", "why": "That shows freight prices." },
+            { "text": "The supplier's DUNS number", "why": "That identifies a company." }
+        ],
+        "explanation": "The tariff code classifies the product and sets its duty.",
+        "termIds": ["hts"]
+    },
+    {
+        "id": "i39-4-1",
+        "codeWord": 39,
+        "level": 4,
+        "question": "Sales promises 10,000 units. The plant says 8,000. Finance planned for 9,000. Which monthly process settles this?",
+        "correct": "Sales and operations planning",
+        "wrong": [
+            {
+                "text": "Material requirements planning",
+                "why": "MRP calculates parts after the plan is set."
+            },
+            { "text": "Cycle counting", "why": "That counts stock." },
+            { "text": "Rough-cut capacity planning", "why": "That's a quick check on key machines." }
+        ],
+        "explanation": "S&OP brings every department to one agreed plan.",
+        "termIds": ["soporm"]
+    },
+    {
+        "id": "i39-5-1",
+        "codeWord": 39,
+        "level": 5,
+        "question": "Put these in the order they happen: buy the right parts, agree on total volume by product family, decide which exact items to build each week.",
+        "correct": "S&OP, then master schedule, then MRP",
+        "wrong": [
+            { "text": "MRP, then master schedule, then S&OP", "why": "Backward." },
+            {
+                "text": "Master schedule, then S&OP, then MRP",
+                "why": "The total comes before the exact items."
+            },
+            {
+                "text": "S&OP, then MRP, then master schedule",
+                "why": "You can't list parts before you know which items."
+            }
+        ],
+        "explanation": "Big picture, then exact items, then parts.",
+        "termIds": ["soporm", "mps", "mrp"]
+    },
+    {
+        "id": "i40-4-2",
+        "codeWord": 40,
+        "level": 4,
+        "question": "A customer wants 20 units. You have 50, but 35 are already sold. What can you promise?",
+        "correct": "15",
+        "wrong": [
+            { "text": "50", "why": "35 of those belong to someone else." },
+            { "text": "20", "why": "You only have 15 free." },
+            { "text": "35", "why": "That's what's already promised." }
+        ],
+        "explanation": "Available-to-promise = 50 − 35.",
+        "termIds": ["atp"]
+    },
+    {
+        "id": "i39-4-2",
+        "codeWord": 39,
+        "level": 4,
+        "question": "A document from 2015 lists SCOR as plan, source, make, deliver, return. A new report says plan, order, source, transform, fulfill, return and orchestrate. What happened?",
+        "correct": "The model was updated",
+        "wrong": [
+            { "text": "One of them is wrong", "why": "Both are right for their time." },
+            { "text": "They're two different models", "why": "It's the same model in a newer version." },
+            { "text": "The second covers services only", "why": "It covers goods and services." }
+        ],
+        "explanation": "ASCM's SCOR Digital Standard renamed and split some functions. Your WGU pre-assessment uses the older names.",
+        "termIds": ["scormod", "sorch", "strans"]
+    },
+    {
+        "id": "i39-5-2",
+        "codeWord": 39,
+        "level": 5,
+        "question": "In the newer SCOR model, which two functions replaced the old \"Deliver\"?",
+        "correct": "Order and Fulfill",
+        "wrong": [
+            { "text": "Transform and Return", "why": "Transform replaced Make, and Return stayed." },
+            { "text": "Plan and Orchestrate", "why": "Plan stayed, and Orchestrate is new." },
+            { "text": "Source and Transform", "why": "Source stayed, and Transform replaced Make." }
+        ],
+        "explanation": "Taking the order and filling the order are now separate.",
+        "termIds": ["sorder", "sfulf"]
+    },
+    {
+        "id": "i38-4-1",
+        "codeWord": 38,
+        "level": 4,
+        "question": "2,000 chairs are on a ship in the middle of the ocean. You own them but can't sell them yet. What kind of inventory is this?",
+        "correct": "Pipeline",
+        "wrong": [
+            { "text": "Safety", "why": "That's a cushion for surprises." },
+            { "text": "Cycle", "why": "That's stock from ordering in lots." },
+            { "text": "Obsolete", "why": "Nothing says they're unwanted." }
+        ],
+        "explanation": "Stock in transit is pipeline inventory.",
+        "termIds": ["pipei"]
+    },
+    {
+        "id": "i43-5-1",
+        "codeWord": 43,
+        "level": 5,
+        "question": "Your team must recall milk made on one bad shift. Which record lets you pull only those cartons?",
+        "correct": "The lot number",
+        "wrong": [
+            { "text": "The SKU", "why": "Every carton of that milk has the same SKU." },
+            { "text": "The purchase order", "why": "That covers what was ordered." },
+            { "text": "The GLN", "why": "That identifies a location." }
+        ],
+        "explanation": "All units made together share a lot number.",
+        "termIds": ["lotn"]
+    },
+    {
+        "id": "i35-5-1",
+        "codeWord": 35,
+        "level": 5,
+        "question": "Which change frees up the most cash?",
+        "correct": "Cutting days of inventory from 60 to 40",
+        "wrong": [
+            {
+                "text": "Raising days of receivables from 30 to 40",
+                "why": "That lets customers pay later, which ties up cash."
+            },
+            {
+                "text": "Cutting days of payables from 45 to 35",
+                "why": "That pays suppliers sooner, which uses cash."
+            },
+            { "text": "Buying a year's supply at once", "why": "That fills the warehouse with your cash." }
+        ],
+        "explanation": "Cash-to-cash = inventory + receivables − payables. Less inventory shortens it by 20 days.",
+        "termIds": ["c2c", "dio"]
+    },
+    {
+        "id": "i31-3-1",
+        "codeWord": 31,
+        "level": 3,
+        "question": "A coffee bar can grind 90 cups an hour, brew 60 and serve 120. A customer asks what its throughput is. What does that mean, and what is the number?",
+        "correct": "Cups finished per hour; 60",
+        "wrong": [
+            { "text": "Cups it could grind per hour; 90", "why": "Grinding isn't the end of the process." },
+            { "text": "Time to make one cup; 120", "why": "Throughput is a rate, not a time per cup." },
+            { "text": "The average of the steps; 90", "why": "Averages don't describe a chain of steps." }
+        ],
+        "explanation": "Throughput is what really comes out. The slowest step sets it.",
+        "termIds": ["through", "bneck"]
+    }
+]

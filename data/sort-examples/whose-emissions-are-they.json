@@ -1,0 +1,51 @@
+{
+    "id": "scope",
+    "name": "Whose emissions are they?",
+    "codeWord": 58,
+    "question": "Which emissions scope is this?",
+    "categories": [
+        { "id": "sc1", "name": "Scope 1" },
+        { "id": "sc2", "name": "Scope 2" },
+        { "id": "sc3", "name": "Scope 3" }
+    ],
+    "examples": [
+        {
+            "text": "Fuel burned in your own delivery vans",
+            "category": "sc1",
+            "why": "You own the vans and burn the fuel."
+        },
+        { "text": "Gas burned in your own boiler", "category": "sc1", "why": "Your building, your smoke." },
+        {
+            "text": "A coolant leak from your own freezers",
+            "category": "sc1",
+            "why": "It escapes directly from your equipment."
+        },
+        {
+            "text": "Electricity bought to light your stores",
+            "category": "sc2",
+            "why": "You buy the power, and someone else burns the fuel."
+        },
+        { "text": "Steam bought from the plant next door", "category": "sc2", "why": "Purchased energy." },
+        {
+            "text": "Making the fabric you buy from a mill",
+            "category": "sc3",
+            "why": "It's your supplier's factory."
+        },
+        {
+            "text": "Employees driving to work",
+            "category": "sc3",
+            "why": "Not your vehicles, but in your chain."
+        },
+        {
+            "text": "Customers using the hair dryers you sold",
+            "category": "sc3",
+            "why": "It happens after the sale."
+        },
+        {
+            "text": "A hired trucking firm delivering your goods",
+            "category": "sc3",
+            "why": "Someone else's trucks. WGU's question lists trucks as a wrong choice because it means your own fleet."
+        },
+        { "text": "Business flights on an airline", "category": "sc3", "why": "Someone else's planes." }
+    ]
+}
