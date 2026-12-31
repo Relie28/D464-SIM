@@ -45,6 +45,7 @@ export const testResultPage = {
             <h2>By competency</h2>
             ${competencies.map((competency) => competencyScore(competency, test))}
             ${drillCard(test, html`<button class="button button-outline" data-go="home">Home</button>`)}
+            ${flaggedRows(test)}
             <h2>Misses</h2>
             ${missedRows(test)}
         `;
@@ -120,4 +121,12 @@ function missedRows(test) {
 
     const row = test.type === 'retake' ? retakeReviewRow : mockReviewRow;
     return misses.map(([number, answer]) => row(number, answer));
+}
+
+function flaggedRows(test) {
+    const flagged = Array.isArray(test.flagged) ? test.flagged : [];
+    if (!flagged.length) return '';
+
+    const row = test.type === 'retake' ? retakeReviewRow : mockReviewRow;
+    return html`<h2>Flagged questions</h2>${flagged.map((number) => row(number, test.answers[number]))}`;
 }

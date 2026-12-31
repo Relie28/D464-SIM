@@ -102,6 +102,9 @@ export function finishMock(ranOutOfTime = false) {
         secondsUsed: Math.round(MOCK_SECONDS - mock.secondsLeft),
         ranOutOfTime,
         answers: {},
+        flagged: mock.questions
+            .filter((_, index) => mock.flagged[index])
+            .map((question) => question.codeWord),
         byCompetency: {},
     };
     mock.questions.forEach((question, index) => scoreQuestion(test, mock, question, index));

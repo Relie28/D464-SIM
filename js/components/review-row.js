@@ -14,10 +14,12 @@ const inWords = (confidence) => CONFIDENCE_LABELS[confidence].toLowerCase();
 
 const rightAnswerLine = (text) => html`<p class="answer-line"><b>Answer:</b> ${escapeHtml(text)}</p>`;
 
-function pickedLine(text, confidence) {
+function pickedLine(text, confidence, isCorrect = false) {
     if (text === null) return html`<p class="answer-line bad">No answer</p>`;
     return html`
-        <p class="answer-line bad"><b>You picked:</b> ${escapeHtml(text)} (${inWords(confidence)})</p>
+        <p class="answer-line ${isCorrect ? 'good' : 'bad'}">
+            <b>You picked:</b> ${escapeHtml(text)} (${inWords(confidence)})
+        </p>
     `;
 }
 
@@ -53,7 +55,7 @@ export function retakeReviewRow(number, answer) {
                 ${accuracyTag(codeWordAccuracy(number))}
             </summary>
             ${rightAnswerLine(entry.options[entry.correctIndex].text)}
-            ${pickedLine(pickedText, answer.confidence)}
+            ${pickedLine(pickedText, answer.confidence, answer.isCorrect)}
             ${preAssessmentOtherOptions(entry)}
             ${codeWordBox(codeWordByNumber[number])}
         </details>
@@ -62,7 +64,7 @@ export function retakeReviewRow(number, answer) {
 
 /** One question missed on a fresh mock. */
 export function mockReviewRow(number, answer) {
-    const wasCertain = answer.confidence === CONFIDENCE.CERTAIN;
+    const wasCertain = !answer.isCorrect && answer.confidence === CONFIDENCE.CERTAIN;
     return html`
         <details class="review-row">
             <summary>
@@ -71,7 +73,7 @@ export function mockReviewRow(number, answer) {
                 ${accuracyTag(codeWordAccuracy(number))}
             </summary>
             ${rightAnswerLine(answer.correctAnswer)}
-            ${pickedLine(answer.picked, answer.confidence)}
+            ${pickedLine(answer.picked, answer.confidence, answer.isCorrect)}
             ${explanationText(answer.explanation)}
             ${answer.options && otherOptions(answer)}
             ${answer.termIds ? termBox(answer.termIds) : codeWordBox(codeWordByNumber[number])}

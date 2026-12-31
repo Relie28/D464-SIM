@@ -6456,6 +6456,9 @@ function finishMock(ranOutOfTime = false) {
         secondsUsed: Math.round(MOCK_SECONDS - mock.secondsLeft),
         ranOutOfTime,
         answers: {},
+        flagged: mock.questions
+            .filter((_, index) => mock.flagged[index])
+            .map((question) => question.codeWord),
         byCompetency: {},
     };
     mock.questions.forEach((question, index) => scoreQuestion(test, mock, question, index));
@@ -6892,10 +6895,12 @@ const inWords = (confidence) => CONFIDENCE_LABELS[confidence].toLowerCase();
 
 const rightAnswerLine = (text) => html`<p class="answer-line"><b>Answer:</b> ${escapeHtml(text)}</p>`;
 
-function pickedLine(text, confidence) {
+function pickedLine(text, confidence, isCorrect = false) {
     if (text === null) return html`<p class="answer-line bad">No answer</p>`;
     return html`
-        <p class="answer-line bad"><b>You picked:</b> ${escapeHtml(text)} (${inWords(confidence)})</p>
+        <p class="answer-line ${isCorrect ? 'good' : 'bad'}">
+            <b>You picked:</b> ${escapeHtml(text)} (${inWords(confidence)})
+        </p>
     `;
 }
 
@@ -6931,7 +6936,7 @@ function retakeReviewRow(number, answer) {
                 ${accuracyTag(codeWordAccuracy(number))}
             </summary>
             ${rightAnswerLine(entry.options[entry.correctIndex].text)}
-            ${pickedLine(pickedText, answer.confidence)}
+            ${pickedLine(pickedText, answer.confidence, answer.isCorrect)}
             ${preAssessmentOtherOptions(entry)}
             ${codeWordBox(codeWordByNumber[number])}
         </details>
@@ -6940,7 +6945,7 @@ function retakeReviewRow(number, answer) {
 
 /** One question missed on a fresh mock. */
 function mockReviewRow(number, answer) {
-    const wasCertain = answer.confidence === CONFIDENCE.CERTAIN;
+    const wasCertain = !answer.isCorrect && answer.confidence === CONFIDENCE.CERTAIN;
     return html`
         <details class="review-row">
             <summary>
@@ -6949,7 +6954,7 @@ function mockReviewRow(number, answer) {
                 ${accuracyTag(codeWordAccuracy(number))}
             </summary>
             ${rightAnswerLine(answer.correctAnswer)}
-            ${pickedLine(answer.picked, answer.confidence)}
+            ${pickedLine(answer.picked, answer.confidence, answer.isCorrect)}
             ${explanationText(answer.explanation)}
             ${answer.options && otherOptions(answer)}
             ${answer.termIds ? termBox(answer.termIds) : codeWordBox(codeWordByNumber[number])}
@@ -8839,6 +8844,7 @@ const testResultPage = {
             <h2>By competency</h2>
             ${competencies.map((competency) => competencyScore(competency, test))}
             ${drillCard(test, html`<button class="button button-outline" data-go="home">Home</button>`)}
+            ${flaggedRows(test)}
             <h2>Misses</h2>
             ${missedRows(test)}
         `;
@@ -8914,6 +8920,14 @@ function missedRows(test) {
 
     const row = test.type === 'retake' ? retakeReviewRow : mockReviewRow;
     return misses.map(([number, answer]) => row(number, answer));
+}
+
+function flaggedRows(test) {
+    const flagged = Array.isArray(test.flagged) ? test.flagged : [];
+    if (!flagged.length) return '';
+
+    const row = test.type === 'retake' ? retakeReviewRow : mockReviewRow;
+    return html`<h2>Flagged questions</h2>${flagged.map((number) => row(number, test.answers[number]))}`;
 }
 
 /* ===== js/pages/word-bank.js ===== */
