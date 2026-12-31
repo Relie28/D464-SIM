@@ -253,11 +253,11 @@ main {
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
-    align-items: center;
+    align-items: stretch;
     margin-top: 14px;
 }
 
-.row .button-large {
+.row .button.button-large {
     margin-top: 0;
 }
 
@@ -299,11 +299,15 @@ main {
 /* Buttons and chips. */
 
 .button {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     background: var(--accent);
     color: #06272c;
     font-weight: 500;
     padding: 12px 20px;
+    min-height: 48px;
+    line-height: 1.2;
     border-radius: 5px;
     text-align: center;
     cursor: pointer;
