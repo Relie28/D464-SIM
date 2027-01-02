@@ -18,7 +18,7 @@ export const mockStartPage = {
         const testToDrill = type === 'retake' && getRetakeToDrill();
         return testToDrill ? lockedRetake(testToDrill) : startScreen(type);
     },
-    canShow: (type) => type === 'mock' || type === 'retake' || type === 'focus' || type === 'weakThree',
+    canShow: (type) => type === 'mock' || type === 'retake' || type === 'focus' || type === 'lastThree' || type === 'weakThree',
 };
 
 const notNowButton = () => html`<button class="button button-outline" data-go="home">Not now</button>`;
@@ -49,15 +49,15 @@ function lockedRetake(test) {
 function startScreen(type) {
     const isRetake = type === 'retake';
     const isFocus = type === 'focus';
-    const isWeakThree = type === 'weakThree';
+    const isLastThree = type === 'lastThree' || type === 'weakThree';
     return html`
-        <h1 class="page-title">${isRetake ? 'Retake my pre-assessment' : isFocus ? 'Missed-concepts retake' : isWeakThree ? 'Weakest three retake' : 'Fresh mock'}</h1>
-        <p class="lead">${isRetake ? retakeIntro() : isFocus ? focusIntro() : isWeakThree ? weakThreeIntro() : mockIntro()}</p>
+        <h1 class="page-title">${isRetake ? 'Retake my pre-assessment' : isFocus ? 'Missed-concepts retake' : isLastThree ? 'Last three sections retake' : 'Fresh mock'}</h1>
+        <p class="lead">${isRetake ? retakeIntro() : isFocus ? focusIntro() : isLastThree ? lastThreeIntro() : mockIntro()}</p>
         <ul class="plain-list">
-            <li><b>${isFocus || isWeakThree ? '2 hours 1 minute' : '60 minutes'}.</b> ${isFocus || isWeakThree ? 'About 90 seconds per question, matching the 81-question attempt.' : '50 seconds per question.'}</li>
+            <li><b>${isFocus || isLastThree ? '2 hours 1 minute' : '60 minutes'}.</b> ${isFocus || isLastThree ? 'About 90 seconds per question, matching the 81-question attempt.' : '50 seconds per question.'}</li>
             <li><b>No feedback until the end.</b> You can skip, flag and go back.</li>
             <li><b>Lock in how sure you are.</b> It separates what you know from what you guess.</li>
-            <li><b>${PASSING_SCORE}% to pass.</b> That’s ${Math.ceil((isFocus || isWeakThree ? FOCUS_TEST_LENGTH : 72) * PASSING_SCORE / 100)} of ${isFocus || isWeakThree ? FOCUS_TEST_LENGTH : 72}.</li>
+            <li><b>${PASSING_SCORE}% to pass.</b> That’s ${Math.ceil((isFocus || isLastThree ? FOCUS_TEST_LENGTH : 72) * PASSING_SCORE / 100)} of ${isFocus || isLastThree ? FOCUS_TEST_LENGTH : 72}.</li>
             ${
                 isRetake &&
                 html`
@@ -92,6 +92,6 @@ function focusIntro() {
     return '81 questions weighted toward the coaching report: supply-chain design, forecasting and capacity, scheduling, integration, takt/cycle time, sustainability and continuous improvement.';
 }
 
-function weakThreeIntro() {
-    return '81 questions focused only on your three weakest areas: supply chain (34), ethics and sustainability (34), and improving efficiency (13).';
+function lastThreeIntro() {
+    return '81 questions focused on your last three sections: supply chain (34), ethics and sustainability (34), and improving efficiency (13).';
 }

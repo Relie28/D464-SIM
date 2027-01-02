@@ -100,9 +100,9 @@ function getModes() {
             opens: 'data-act="openMockStart" data-type="focus"',
         },
         {
-            title: 'Weakest three retake',
+            title: 'Last three sections retake',
             text: '81 questions in 2 hours 1 minute: 34 supply chain, 34 ethics/sustainability and 13 improving efficiency. C1 and C2 are excluded.',
-            opens: 'data-act="openMockStart" data-type="weakThree"',
+            opens: 'data-act="openMockStart" data-type="lastThree"',
         },
         {
             title: 'Retake my pre-assessment',

@@ -47,7 +47,7 @@ registerActions({
         button.setAttribute('aria-pressed', String(isFlagged));
     },
     nextMockAnswer: () => {
-        if (state.activeMock.type === 'focus' || state.activeMock.type === 'weakThree') {
+        if (state.activeMock.type === 'focus' || state.activeMock.type === 'lastThree' || state.activeMock.type === 'weakThree') {
             lockMockAnswer(0);
         }
     },
@@ -64,7 +64,7 @@ export const mockPage = {
         const question = questions[index];
         const selected = getSelectedOption();
         const isLast = index === questions.length - 1;
-        const isSimpleAnswerMode = mock.type === 'focus' || mock.type === 'weakThree';
+        const isSimpleAnswerMode = mock.type === 'focus' || mock.type === 'lastThree' || mock.type === 'weakThree';
         return html`
             ${mockBar(mock)}
             ${questionGrid(mock)}

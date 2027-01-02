@@ -19,7 +19,7 @@ import { lastSeen, saveState, state } from '../state/index.js';
 /** The levels a mock draws from, in order of preference. */
 const MOCK_LEVELS = [4, 5, 3];
 
-/** type is 'retake', 'mock', 'focus', or 'weakThree'. */
+/** type is 'retake', 'mock', 'focus', or 'lastThree'. */
 export function startMock(type) {
     if (type === 'retake' && getRetakeToDrill()) {
         goTo('mockStart', 'retake');
@@ -30,8 +30,8 @@ export function startMock(type) {
             ? makeRetakeQuestions()
             : type === 'focus'
               ? makeFocusQuestions()
-              : type === 'weakThree'
-                ? makeWeakThreeQuestions()
+              : type === 'lastThree' || type === 'weakThree'
+                ? makeLastThreeQuestions()
               : makeMockQuestions();
 
     state.activeMock = {
@@ -41,8 +41,8 @@ export function startMock(type) {
         selected: null,
         flagged: {},
         index: 0,
-        secondsLimit: type === 'focus' || type === 'weakThree' ? FOCUS_TEST_SECONDS : MOCK_SECONDS,
-        secondsLeft: type === 'focus' || type === 'weakThree' ? FOCUS_TEST_SECONDS : MOCK_SECONDS,
+        secondsLimit: type === 'focus' || type === 'lastThree' || type === 'weakThree' ? FOCUS_TEST_SECONDS : MOCK_SECONDS,
+        secondsLeft: type === 'focus' || type === 'lastThree' || type === 'weakThree' ? FOCUS_TEST_SECONDS : MOCK_SECONDS,
         milliseconds: questions.map(() => 0),
     };
     saveState();
@@ -137,8 +137,8 @@ function disaggregationTemplates() {
     ];
 }
 
-/** An 81-question retake focused on C3, C4, and C5. */
-function makeWeakThreeQuestions() {
+/** An 81-question retake focused on the last three sections: C3, C4, and C5. */
+function makeLastThreeQuestions() {
     const distribution = [
         { competency: 'C3', count: 34 },
         { competency: 'C4', count: 34 },
