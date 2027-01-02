@@ -24,4 +24,5 @@ function pickOption(index) {
         option.setAttribute('aria-checked', String(position === index));
     });
     for (const button of findAll('.confidence-button')) button.disabled = false;
+    for (const button of findAll('[data-act="nextMockAnswer"]')) button.disabled = false;
 }

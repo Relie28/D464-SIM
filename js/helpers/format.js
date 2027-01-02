@@ -27,10 +27,16 @@ export function percentOf(part, total) {
     return total ? Math.round((part / total) * 100) : 0;
 }
 
-/** formatClock(75) gives "1:15". */
+/** formatClock(75) gives "1:15"; formatClock(7260) gives "2:01:00". */
 export function formatClock(seconds) {
-    const minutes = Math.floor(seconds / 60);
-    return minutes + ':' + String(Math.floor(seconds % 60)).padStart(2, '0');
+    const rounded = Math.max(0, Math.ceil(seconds));
+    const hours = Math.floor(rounded / 3600);
+    const minutes = Math.floor((rounded % 3600) / 60);
+    const secs = rounded % 60;
+    if (hours) {
+        return `${hours}:${String(minutes).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+    }
+    return `${minutes}:${String(secs).padStart(2, '0')}`;
 }
 
 /** formatDate(timestamp) gives a short date such as "Dec 30". */

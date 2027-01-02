@@ -8,6 +8,10 @@ export const PASSING_SCORE = 85;
 /** Length of a full mock, in seconds. */
 export const MOCK_SECONDS = 60 * 60;
 
+/** Length and size of the missed-concepts retake. */
+export const FOCUS_TEST_SECONDS = 121 * 60;
+export const FOCUS_TEST_LENGTH = 81;
+
 /** Question counts offered on the Short quiz page. The first one is the default. */
 export const QUIZ_LENGTHS = [10, 15, 25];
 

@@ -99,7 +99,7 @@ export function finishMock(ranOutOfTime = false) {
         type: mock.type,
         correct: 0,
         total: mock.questions.length,
-        secondsUsed: Math.round(MOCK_SECONDS - mock.secondsLeft),
+        secondsUsed: Math.round((mock.secondsLimit ?? MOCK_SECONDS) - mock.secondsLeft),
         ranOutOfTime,
         answers: {},
         flagged: mock.questions

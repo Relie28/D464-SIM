@@ -46,6 +46,11 @@ registerActions({
         button.textContent = getFlagLabel(isFlagged);
         button.setAttribute('aria-pressed', String(isFlagged));
     },
+    nextMockAnswer: () => {
+        if (state.activeMock.type === 'focus' || state.activeMock.type === 'weakThree') {
+            lockMockAnswer(0);
+        }
+    },
     askToFinish,
     finishMock: () => finishMock(),
     keepGoing: () => setHtml('#finish-box', ''),
@@ -59,6 +64,7 @@ export const mockPage = {
         const question = questions[index];
         const selected = getSelectedOption();
         const isLast = index === questions.length - 1;
+        const isSimpleAnswerMode = mock.type === 'focus' || mock.type === 'weakThree';
         return html`
             ${mockBar(mock)}
             ${questionGrid(mock)}
@@ -66,21 +72,31 @@ export const mockPage = {
             <p class="pace" id="mock-pace"></p>
             <div class="question-text" id="question-text">${escapeHtml(question.question)}</div>
             ${optionList(question.options, selected)}
-            ${confidenceButtons({ isDisabled: selected === null })}
+            ${isSimpleAnswerMode ? '' : confidenceButtons({ isDisabled: selected === null })}
             <div class="row spread">
-                <button
-                    class="button button-outline"
-                    data-act="previousMockQuestion"
-                    ${index === 0 && 'disabled'}
-                >Back</button>
-                <button
-                    class="button button-outline"
-                    data-act="toggleFlag"
-                    aria-pressed="${mock.flagged[index] ? 'true' : 'false'}"
-                >${getFlagLabel(mock.flagged[index])}</button>
-                <button class="button button-outline" data-act="skipMockQuestion">
-                    ${isLast ? 'Review' : 'Skip'}
-                </button>
+                ${isSimpleAnswerMode
+                    ? html`
+                    <button
+                        class="button"
+                        data-act="nextMockAnswer"
+                        ${selected === null && 'disabled'}
+                    >${isLast ? 'Submit' : 'Next'}</button>
+                    `
+                    : html`
+                    <button
+                        class="button button-outline"
+                        data-act="previousMockQuestion"
+                        ${index === 0 && 'disabled'}
+                    >Back</button>
+                    <button
+                        class="button button-outline"
+                        data-act="toggleFlag"
+                        aria-pressed="${mock.flagged[index] ? 'true' : 'false'}"
+                    >${getFlagLabel(mock.flagged[index])}</button>
+                    <button class="button button-outline" data-act="skipMockQuestion">
+                        ${isLast ? 'Review' : 'Skip'}
+                    </button>
+                    `}
             </div>
         `;
     },
@@ -168,8 +184,9 @@ function updateMockProgress() {
 }
 
 function getPaceMessage(answered, total, secondsLeft) {
-    const secondsPerQuestion = MOCK_SECONDS / total;
-    const expected = (MOCK_SECONDS - secondsLeft) / secondsPerQuestion;
+    const secondsLimit = state.activeMock.secondsLimit ?? MOCK_SECONDS;
+    const secondsPerQuestion = secondsLimit / total;
+    const expected = (secondsLimit - secondsLeft) / secondsPerQuestion;
     const ahead = Math.round(answered - expected);
 
     if (answered === total) return 'All answered. Check your flags, then finish.';

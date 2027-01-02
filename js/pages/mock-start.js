@@ -1,7 +1,7 @@
 /**
  * The page before a retake or fresh mock. A retake is locked until the last retake's drill is done.
  */
-import { PASSING_SCORE } from '../config.js';
+import { FOCUS_TEST_LENGTH, PASSING_SCORE } from '../config.js';
 import { formatDate, html } from '../helpers/index.js';
 import { registerActions } from '../navigation/index.js';
 import { countTopicsWithNewQuestions, startMock } from '../mocks/index.js';
@@ -18,7 +18,7 @@ export const mockStartPage = {
         const testToDrill = type === 'retake' && getRetakeToDrill();
         return testToDrill ? lockedRetake(testToDrill) : startScreen(type);
     },
-    canShow: (type) => type === 'mock' || type === 'retake',
+    canShow: (type) => type === 'mock' || type === 'retake' || type === 'focus' || type === 'weakThree',
 };
 
 const notNowButton = () => html`<button class="button button-outline" data-go="home">Not now</button>`;
@@ -48,14 +48,16 @@ function lockedRetake(test) {
 
 function startScreen(type) {
     const isRetake = type === 'retake';
+    const isFocus = type === 'focus';
+    const isWeakThree = type === 'weakThree';
     return html`
-        <h1 class="page-title">${isRetake ? 'Retake my pre-assessment' : 'Fresh mock'}</h1>
-        <p class="lead">${isRetake ? retakeIntro() : mockIntro()}</p>
+        <h1 class="page-title">${isRetake ? 'Retake my pre-assessment' : isFocus ? 'Missed-concepts retake' : isWeakThree ? 'Weakest three retake' : 'Fresh mock'}</h1>
+        <p class="lead">${isRetake ? retakeIntro() : isFocus ? focusIntro() : isWeakThree ? weakThreeIntro() : mockIntro()}</p>
         <ul class="plain-list">
-            <li><b>60 minutes.</b> That’s 50 seconds a question. WGU gives you three hours.</li>
+            <li><b>${isFocus || isWeakThree ? '2 hours 1 minute' : '60 minutes'}.</b> ${isFocus || isWeakThree ? 'About 90 seconds per question, matching the 81-question attempt.' : '50 seconds per question.'}</li>
             <li><b>No feedback until the end.</b> You can skip, flag and go back.</li>
             <li><b>Lock in how sure you are.</b> It separates what you know from what you guess.</li>
-            <li><b>${PASSING_SCORE}% to pass.</b> That’s 62 of 72.</li>
+            <li><b>${PASSING_SCORE}% to pass.</b> That’s ${Math.ceil((isFocus || isWeakThree ? FOCUS_TEST_LENGTH : 72) * PASSING_SCORE / 100)} of ${isFocus || isWeakThree ? FOCUS_TEST_LENGTH : 72}.</li>
             ${
                 isRetake &&
                 html`
@@ -84,4 +86,12 @@ function retakeIntro() {
 
 function mockIntro() {
     return `72 questions in WGU’s proportions: every topic on your pre-assessment, plus tougher ones from the wider subject. ${countTopicsWithNewQuestions()} of them will be questions you haven’t seen.`;
+}
+
+function focusIntro() {
+    return '81 questions weighted toward the coaching report: supply-chain design, forecasting and capacity, scheduling, integration, takt/cycle time, sustainability and continuous improvement.';
+}
+
+function weakThreeIntro() {
+    return '81 questions focused only on your three weakest areas: supply chain (34), ethics and sustainability (34), and improving efficiency (13).';
 }

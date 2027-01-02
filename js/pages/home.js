@@ -95,6 +95,16 @@ function getModes() {
             opens: 'data-act="openMockStart" data-type="mock"',
         },
         {
+            title: 'Missed-concepts retake',
+            text: '81 questions in 2 hours 1 minute, weighted toward the concepts and topics raised by the coaching report.',
+            opens: 'data-act="openMockStart" data-type="focus"',
+        },
+        {
+            title: 'Weakest three retake',
+            text: '81 questions in 2 hours 1 minute: 34 supply chain, 34 ethics/sustainability and 13 improving efficiency. C1 and C2 are excluded.',
+            opens: 'data-act="openMockStart" data-type="weakThree"',
+        },
+        {
             title: 'Retake my pre-assessment',
             text: getRetakeText(),
             opens: 'data-act="openMockStart" data-type="retake"',

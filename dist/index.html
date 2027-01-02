@@ -1758,10 +1758,16 @@ function percentOf(part, total) {
     return total ? Math.round((part / total) * 100) : 0;
 }
 
-/** formatClock(75) gives "1:15". */
+/** formatClock(75) gives "1:15"; formatClock(7260) gives "2:01:00". */
 function formatClock(seconds) {
-    const minutes = Math.floor(seconds / 60);
-    return minutes + ':' + String(Math.floor(seconds % 60)).padStart(2, '0');
+    const rounded = Math.max(0, Math.ceil(seconds));
+    const hours = Math.floor(rounded / 3600);
+    const minutes = Math.floor((rounded % 3600) / 60);
+    const secs = rounded % 60;
+    if (hours) {
+        return `${hours}:${String(minutes).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+    }
+    return `${minutes}:${String(secs).padStart(2, '0')}`;
 }
 
 /** formatDate(timestamp) gives a short date such as "Dec 30". */
@@ -1806,6 +1812,10 @@ const PASSING_SCORE = 85;
 
 /** Length of a full mock, in seconds. */
 const MOCK_SECONDS = 60 * 60;
+
+/** Length and size of the missed-concepts retake. */
+const FOCUS_TEST_SECONDS = 121 * 60;
+const FOCUS_TEST_LENGTH = 81;
 
 /** Question counts offered on the Short quiz page. The first one is the default. */
 const QUIZ_LENGTHS = [10, 15, 25];
@@ -6301,13 +6311,20 @@ function leaveSession() {
 /** The levels a mock draws from, in order of preference. */
 const MOCK_LEVELS = [4, 5, 3];
 
-/** type is 'retake' or 'mock'. */
+/** type is 'retake', 'mock', 'focus', or 'weakThree'. */
 function startMock(type) {
     if (type === 'retake' && getRetakeToDrill()) {
         goTo('mockStart', 'retake');
         return;
     }
-    const questions = type === 'retake' ? makeRetakeQuestions() : makeMockQuestions();
+    const questions =
+        type === 'retake'
+            ? makeRetakeQuestions()
+            : type === 'focus'
+              ? makeFocusQuestions()
+              : type === 'weakThree'
+                ? makeWeakThreeQuestions()
+              : makeMockQuestions();
 
     state.activeMock = {
         type,
@@ -6316,7 +6333,8 @@ function startMock(type) {
         selected: null,
         flagged: {},
         index: 0,
-        secondsLeft: MOCK_SECONDS,
+        secondsLimit: type === 'focus' || type === 'weakThree' ? FOCUS_TEST_SECONDS : MOCK_SECONDS,
+        secondsLeft: type === 'focus' || type === 'weakThree' ? FOCUS_TEST_SECONDS : MOCK_SECONDS,
         milliseconds: questions.map(() => 0),
     };
     saveState();
@@ -6332,6 +6350,127 @@ function makeRetakeQuestions() {
 /** One question for each of the 72 topics, which keeps WGU's proportions. */
 function makeMockQuestions() {
     return shuffle(codeWords).map(({ number }) => makeMockQuestion(number));
+}
+
+/** The original broad 81-question missed-concepts retake. */
+function makeFocusQuestions() {
+    const weakNumbers = new Set([
+        17, 18, 21, 24, 25, 26, 27, 29, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47,
+        66, 67, 68, 69, 70, 71, 72,
+    ]);
+    const targetTerms = new Set(['takt', 'vertint', 'backint', 'forint', 'aggp']);
+    const targetEntries = shuffle(
+        practiceQuestions.filter(
+            (entry) =>
+                weakNumbers.has(entry.codeWord) ||
+                entry.termIds?.some((termId) => targetTerms.has(termId)),
+        ),
+    ).sort((a, b) => b.level - a.level);
+    const broadEntries = shuffle(
+        practiceQuestions.filter((entry) => !targetEntries.includes(entry)),
+    ).sort((a, b) => b.level - a.level);
+    const pool = [
+        ...targetEntries.map((entry) => makePracticeQuestion(entry)),
+        ...broadEntries.map((entry) => makePracticeQuestion(entry)),
+        ...disaggregationTemplates(),
+        ...shuffle(preAssessment).map(({ number }) => makePreAssessmentQuestion(number)),
+    ];
+    const unique = [];
+    const seen = new Set();
+    for (const question of pool) {
+        if (unique.length >= FOCUS_TEST_LENGTH) break;
+        const key = question.id ?? question.question;
+        if (!seen.has(key)) {
+            seen.add(key);
+            unique.push(question);
+        }
+    }
+    while (unique.length < FOCUS_TEST_LENGTH) {
+        const source = pool[unique.length % pool.length];
+        unique.push({ ...source, id: `${source.id ?? source.question}-focus-${unique.length}` });
+    }
+    return shuffle(unique);
+}
+
+function disaggregationTemplates() {
+    return [
+        makeQuestion(
+            {
+                id: 'focus-disaggregation-1',
+                codeWord: 26,
+                kind: 'understanding',
+                level: 5,
+                question: 'An operations team has a 12-month aggregate production plan for product families. What turns that plan into specific items and dates?',
+                explanation: 'Disaggregation converts an aggregate plan into a master production schedule with item-level quantities and timing.',
+            },
+            [
+                { text: 'Create a master production schedule' },
+                { text: 'Choose a transportation mode', why: 'Transportation executes delivery; it does not translate product families into item schedules.' },
+                { text: 'Set the economic order quantity', why: 'EOQ sizes replenishment orders; it does not disaggregate the annual plan.' },
+                { text: 'Define corporate social responsibility goals', why: 'CSR is governance, not a production-scheduling step.' },
+            ],
+        ),
+        makeQuestion(
+            {
+                id: 'focus-disaggregation-2',
+                codeWord: 26,
+                kind: 'understanding',
+                level: 4,
+                question: 'Which statement best distinguishes aggregate planning from disaggregation?',
+                explanation: 'Aggregate planning sets family-level output and resources; disaggregation creates the item-level schedule and due dates.',
+            },
+            [
+                { text: 'Aggregate planning is broad; disaggregation makes it specific to end items' },
+                { text: 'Both plans specify exact customer orders', why: 'Aggregate plans do not specify exact end-item quantities by date.' },
+                { text: 'Disaggregation determines corporate policy', why: 'Disaggregation is an operational planning step, not policy formation.' },
+                { text: 'Aggregate planning replaces the master schedule', why: 'The aggregate plan feeds, but does not replace, the master schedule.' },
+            ],
+        ),
+    ];
+}
+
+/** An 81-question retake focused on C3, C4, and C5. */
+function makeWeakThreeQuestions() {
+    const distribution = [
+        { competency: 'C3', count: 34 },
+        { competency: 'C4', count: 34 },
+        { competency: 'C5', count: 13 },
+    ];
+    return shuffle(
+        distribution.flatMap(({ competency, count }) =>
+            makeCompetencyFocusQuestions(competency, count),
+        ),
+    );
+}
+
+function makeCompetencyFocusQuestions(competency, count) {
+    const numbers = codeWords
+        .filter((entry) => entry.competency === competency)
+        .map((entry) => entry.number);
+    const entries = shuffle(practiceQuestions.filter((entry) => numbers.includes(entry.codeWord)));
+    const questions = [];
+    const seen = new Set();
+
+    for (const number of shuffle(numbers)) {
+        const entry = shuffle(entries.filter((item) => item.codeWord === number))[0];
+        if (!entry) continue;
+        const question = makePracticeQuestion(entry);
+        questions.push(question);
+        seen.add(question.id);
+    }
+
+    for (let position = questions.length; position < count; position += 1) {
+        const entry = entries[position % entries.length];
+        if (!entry) break;
+        const question = makePracticeQuestion(entry);
+        const key = question.id ?? question.question;
+        questions.push(seen.has(key)
+            ? { ...question, id: `${key}-focus-${competency}-${position}` }
+            : question);
+        seen.add(key);
+    }
+
+    return questions;
 }
 
 function makeMockQuestion(number) {
@@ -6453,7 +6592,7 @@ function finishMock(ranOutOfTime = false) {
         type: mock.type,
         correct: 0,
         total: mock.questions.length,
-        secondsUsed: Math.round(MOCK_SECONDS - mock.secondsLeft),
+        secondsUsed: Math.round((mock.secondsLimit ?? MOCK_SECONDS) - mock.secondsLeft),
         ranOutOfTime,
         answers: {},
         flagged: mock.questions
@@ -7649,6 +7788,11 @@ registerActions({
         button.textContent = getFlagLabel(isFlagged);
         button.setAttribute('aria-pressed', String(isFlagged));
     },
+    nextMockAnswer: () => {
+        if (state.activeMock.type === 'focus' || state.activeMock.type === 'weakThree') {
+            lockMockAnswer(0);
+        }
+    },
     askToFinish,
     finishMock: () => finishMock(),
     keepGoing: () => setHtml('#finish-box', ''),
@@ -7662,6 +7806,7 @@ const mockPage = {
         const question = questions[index];
         const selected = getSelectedOption();
         const isLast = index === questions.length - 1;
+        const isSimpleAnswerMode = mock.type === 'focus' || mock.type === 'weakThree';
         return html`
             ${mockBar(mock)}
             ${questionGrid(mock)}
@@ -7669,21 +7814,31 @@ const mockPage = {
             <p class="pace" id="mock-pace"></p>
             <div class="question-text" id="question-text">${escapeHtml(question.question)}</div>
             ${optionList(question.options, selected)}
-            ${confidenceButtons({ isDisabled: selected === null })}
+            ${isSimpleAnswerMode ? '' : confidenceButtons({ isDisabled: selected === null })}
             <div class="row spread">
-                <button
-                    class="button button-outline"
-                    data-act="previousMockQuestion"
-                    ${index === 0 && 'disabled'}
-                >Back</button>
-                <button
-                    class="button button-outline"
-                    data-act="toggleFlag"
-                    aria-pressed="${mock.flagged[index] ? 'true' : 'false'}"
-                >${getFlagLabel(mock.flagged[index])}</button>
-                <button class="button button-outline" data-act="skipMockQuestion">
-                    ${isLast ? 'Review' : 'Skip'}
-                </button>
+                ${isSimpleAnswerMode
+                    ? html`
+                    <button
+                        class="button"
+                        data-act="nextMockAnswer"
+                        ${selected === null && 'disabled'}
+                    >${isLast ? 'Submit' : 'Next'}</button>
+                    `
+                    : html`
+                    <button
+                        class="button button-outline"
+                        data-act="previousMockQuestion"
+                        ${index === 0 && 'disabled'}
+                    >Back</button>
+                    <button
+                        class="button button-outline"
+                        data-act="toggleFlag"
+                        aria-pressed="${mock.flagged[index] ? 'true' : 'false'}"
+                    >${getFlagLabel(mock.flagged[index])}</button>
+                    <button class="button button-outline" data-act="skipMockQuestion">
+                        ${isLast ? 'Review' : 'Skip'}
+                    </button>
+                    `}
             </div>
         `;
     },
@@ -7771,8 +7926,9 @@ function updateMockProgress() {
 }
 
 function getPaceMessage(answered, total, secondsLeft) {
-    const secondsPerQuestion = MOCK_SECONDS / total;
-    const expected = (MOCK_SECONDS - secondsLeft) / secondsPerQuestion;
+    const secondsLimit = state.activeMock.secondsLimit ?? MOCK_SECONDS;
+    const secondsPerQuestion = secondsLimit / total;
+    const expected = (secondsLimit - secondsLeft) / secondsPerQuestion;
     const ahead = Math.round(answered - expected);
 
     if (answered === total) return 'All answered. Check your flags, then finish.';
@@ -8041,6 +8197,7 @@ function pickOption(index) {
         option.setAttribute('aria-checked', String(position === index));
     });
     for (const button of findAll('.confidence-button')) button.disabled = false;
+    for (const button of findAll('[data-act="nextMockAnswer"]')) button.disabled = false;
 }
 
 /* ===== js/pages/code-words.js ===== */
@@ -8180,6 +8337,16 @@ function getModes() {
             title: 'Fresh mock',
             text: '72 new questions, vaguer than WGU’s, in 60 minutes. This is the one that decides if you’re ready.',
             opens: 'data-act="openMockStart" data-type="mock"',
+        },
+        {
+            title: 'Missed-concepts retake',
+            text: '81 questions in 2 hours 1 minute, weighted toward the concepts and topics raised by the coaching report.',
+            opens: 'data-act="openMockStart" data-type="focus"',
+        },
+        {
+            title: 'Weakest three retake',
+            text: '81 questions in 2 hours 1 minute: 34 supply chain, 34 ethics/sustainability and 13 improving efficiency. C1 and C2 are excluded.',
+            opens: 'data-act="openMockStart" data-type="weakThree"',
         },
         {
             title: 'Retake my pre-assessment',
@@ -8334,7 +8501,7 @@ const mockStartPage = {
         const testToDrill = type === 'retake' && getRetakeToDrill();
         return testToDrill ? lockedRetake(testToDrill) : startScreen(type);
     },
-    canShow: (type) => type === 'mock' || type === 'retake',
+    canShow: (type) => type === 'mock' || type === 'retake' || type === 'focus' || type === 'weakThree',
 };
 
 const notNowButton = () => html`<button class="button button-outline" data-go="home">Not now</button>`;
@@ -8364,14 +8531,16 @@ function lockedRetake(test) {
 
 function startScreen(type) {
     const isRetake = type === 'retake';
+    const isFocus = type === 'focus';
+    const isWeakThree = type === 'weakThree';
     return html`
-        <h1 class="page-title">${isRetake ? 'Retake my pre-assessment' : 'Fresh mock'}</h1>
-        <p class="lead">${isRetake ? retakeIntro() : mockIntro()}</p>
+        <h1 class="page-title">${isRetake ? 'Retake my pre-assessment' : isFocus ? 'Missed-concepts retake' : isWeakThree ? 'Weakest three retake' : 'Fresh mock'}</h1>
+        <p class="lead">${isRetake ? retakeIntro() : isFocus ? focusIntro() : isWeakThree ? weakThreeIntro() : mockIntro()}</p>
         <ul class="plain-list">
-            <li><b>60 minutes.</b> That’s 50 seconds a question. WGU gives you three hours.</li>
+            <li><b>${isFocus || isWeakThree ? '2 hours 1 minute' : '60 minutes'}.</b> ${isFocus || isWeakThree ? 'About 90 seconds per question, matching the 81-question attempt.' : '50 seconds per question.'}</li>
             <li><b>No feedback until the end.</b> You can skip, flag and go back.</li>
             <li><b>Lock in how sure you are.</b> It separates what you know from what you guess.</li>
-            <li><b>${PASSING_SCORE}% to pass.</b> That’s 62 of 72.</li>
+            <li><b>${PASSING_SCORE}% to pass.</b> That’s ${Math.ceil((isFocus || isWeakThree ? FOCUS_TEST_LENGTH : 72) * PASSING_SCORE / 100)} of ${isFocus || isWeakThree ? FOCUS_TEST_LENGTH : 72}.</li>
             ${
                 isRetake &&
                 html`
@@ -8400,6 +8569,14 @@ function retakeIntro() {
 
 function mockIntro() {
     return `72 questions in WGU’s proportions: every topic on your pre-assessment, plus tougher ones from the wider subject. ${countTopicsWithNewQuestions()} of them will be questions you haven’t seen.`;
+}
+
+function focusIntro() {
+    return '81 questions weighted toward the coaching report: supply-chain design, forecasting and capacity, scheduling, integration, takt/cycle time, sustainability and continuous improvement.';
+}
+
+function weakThreeIntro() {
+    return '81 questions focused only on your three weakest areas: supply chain (34), ethics and sustainability (34), and improving efficiency (13).';
 }
 
 /* ===== js/pages/progress.js ===== */
